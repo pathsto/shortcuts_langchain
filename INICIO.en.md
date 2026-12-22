@@ -1,5 +1,5 @@
 ---
-original: 29a78f39820c
+original: e795b436c738
 ---
 # LangChain with a shop agent
 
@@ -7,7 +7,9 @@ original: 29a78f39820c
 
 What does LangChain save you when you build an agent that looks up an order and only cancels after confirmation, and what is still up to you?
 
-Follow Lucía as she tries to cancel an order in a fictional online shop. Unit 1 is a self-contained introduction of about 15 minutes. Unit 2 is a continuous lesson on the site. Predict each outcome, try the exercise and open the solution to check your reasoning. Units 3 through 8 return to cards. Answer from memory before reading the sample answer.
+Follow Lucía as she tries to cancel an order in a fictional online shop. Unit 1 is a self-contained introduction in cards, about 15 minutes long.
+
+Units 2 through 8 are continuous reading on the site. Each has six lessons with a reading, an exercise, a solution and a question. Predict each outcome, try the exercise and open the solution to check your reasoning. Answer the question from memory before reading the sample answer. We haven’t measured how long they take yet: the 15 minutes cover only the introduction. You can stop between one lesson and the next.
 
 The project runs on your machine for free: the model is a scripted double, so there are no accounts or paid APIs. The framework-free version needs only Python 3.11 or newer; the LangChain versions need `pip install -r requirements.txt`. Versions checked on 22 December 2026: langchain 1.7.1, langchain-core 1.9.6 and langgraph 1.3.5.
 

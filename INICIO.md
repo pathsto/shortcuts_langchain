@@ -4,7 +4,9 @@
 
 ¿Qué te ahorra LangChain al armar un agente que consulta un pedido y solo cancela con confirmación, y qué sigue siendo tuyo?
 
-Seguí a Lucía mientras intenta cancelar un pedido en una tienda ficticia. La unidad 1 es una introducción independiente de unos 15 minutos. La unidad 2 se lee de corrido en el sitio. Predecí cada resultado, intentá la práctica y abrí la solución para comparar tu razonamiento. Las unidades 3 a 8 vuelven a las tarjetas. Contestá de memoria antes de mirar la respuesta modelo.
+Seguí a Lucía mientras intenta cancelar un pedido en una tienda ficticia. La unidad 1 es una introducción independiente en tarjetas, de unos 15 minutos.
+
+Las unidades 2 a 8 se leen de corrido en el sitio. Cada una tiene seis lecciones con lectura, práctica, solución y pregunta. Predecí cada resultado, intentá la práctica y abrí la solución para comparar tu razonamiento. Contestá la pregunta de memoria antes de mirar la respuesta modelo. Todavía no medimos cuánto llevan: los 15 minutos son solo de la introducción. Podés cortar entre una lección y otra.
 
 El proyecto corre en tu computadora y gratis: el modelo es un doble guionado, así que no hay cuentas ni APIs pagas. La versión sin framework solo pide Python 3.11 o más nuevo; las versiones con LangChain piden `pip install -r requirements.txt`. Versiones comprobadas el 22 de diciembre de 2026: langchain 1.7.1, langchain-core 1.9.6 y langgraph 1.3.5.
 

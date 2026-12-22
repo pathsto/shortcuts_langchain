@@ -8,7 +8,7 @@ Reading guide · Draft 0.1.0 · 22 December 2026 · Shortcut `langchain`, target
 
 ## How to use this guide
 
-This guide contains eight units of six short capsules. Unit 1 stands on its own and takes about 15 minutes to read. The site expands unit 2 with worked examples, exercises and solutions.
+This guide contains eight units of six short capsules. Unit 1 stands on its own and takes about 15 minutes to read. The site expands units 2 through 8 with continuous readings, worked examples, exercises and solutions. The minutes next to each capsule are the ones declared for the short text in this guide. They don’t include those readings or their exercises, which have no measured time yet.
 
 | Block | Topic | What you take away |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 [Español](README.md) · A [Paths To](https://pathsto.org) shortcut · Draft 0.1.0
 
-What does LangChain handle when a shop agent looks up an order and needs confirmation to cancel it? Explore eight units with a free local project. Start with [the introduction](INICIO.en.md). The site uses `lecciones.json` to display the six readings, exercises and solutions in `modelo/` for unit 2.
+What does LangChain handle when a shop agent looks up an order and needs confirmation to cancel it? Explore eight units with a free local project. Start with [the introduction](INICIO.en.md). Unit 1 is shown as cards. For units 2 through 8 the site uses `lecciones.json` and shows the readings continuously, with their exercises and solutions. Those for unit 2 are in `modelo/` and those for units 3 through 8 are in `lecciones/`.
 
 ## Contents
 

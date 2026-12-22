@@ -30,5 +30,197 @@
       "practica": "modelo/06-practica.md",
       "solucion": "modelo/06-solucion.md"
     }
+  },
+  "mensajes": {
+    "01": {
+      "lectura": "lecciones/03-mensajes/01-lectura.md",
+      "practica": "lecciones/03-mensajes/01-practica.md",
+      "solucion": "lecciones/03-mensajes/01-solucion.md"
+    },
+    "02": {
+      "lectura": "lecciones/03-mensajes/02-lectura.md",
+      "practica": "lecciones/03-mensajes/02-practica.md",
+      "solucion": "lecciones/03-mensajes/02-solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/03-mensajes/03-lectura.md",
+      "practica": "lecciones/03-mensajes/03-practica.md",
+      "solucion": "lecciones/03-mensajes/03-solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/03-mensajes/04-lectura.md",
+      "practica": "lecciones/03-mensajes/04-practica.md",
+      "solucion": "lecciones/03-mensajes/04-solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/03-mensajes/05-lectura.md",
+      "practica": "lecciones/03-mensajes/05-practica.md",
+      "solucion": "lecciones/03-mensajes/05-solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/03-mensajes/06-lectura.md",
+      "practica": "lecciones/03-mensajes/06-practica.md",
+      "solucion": "lecciones/03-mensajes/06-solucion.md"
+    }
+  },
+  "herramientas": {
+    "01": {
+      "lectura": "lecciones/04-herramientas/01-lectura.md",
+      "practica": "lecciones/04-herramientas/01-practica.md",
+      "solucion": "lecciones/04-herramientas/01-solucion.md"
+    },
+    "02": {
+      "lectura": "lecciones/04-herramientas/02-lectura.md",
+      "practica": "lecciones/04-herramientas/02-practica.md",
+      "solucion": "lecciones/04-herramientas/02-solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/04-herramientas/03-lectura.md",
+      "practica": "lecciones/04-herramientas/03-practica.md",
+      "solucion": "lecciones/04-herramientas/03-solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/04-herramientas/04-lectura.md",
+      "practica": "lecciones/04-herramientas/04-practica.md",
+      "solucion": "lecciones/04-herramientas/04-solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/04-herramientas/05-lectura.md",
+      "practica": "lecciones/04-herramientas/05-practica.md",
+      "solucion": "lecciones/04-herramientas/05-solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/04-herramientas/06-lectura.md",
+      "practica": "lecciones/04-herramientas/06-practica.md",
+      "solucion": "lecciones/04-herramientas/06-solucion.md"
+    }
+  },
+  "memoria": {
+    "01": {
+      "lectura": "lecciones/05-memoria/01-lectura.md",
+      "practica": "lecciones/05-memoria/01-practica.md",
+      "solucion": "lecciones/05-memoria/01-solucion.md"
+    },
+    "02": {
+      "lectura": "lecciones/05-memoria/02-lectura.md",
+      "practica": "lecciones/05-memoria/02-practica.md",
+      "solucion": "lecciones/05-memoria/02-solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/05-memoria/03-lectura.md",
+      "practica": "lecciones/05-memoria/03-practica.md",
+      "solucion": "lecciones/05-memoria/03-solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/05-memoria/04-lectura.md",
+      "practica": "lecciones/05-memoria/04-practica.md",
+      "solucion": "lecciones/05-memoria/04-solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/05-memoria/05-lectura.md",
+      "practica": "lecciones/05-memoria/05-practica.md",
+      "solucion": "lecciones/05-memoria/05-solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/05-memoria/06-lectura.md",
+      "practica": "lecciones/05-memoria/06-practica.md",
+      "solucion": "lecciones/05-memoria/06-solucion.md"
+    }
+  },
+  "langgraph": {
+    "01": {
+      "lectura": "lecciones/06-langgraph/01-lectura.md",
+      "practica": "lecciones/06-langgraph/01-practica.md",
+      "solucion": "lecciones/06-langgraph/01-solucion.md"
+    },
+    "02": {
+      "lectura": "lecciones/06-langgraph/02-lectura.md",
+      "practica": "lecciones/06-langgraph/02-practica.md",
+      "solucion": "lecciones/06-langgraph/02-solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/06-langgraph/03-lectura.md",
+      "practica": "lecciones/06-langgraph/03-practica.md",
+      "solucion": "lecciones/06-langgraph/03-solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/06-langgraph/04-lectura.md",
+      "practica": "lecciones/06-langgraph/04-practica.md",
+      "solucion": "lecciones/06-langgraph/04-solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/06-langgraph/05-lectura.md",
+      "practica": "lecciones/06-langgraph/05-practica.md",
+      "solucion": "lecciones/06-langgraph/05-solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/06-langgraph/06-lectura.md",
+      "practica": "lecciones/06-langgraph/06-practica.md",
+      "solucion": "lecciones/06-langgraph/06-solucion.md"
+    }
+  },
+  "langsmith": {
+    "01": {
+      "lectura": "lecciones/07-langsmith/01-lectura.md",
+      "practica": "lecciones/07-langsmith/01-practica.md",
+      "solucion": "lecciones/07-langsmith/01-solucion.md"
+    },
+    "02": {
+      "lectura": "lecciones/07-langsmith/02-lectura.md",
+      "practica": "lecciones/07-langsmith/02-practica.md",
+      "solucion": "lecciones/07-langsmith/02-solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/07-langsmith/03-lectura.md",
+      "practica": "lecciones/07-langsmith/03-practica.md",
+      "solucion": "lecciones/07-langsmith/03-solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/07-langsmith/04-lectura.md",
+      "practica": "lecciones/07-langsmith/04-practica.md",
+      "solucion": "lecciones/07-langsmith/04-solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/07-langsmith/05-lectura.md",
+      "practica": "lecciones/07-langsmith/05-practica.md",
+      "solucion": "lecciones/07-langsmith/05-solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/07-langsmith/06-lectura.md",
+      "practica": "lecciones/07-langsmith/06-practica.md",
+      "solucion": "lecciones/07-langsmith/06-solucion.md"
+    }
+  },
+  "limites": {
+    "01": {
+      "lectura": "lecciones/08-limites/01-lectura.md",
+      "practica": "lecciones/08-limites/01-practica.md",
+      "solucion": "lecciones/08-limites/01-solucion.md"
+    },
+    "02": {
+      "lectura": "lecciones/08-limites/02-lectura.md",
+      "practica": "lecciones/08-limites/02-practica.md",
+      "solucion": "lecciones/08-limites/02-solucion.md"
+    },
+    "03": {
+      "lectura": "lecciones/08-limites/03-lectura.md",
+      "practica": "lecciones/08-limites/03-practica.md",
+      "solucion": "lecciones/08-limites/03-solucion.md"
+    },
+    "04": {
+      "lectura": "lecciones/08-limites/04-lectura.md",
+      "practica": "lecciones/08-limites/04-practica.md",
+      "solucion": "lecciones/08-limites/04-solucion.md"
+    },
+    "05": {
+      "lectura": "lecciones/08-limites/05-lectura.md",
+      "practica": "lecciones/08-limites/05-practica.md",
+      "solucion": "lecciones/08-limites/05-solucion.md"
+    },
+    "06": {
+      "lectura": "lecciones/08-limites/06-lectura.md",
+      "practica": "lecciones/08-limites/06-practica.md",
+      "solucion": "lecciones/08-limites/06-solucion.md"
+    }
   }
 }
