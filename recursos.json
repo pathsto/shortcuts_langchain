@@ -285,6 +285,17 @@
       "tipo": "documento",
       "revisado": null,
       "por_que": "Cómo probar un agente contra un proveedor real y qué cuesta hacerlo."
+    },
+    {
+      "id": "pydantic-strictbool",
+      "titulo": "Pydantic · StrictBool",
+      "autor": "Pydantic",
+      "url": "https://pydantic.dev/docs/validation/latest/api/pydantic/types/#pydantic.types.StrictBool",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Por qué StrictBool solo acepta los booleanos True y False."
     }
   ]
 }

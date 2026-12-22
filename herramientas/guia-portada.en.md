@@ -8,7 +8,7 @@ Reading guide · Draft 0.1.0 · 22 December 2026 · Shortcut `langchain`, target
 
 ## How to use this guide
 
-It takes about 2 h 30 in total: 112 minutes of reading and questions plus about 40 of core exercises. There are eight blocks of six short capsules, about 14 minutes of reading each, and the last capsule introduces the exercise. Each block’s core exercise adds about 5 minutes; the extensions are extra. Unit 1 is a complete introduction of about 15 minutes of reading: if that is all the time you have, read it and stop there.
+This guide contains eight units of six short capsules. Unit 1 stands on its own and takes about 15 minutes to read. The site expands unit 2 with worked examples, exercises and solutions.
 
 | Block | Topic | What you take away |
 |---|---|---|

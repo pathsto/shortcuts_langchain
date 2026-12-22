@@ -1,5 +1,5 @@
 {
-  "original": "b44a8599f5e1",
+  "original": "a10920a7b75b",
   "titulo": "The model proposes, it doesn’t run",
   "fuentes": {
     "mensajes": {
@@ -7,6 +7,9 @@
     },
     "modelos": {
       "para_que": "How a model with tools returns calls instead of running them."
+    },
+    "hitl": {
+      "para_que": "How a tool request pauses for a decision and resumes."
     }
   },
   "preguntas": {

@@ -1,9 +1,15 @@
 {
-  "original": "b356250a943d",
+  "original": "c439c15cd8a5",
   "titulo": "Project · Change the script",
   "fuentes": {
     "pruebas": {
       "para_que": "Why a script of responses lets you test the loop without spending."
+    },
+    "hitl": {
+      "para_que": "How a tool request pauses for a decision and resumes."
+    },
+    "mensajes": {
+      "para_que": "How to identify model messages."
     }
   },
   "preguntas": {

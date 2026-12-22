@@ -12,6 +12,10 @@
     {
       "ref": "modelos",
       "para_que": "with_structured_output en un modelo suelto."
+    },
+    {
+      "ref": "pydantic-strictbool",
+      "para_que": "Por qué StrictBool rechaza la cadena «True»."
     }
   ],
   "preguntas": [
@@ -19,8 +23,8 @@
       "id": "campos",
       "tipo": "abierta",
       "enunciado": "¿Para qué te sirve que el asistente devuelva accion y confirmado_por_cliente como campos?",
-      "respuesta_modelo": "Para que el código compare esos campos con el registro de la tienda y no muestre un mensaje que contradiga lo que pasó.",
-      "explicacion": "Un texto libre se lee; un dato con forma se puede comprobar automáticamente."
+      "respuesta_modelo": "Compará confirmado_por_cliente con la decisión que figura en la traza de la conversación. Contrastá accion con el resultado de la herramienta y el estado final del pedido antes de informar qué pasó.",
+      "explicacion": "La tienda registra operaciones e identificadores de pedidos. Un rechazo queda en la traza aunque la herramienta de cancelación nunca se ejecute."
     }
   ]
 }

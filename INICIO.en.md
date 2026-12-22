@@ -1,13 +1,13 @@
 ---
-original: 84d9a8db3f56
+original: 29a78f39820c
 ---
 # LangChain with a shop agent
 
-**Draft** · Shortcut · About 2 h 30 in total: 112 minutes of reading and questions in eight blocks of about 14 minutes, plus about 40 of core exercises. The extensions are extra.
+**Draft** · Shortcut · Eight units with a free local project.
 
 What does LangChain save you when you build an agent that looks up an order and only cancels after confirmation, and what is still up to you?
 
-The case is fictional: an online shop, a customer called Lucía and an order she wants to cancel. Unit 1 is an introduction of about 15 minutes of reading that stands on its own. Units 2 to 8 go deeper, one topic per block, and each ends with a project step. Read the cards, then answer from memory before checking the sample answer.
+Follow Lucía as she tries to cancel an order in a fictional online shop. Unit 1 is a self-contained introduction of about 15 minutes. Unit 2 is a continuous lesson on the site. Predict each outcome, try the exercise and open the solution to check your reasoning. Units 3 through 8 return to cards. Answer from memory before reading the sample answer.
 
 The project runs on your machine for free: the model is a scripted double, so there are no accounts or paid APIs. The framework-free version needs only Python 3.11 or newer; the LangChain versions need `pip install -r requirements.txt`. Versions checked on 22 December 2026: langchain 1.7.1, langchain-core 1.9.6 and langgraph 1.3.5.
 

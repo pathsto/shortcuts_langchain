@@ -1,9 +1,12 @@
 {
-  "original": "276811a756bc",
+  "original": "783d90a0ffb5",
   "titulo": "A model double for free testing",
   "fuentes": {
     "pruebas": {
       "para_que": "GenericFakeChatModel and the bind_tools subclass for create_agent."
+    },
+    "hitl": {
+      "para_que": "What happens when a tool call is rejected."
     }
   },
   "preguntas": {

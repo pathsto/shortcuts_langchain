@@ -1,0 +1,34 @@
+{
+  "modelo": {
+    "01": {
+      "lectura": "modelo/01-lectura.md",
+      "practica": "modelo/01-practica.md",
+      "solucion": "modelo/01-solucion.md"
+    },
+    "02": {
+      "lectura": "modelo/02-lectura.md",
+      "practica": "modelo/02-practica.md",
+      "solucion": "modelo/02-solucion.md"
+    },
+    "03": {
+      "lectura": "modelo/03-lectura.md",
+      "practica": "modelo/03-practica.md",
+      "solucion": "modelo/03-solucion.md"
+    },
+    "04": {
+      "lectura": "modelo/04-lectura.md",
+      "practica": "modelo/04-practica.md",
+      "solucion": "modelo/04-solucion.md"
+    },
+    "05": {
+      "lectura": "modelo/05-lectura.md",
+      "practica": "modelo/05-practica.md",
+      "solucion": "modelo/05-solucion.md"
+    },
+    "06": {
+      "lectura": "modelo/06-lectura.md",
+      "practica": "modelo/06-practica.md",
+      "solucion": "modelo/06-solucion.md"
+    }
+  }
+}

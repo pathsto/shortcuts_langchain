@@ -2,7 +2,7 @@
 
 [Español](README.md) · A [Paths To](https://pathsto.org) shortcut · Draft 0.1.0
 
-What does LangChain save you when you build an agent that looks up an order and only cancels after confirmation, and what is still up to you? About 2 h 30 in total: 112 minutes of reading and questions in eight blocks of about 14 minutes (48 capsules), plus about 40 of core exercises with a project that runs for free, with no accounts or paid APIs. The extensions are extra. Start with [INICIO.en.md](INICIO.en.md).
+What does LangChain handle when a shop agent looks up an order and needs confirmation to cancel it? Explore eight units with a free local project. Start with [the introduction](INICIO.en.md). The site uses `lecciones.json` to display the six readings, exercises and solutions in `modelo/` for unit 2.
 
 ## Contents
 
@@ -18,12 +18,14 @@ With Node.js 24 and a copy of the app in a sibling folder:
 
 ```sh
 git clone https://github.com/pathsto/app.git ../app
-git -C ../app checkout b8ac990f4106f25ac7a8d11e0c0bddaed6975a3e
+git -C ../app checkout a19d44c22afc0ba5a5301e432aeedab7cfd725ee
 (cd ../app && npm ci --workspaces=false --omit=dev --ignore-scripts --no-audit --no-fund)
 node herramientas/validar.mjs ../app
 ```
 
-After reviewing both versions of a file, `node herramientas/huellas.mjs ../app` writes the new fingerprint into the translation.
+The validator also checks the lessons listed in `lecciones.json`. Validation fails if the manifest is invalid, either file in a `.md` and `.en.md` pair is missing, or a translation fingerprint is out of date.
+
+Review all affected translations against their originals before running `node herramientas/huellas.mjs ../app`. This command updates all outstanding fingerprints. Then run the validator again.
 
 Project tests, from `proyecto/codigo/`: `python3 -m unittest discover -s pruebas` (with nothing installed, the LangChain tests are skipped) and, after `pip install -r requirements.txt`, all of them. CI uses `pruebas/correr.py`, which fails if the number of tests run or skipped differs from what is expected: `EXIGIR_LANGCHAIN=1 python pruebas/correr.py --esperadas 29 --omitidas 0`.
 

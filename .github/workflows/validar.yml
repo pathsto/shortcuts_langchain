@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: pathsto/app
-          ref: b8ac990f4106f25ac7a8d11e0c0bddaed6975a3e
+          ref: a19d44c22afc0ba5a5301e432aeedab7cfd725ee
           path: app
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0

@@ -8,6 +8,14 @@
     {
       "ref": "pruebas",
       "para_que": "Por qué un guion de respuestas permite probar el bucle sin gastar."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "Cómo pausar una solicitud de herramienta y retomarla con una decisión."
+    },
+    {
+      "ref": "mensajes",
+      "para_que": "Cómo identificar los mensajes del modelo."
     }
   ],
   "preguntas": [

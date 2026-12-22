@@ -1,6 +1,6 @@
 # Practice · LangChain with a shop agent
 
-One exercise per unit. Each has a **core** part, about 5 minutes on top of the block’s 14 minutes of reading, and an optional **extension**. The eight core parts add up to about 40 minutes; with the 112 minutes of reading, the shortcut takes about 2 h 30 in total. Write your answers before opening [soluciones.en.md](soluciones.en.md).
+Each unit has a **core** exercise and an optional **extension**. Write your answers before opening [the solutions](soluciones.en.md).
 
 Everything is fictional: the shop, Lucía, Tomás and the orders. Nothing uses the network, accounts, databases or paid APIs. The code keeps its Spanish names (`consultar_pedido` = look up order, `cancelar_pedido` = cancel order, `preparando` = being prepared, `enviado` = shipped).
 

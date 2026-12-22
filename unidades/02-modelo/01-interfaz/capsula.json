@@ -8,6 +8,10 @@
     {
       "ref": "modelos",
       "para_que": "init_chat_model, el formato proveedor:modelo y los métodos comunes."
+    },
+    {
+      "ref": "pruebas",
+      "para_que": "Cómo entregar respuestas prefijadas con un iterador."
     }
   ],
   "preguntas": [

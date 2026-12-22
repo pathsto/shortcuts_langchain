@@ -12,6 +12,10 @@
     {
       "ref": "modelos",
       "para_que": "Cómo un modelo con herramientas devuelve llamadas en vez de ejecutarlas."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "Cómo pausar una solicitud de herramienta y retomarla con una decisión."
     }
   ],
   "preguntas": [
