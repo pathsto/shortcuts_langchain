@@ -1,5 +1,5 @@
 {
-  "original": "68a1670eeb9b",
+  "original": "929de31eabe8",
   "recursos": {
     "lc-overview": {
       "titulo": "LangChain overview",
@@ -104,6 +104,10 @@
     "pruebas-integracion": {
       "titulo": "Integration testing",
       "por_que": "How to test an agent against a real provider and what it costs."
+    },
+    "pydantic-strictbool": {
+      "titulo": "Pydantic · StrictBool",
+      "por_que": "Why StrictBool accepts only the booleans True and False."
     }
   }
 }

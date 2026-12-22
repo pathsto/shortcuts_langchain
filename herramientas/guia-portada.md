@@ -8,7 +8,7 @@ Guía de lectura para Marcos · Borrador 0.1.0 · 22 de diciembre de 2026 · Ata
 
 ## Cómo usar esta guía
 
-Son unas 2 h 30 en total: 112 minutos de lectura y preguntas más unos 40 de práctica mínima. Hay ocho bloques de seis cápsulas cortas, de unos 14 minutos de lectura cada uno, y la última cápsula presenta la práctica. La práctica mínima de cada bloque suma unos 5 minutos; las ampliaciones van aparte. La unidad 1 es una introducción completa de unos 15 minutos de lectura: si solo tenés ese tiempo, leé esa y pará ahí.
+Esta guía reúne ocho unidades de seis cápsulas breves. La unidad 1 se sostiene sola y lleva unos 15 minutos de lectura. El sitio amplía las unidades 2 a 8 con lecturas de corrido, ejemplos trabajados, prácticas y soluciones. Los minutos que acompañan a cada cápsula son los declarados para el texto breve de esta guía. No incluyen esas lecturas ni sus prácticas, que todavía no tienen un tiempo medido.
 
 | Bloque | Tema | Qué te llevás |
 |---|---|---|

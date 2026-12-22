@@ -1,0 +1,1 @@
+La pausa ocurre antes de ejecutar. Al aprobar A-1002 se habilita un intento y esta vez el estado permite cancelar. En X hay una pausa, cero ejecuciones y cero cambios. En Y hay una pausa, una ejecución y cero cambios. Guardá la decisión vinculada a la solicitud y, si se ejecutó, el resultado de la operación. Así podés explicar por qué Y conserva la fecha aun con aprobación.

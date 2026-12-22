@@ -1,6 +1,6 @@
 # Prácticas · LangChain con un agente de tienda
 
-Una práctica por unidad. Cada una tiene una parte **mínima**, de unos 5 minutos que se suman a los 14 de lectura del bloque, y una **ampliación** optativa. Las ocho mínimas suman unos 40 minutos; con los 112 de lectura, el atajo lleva unas 2 h 30 en total. Escribí tus respuestas antes de abrir [soluciones.md](soluciones.md).
+Cada unidad tiene una práctica **mínima** y una **ampliación** optativa. Escribí tus respuestas antes de abrir [las soluciones](soluciones.md).
 
 Todo es ficticio: la tienda, Lucía, Tomás y los pedidos. Nada usa red, cuentas, bases de datos ni APIs pagas.
 

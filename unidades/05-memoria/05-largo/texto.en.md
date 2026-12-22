@@ -5,7 +5,7 @@ Two different problems often get called “memory”.
 
 ## Remembering across conversations
 
-A thread’s memory ends with the thread. To remember something across conversations, such as Lucía preferring to collect in store, LangChain uses a **store**, passed to `create_agent` with `store=` and organised by namespaces and keys. What you keep there is personal data: decide what goes in and for how long.
+A thread’s memory ends with the thread. To remember something across conversations, such as Lucía preferring to collect at a branch, LangChain uses a **store**, passed to `create_agent` with `store=` and organised by namespaces and keys. What you keep there is personal data: decide what goes in and for how long.
 
 ## Conversations that get too long {ejemplo}
 

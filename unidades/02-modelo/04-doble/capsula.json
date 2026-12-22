@@ -8,6 +8,10 @@
     {
       "ref": "pruebas",
       "para_que": "GenericFakeChatModel y la subclase con bind_tools para create_agent."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "Qué ocurre al rechazar una llamada."
     }
   ],
   "preguntas": [

@@ -1,9 +1,12 @@
 {
-  "original": "cff9b158545c",
+  "original": "8aee4a9007d2",
   "titulo": "One interface for many models",
   "fuentes": {
     "modelos": {
       "para_que": "init_chat_model, the provider:model format and the shared methods."
+    },
+    "pruebas": {
+      "para_que": "How to supply scripted replies with an iterator."
     }
   },
   "preguntas": {

@@ -1,5 +1,5 @@
 {
-  "original": "d1cdf91e34ed",
+  "original": "0b6c9f4fad3a",
   "titulo": "Answers with a fixed shape",
   "fuentes": {
     "salida-estructurada": {
@@ -7,13 +7,16 @@
     },
     "modelos": {
       "para_que": "with_structured_output on a standalone model."
+    },
+    "pydantic-strictbool": {
+      "para_que": "Why StrictBool rejects the string \"True\"."
     }
   },
   "preguntas": {
     "campos": {
-      "enunciado": "Why is it useful for the assistant to return accion and confirmado_por_cliente as fields?",
-      "explicacion": "Free text can be read; shaped data can be checked automatically.",
-      "respuesta_modelo": "So the code can compare those fields with the shop’s records and avoid showing a message that contradicts what happened."
+      "enunciado": "Why would you ask for action and confirmed_by_customer as separate fields?",
+      "explicacion": "The shop log records operations and order IDs. A rejection appears in the trace even when the cancellation tool never runs.",
+      "respuesta_modelo": "Check confirmed_by_customer against the decision in the conversation trace. Check action against the tool result and the order’s final status before telling the customer what happened."
     }
   }
 }

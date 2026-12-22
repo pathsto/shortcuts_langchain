@@ -1,0 +1,1 @@
+En la tabla modificada hay cuatro intentos y una consulta. La falla extra ocurrió después de la lectura. Para los horarios se iniciaron dos turnos y hubo tres intentos, uno exitoso y dos fallidos. La lectura ocurrió una vez. Aunque el horario esté en el historial, falta la respuesta final del modelo. La aplicación podría mostrar un aviso propio.

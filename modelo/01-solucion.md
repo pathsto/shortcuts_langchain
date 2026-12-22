@@ -1,0 +1,1 @@
+La segunda línea contiene la consulta. El texto solo ocultaría esa diferencia. En la librería pasa C. A afirma algo sin consultar y B eligió una herramienta que solo informa precios. Todavía falta ejecutar la consulta, comprobar disponibilidad y obtener la confirmación del sistema de reservas. Incluso una existencia positiva podría cambiar entre esos pasos.
