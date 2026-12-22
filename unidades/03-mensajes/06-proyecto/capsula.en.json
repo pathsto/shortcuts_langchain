@@ -1,0 +1,19 @@
+{
+  "original": "5d785435a5f8",
+  "titulo": "Project · Read the messages",
+  "fuentes": {
+    "hitl": {
+      "para_que": "The text of the ToolMessage a rejection produces."
+    },
+    "pypi": {
+      "para_que": "The LangChain version the project installs."
+    }
+  },
+  "preguntas": {
+    "quien-escribe": {
+      "enunciado": "In case 2 of con_langchain.py, what does the cancelar_pedido ToolMessage say, and who wrote it?",
+      "explicacion": "The rejection becomes a message for the model. The shop received the lookup, but never receives the cancellation.",
+      "respuesta_modelo": "“User rejected the tool call for `cancelar_pedido` with reason: La persona no confirmó la cancelación.” HumanInTheLoopMiddleware wrote it, because the tool never ran."
+    }
+  }
+}

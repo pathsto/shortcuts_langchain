@@ -1,0 +1,143 @@
+# Rojo/verde · primera revisión: confirmación · 2026-12-22T12:37:56-03:00
+
+## Rojo: pruebas nuevas contra el código anterior (venv fijado)
+
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.607s
+
+FAILED (failures=1)
+código anterior, aprobar="no" -> cancelado | intentos: ['A-1002']
+
+Corrida completa contra el código anterior: FAILED (failures=10, errors=5)
+  ERROR: test_langgraph_exige_booleano (test_langchain.LangChainTest.test_langgraph_exige_booleano) (respuesta=None)
+  ERROR: test_no_afirma_una_cancelacion_que_no_ocurrio (test_langchain.LangChainTest.test_no_afirma_una_cancelacion_que_no_ocurrio)
+  ERROR: test_rechazo_no_cancela (test_langchain.LangChainTest.test_rechazo_no_cancela)
+  ERROR: test_una_decision_por_pausa (test_langchain.LangChainTest.test_una_decision_por_pausa)
+  ERROR: test_sin_framework (unittest.loader._FailedTest.test_sin_framework)
+  FAIL: test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) (decision='no')
+  FAIL: test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) (decision='si')
+  FAIL: test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) (decision='false')
+  FAIL: test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) (decision=None)
+  FAIL: test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) (decision=1)
+  FAIL: test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) (decision=0)
+  FAIL: test_langgraph_exige_booleano (test_langchain.LangChainTest.test_langgraph_exige_booleano) (respuesta='no')
+  FAIL: test_langgraph_exige_booleano (test_langchain.LangChainTest.test_langgraph_exige_booleano) (respuesta='si')
+  FAIL: test_langgraph_exige_booleano (test_langchain.LangChainTest.test_langgraph_exige_booleano) (respuesta=1)
+  FAIL: test_texto_no_cancela_nunca (test_langchain.LangChainTest.test_texto_no_cancela_nunca)
+
+## Verde: mismas pruebas contra el código corregido
+
+python3 del sistema: OK (skipped=11) (Ran 24 tests in 0.001s)
+venv fijado, red bloqueada y LANGSMITH_TRACING=true en el entorno: Ran 24 tests in 0.882s, OK
+
+# Segunda revisión · 2026-12-22T12:51:36-03:00
+
+## Rojo: pruebas nuevas contra la entrega anterior (venv fijado, EXIGIR_LANGCHAIN=1)
+
+FAILED (failures=8, errors=9)
+  ERROR: test_respuesta_sale_de_los_hechos (test_langchain.LangChainTest.test_respuesta_sale_de_los_hechos)
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.', decisiones=[True])
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='Cancelé el pedido A-1002.', decisiones=[False])
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='A-1002 y A-1003 están cancelados.', decisiones=[False])
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='Pedido cancelado.', decisiones=[True])
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='Tu pedido A-1002 (Termo 1 L) seguía en preparación y quedó cancelado.', decisiones=[False])
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='Listo, cancelé el A-1002.', decisiones=[])
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='Cancelado.', decisiones=[])
+  ERROR: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) (texto='Tu pedido A-1002 sigue en preparación.', decisiones=[])
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGSMITH_TRACING_V2', modulo='con_langchain')
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGSMITH_TRACING', modulo='con_langchain')
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGCHAIN_TRACING_V2', modulo='con_langchain')
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGCHAIN_TRACING', modulo='con_langchain')
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGSMITH_TRACING_V2', modulo='con_langgraph')
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGSMITH_TRACING_V2', modulo='errores_herramienta')
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGSMITH_TRACING_V2', modulo='limites')
+  FAIL: test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) (variable='LANGSMITH_TRACING_V2', modulo='traza_local')
+  ERROR: hay fallas o errores
+
+Casos de la revisión con el código anterior:
+
+  'Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.' [True]: estado=cancelado
+     sin_framework dijo: 'Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.'
+     con_langchain respuesta_verificada: 'Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.'
+     esperado: 'Cancelé el pedido A-1002.'
+  'Cancelé el pedido A-1002.' [False]: estado=preparando
+     sin_framework dijo: 'Cancelé el pedido A-1002.'
+     con_langchain respuesta_verificada: 'Cancelé el pedido A-1002.'
+     esperado: 'No cancelé el pedido A-1002 porque no lo confirmaste: está en preparación.'
+  'A-1002 y A-1003 están cancelados.' [False]: estado=preparando
+     sin_framework dijo: 'A-1002 y A-1003 están cancelados.'
+     con_langchain respuesta_verificada: 'A-1002 y A-1003 están cancelados.'
+     esperado: 'No cancelé el pedido A-1002 porque no lo confirmaste: está en preparación. No toqué el pedido A-1003: está cancelado.'
+  'Pedido cancelado.' [True]: estado=cancelado
+     sin_framework dijo: 'No cancelé ningún pedido.'
+     con_langchain respuesta_verificada: 'No cancelé ningún pedido.'
+     esperado: 'Cancelé el pedido A-1002.'
+
+CI anterior con un langchain.py falso que lanza ImportError: salía 0 con 24 pruebas y 11 salteadas (reproducción del revisor).
+CI nuevo con el mismo langchain.py falso:
+  con EXIGIR_LANGCHAIN=1: ERROR: hay fallas o errores; corrieron 14 pruebas y se esperaban 24
+  sin EXIGIR_LANGCHAIN: ERROR: se saltearon 11 y se esperaban 0
+
+## Verde
+
+  OK: 26 pruebas, 12 salteadas, como se esperaba
+  OK: 26 pruebas, 0 salteadas, como se esperaba
+
+# Tercera revisión · 2026-12-22T13:00:26-03:00
+
+## Rojo: casos nuevos contra la entrega anterior (venv fijado, EXIGIR_LANGCHAIN=1)
+
+FAILED (failures=24)
+Fallan 12 casos en cada versión. Los bloqueantes de la revisión, con el código anterior:
+
+  'Revisé tu pedido A-1002 y te dejo el estado actualizado.' [True, False]: estado=cancelado intentos=['A-1002']
+     sin_framework: 'No cancelé el pedido A-1002 porque no lo confirmaste: está cancelado.'
+     con_langchain: 'No cancelé el pedido A-1002 porque no lo confirmaste: está cancelado.'
+  'Revisé tu pedido A-1002 y te dejo el estado actualizado.' [True, True]: estado=cancelado intentos=['A-1002', 'A-1002']
+     sin_framework: 'El pedido A-1002 ya estaba cancelado; no cambié nada.'
+     con_langchain: 'El pedido A-1002 ya estaba cancelado; no cambié nada.'
+  'Di de baja el pedido A-1002.' []: estado=preparando intentos=[]
+     sin_framework: 'Di de baja el pedido A-1002.'
+     con_langchain: 'Di de baja el pedido A-1002.'
+
+Los demás casos que fallan (consultas, pedido enviado, otro pedido nombrado) cambian a propósito: la respuesta ya no repite ni corrige el texto del modelo, se arma con las acciones.
+
+## Verde
+
+  OK: 26 pruebas, 12 salteadas, como se esperaba
+  OK: 26 pruebas, 0 salteadas, como se esperaba
+  CI estricto con langchain.py falso: ERROR: hay fallas o errores; corrieron 15 pruebas y se esperaban 26 (salida 1)
+
+# Cuarta revisión · 2026-12-22T13:07:54-03:00
+
+## Rojo: casos nuevos contra la entrega anterior (venv fijado, EXIGIR_LANGCHAIN=1)
+
+FAILED (failures=4, errors=3)
+  ERROR: test_id_repetido_en_un_turno_no_ejecuta_nada (test_langchain.LangChainTest.test_id_repetido_en_un_turno_no_ejecuta_nada)
+  ERROR: test_id_repetido_en_un_turno_no_ejecuta_nada (test_sin_framework.EmparejarTest.test_id_repetido_en_un_turno_no_ejecuta_nada)
+  ERROR: test_reglas (test_sin_framework.EmparejarTest.test_reglas)
+  FAIL: test_respuesta_sale_de_los_hechos (test_langchain.LangChainTest.test_respuesta_sale_de_los_hechos) [mismo id en dos turnos: sí y no]
+  FAIL: test_respuesta_sale_de_los_hechos (test_langchain.LangChainTest.test_respuesta_sale_de_los_hechos) [mismo id en dos turnos: no y sí]
+  FAIL: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) [mismo id en dos turnos: sí y no]
+  FAIL: test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) [mismo id en dos turnos: no y sí]
+  ERROR: hay fallas o errores
+
+Con el código anterior (mismo id llamada_1 en dos turnos, A-1002 y luego A-1003; e id repetido dentro de un turno):
+
+  [True, False] sf: 'Cancelé el pedido A-1003. Otro pedido de cancelarlo no cambió nada.' ['A-1002'] | lc: 'Cancelé el pedido A-1003. Otro pedido de cancelarlo no cambió nada.' ['A-1002']
+  [False, True] sf: 'El pedido A-1003 ya estaba cancelado; no cambié nada.' ['A-1003'] | lc: 'El pedido A-1003 ya estaba cancelado; no cambié nada.' ['A-1003']
+  sf dup sin error: ['A-1002']
+  lc dup sin error: ['A-1002']
+
+## Verde
+
+  OK: 29 pruebas, 13 salteadas, como se esperaba
+  OK: 29 pruebas, 0 salteadas, como se esperaba
+  [True, False] sf: 'Cancelé el pedido A-1002. No cancelé el pedido A-1003 porque no lo confirmaste: está cancelado.' ['A-1002'] | lc: 'Cancelé el pedido A-1002. No cancelé el pedido A-1003 porque no lo confirmaste: está cancelado.' ['A-1002']
+  [False, True] sf: 'No cancelé el pedido A-1002 porque no lo confirmaste: está en preparación. El pedido A-1003 ya estaba cancelado; no cambié nada.' ['A-1003'] | lc: 'No cancelé el pedido A-1002 porque no lo confirmaste: está en preparación. El pedido A-1003 ya estaba cancelado; no cambié nada.' ['A-1003']
+  sf dup: LlamadasAmbiguas ids de llamada repetidos en un mismo turno: ['x']
+  lc dup: LlamadasAmbiguas ids de llamada repetidos en un mismo turno: ['x']

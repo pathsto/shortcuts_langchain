@@ -1,0 +1,39 @@
+{
+  "id": "intro/01",
+  "titulo": "¿Qué es LangChain y cuándo conviene?",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "lc-overview",
+      "para_que": "Qué es create_agent y la idea de modelo más arnés."
+    },
+    {
+      "ref": "productos",
+      "para_que": "Cuándo conviene un framework de agentes como LangChain."
+    },
+    {
+      "ref": "anthropic-agentes",
+      "para_que": "Por qué empezar llamando a la API directamente."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "cuando",
+      "tipo": "abierta",
+      "enunciado": "Nombrá una situación donde LangChain te ahorra trabajo y otra donde alcanza con llamar al modelo directamente.",
+      "respuesta_modelo": "Ahorra trabajo en un agente con varias herramientas, pausas o cambio de proveedor. Alcanza con el SDK del proveedor para una sola llamada sin herramientas, como resumir un texto.",
+      "explicacion": "LangChain suma valor cuando hay bucle, herramientas y estado. Para una llamada única, la capa extra no compensa."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "resenas",
+      "tipo": "abierta",
+      "enunciado": "Un equipo quiere clasificar 200 reseñas por sentimiento, con una llamada al modelo por reseña. ¿Le conviene LangChain?",
+      "respuesta_modelo": "No hace falta: no hay herramientas ni bucle. Alcanza con el SDK del proveedor, y LangChain sería una capa más.",
+      "explicacion": "El criterio es si hay bucle, herramientas o estado que administrar. Acá no hay ninguno de los tres."
+    }
+  ]
+}

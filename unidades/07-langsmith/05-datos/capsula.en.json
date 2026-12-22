@@ -1,0 +1,19 @@
+{
+  "original": "12aceb953821",
+  "titulo": "What shouldn’t go into a trace",
+  "fuentes": {
+    "ls-mascara": {
+      "para_que": "How to hide or mask inputs and outputs before sending them."
+    },
+    "middleware": {
+      "para_que": "PIIMiddleware for detecting and masking personal data."
+    }
+  },
+  "preguntas": {
+    "privacidad": {
+      "enunciado": "Lucía’s trace includes her name and the product she bought. What would you do before turning on LangSmith for the shop?",
+      "explicacion": "A trace is a copy of the conversation stored somewhere else. Decide what gets copied before switching it on.",
+      "respuesta_modelo": "I would review which personal data passes through the agent, hide or mask it before sending, and confirm that the privacy policy allows sending it to a third party."
+    }
+  }
+}

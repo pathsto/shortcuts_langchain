@@ -1,0 +1,23 @@
+{
+  "original": "32762d95be0f",
+  "titulo": "In memory or in a database",
+  "fuentes": {
+    "hitl": {
+      "para_que": "The recommendation of a persistent checkpointer in production."
+    },
+    "pruebas": {
+      "para_que": "InMemorySaver for tests."
+    }
+  },
+  "preguntas": {
+    "reinicio": {
+      "enunciado": "The server restarts while Lucía is deciding. With InMemorySaver, what happens to her pause?",
+      "explicacion": "InMemorySaver lives in the process’s memory. When the process ends, the state of every thread disappears.",
+      "opciones": [
+        "It resumes by itself afterwards",
+        "It is lost with the rest of the state",
+        "It stays stored in LangSmith"
+      ]
+    }
+  }
+}

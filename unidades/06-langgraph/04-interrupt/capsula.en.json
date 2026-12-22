@@ -1,0 +1,20 @@
+{
+  "original": "62983e33c2e9",
+  "titulo": "interrupt() and Command",
+  "fuentes": {
+    "interrupciones": {
+      "para_que": "What interrupt() needs, what it returns and how to resume."
+    }
+  },
+  "preguntas": {
+    "valor": {
+      "enunciado": "In the confirmar node, what value does respuesta have when you resume with Command(resume=\"no\")?",
+      "explicacion": "The resume value is what interrupt() returns when the node runs again.",
+      "opciones": [
+        "\"no\"",
+        "None",
+        "The whole state"
+      ]
+    }
+  }
+}

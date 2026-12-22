@@ -1,0 +1,19 @@
+{
+  "original": "cbacf32282d8",
+  "titulo": "Describing a tool well",
+  "fuentes": {
+    "herramientas": {
+      "para_que": "Why the docstring should be informative and concise."
+    },
+    "anthropic-agentes": {
+      "para_que": "The appendix on writing tool definitions."
+    }
+  },
+  "preguntas": {
+    "reescribir": {
+      "enunciado": "Rewrite the description “Searches orders.” so the model knows when to use the tool and which argument to pass.",
+      "explicacion": "A good description says what it returns, when to use it and what shape each argument takes.",
+      "respuesta_modelo": "“Returns an order’s status and product. Use it when the customer asks about an order. pedido_id: the order code, for example A-1002.”"
+    }
+  }
+}

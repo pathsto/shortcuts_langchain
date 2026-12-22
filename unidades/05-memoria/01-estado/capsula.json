@@ -1,0 +1,26 @@
+{
+  "id": "memoria/01",
+  "titulo": "El estado del agente",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "memoria",
+      "para_que": "El estado del agente como memoria de corto plazo y cuándo se lee y se actualiza."
+    },
+    {
+      "ref": "agentes",
+      "para_que": "state_schema para sumar campos propios al estado."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "campos",
+      "tipo": "abierta",
+      "enunciado": "En sin_framework.py, ¿qué campos tiene el estado además de los mensajes y para qué sirve cada uno?",
+      "respuesta_modelo": "pendiente guarda la llamada que espera confirmación; llamadas_modelo cuenta para el tope; fin dice por qué terminó y traza guarda los pasos para leerlos después.",
+      "explicacion": "El estado es todo lo que el bucle necesita para seguir donde quedó, no solo la conversación."
+    }
+  ]
+}

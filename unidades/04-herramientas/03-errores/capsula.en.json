@@ -1,0 +1,23 @@
+{
+  "original": "792afbfa2c38",
+  "titulo": "When a tool fails",
+  "fuentes": {
+    "herramientas": {
+      "para_que": "Error handling with middleware and wrap_tool_call."
+    },
+    "middleware": {
+      "para_que": "ToolRetryMiddleware and ToolErrorMiddleware."
+    }
+  },
+  "preguntas": {
+    "excepcion": {
+      "enunciado": "In LangChain 1.7.1, without error middleware, consultar_pedido raises ConnectionError. What happens?",
+      "explicacion": "That is how it behaved in the test on 22 December 2026. Invalid arguments go back to the model as an error; an exception inside the tool stops the run.",
+      "opciones": [
+        "The model gets an error and goes on",
+        "The run stops with the exception",
+        "LangChain retries six times"
+      ]
+    }
+  }
+}

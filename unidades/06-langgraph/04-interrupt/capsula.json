@@ -1,0 +1,27 @@
+{
+  "id": "langgraph/04",
+  "titulo": "interrupt() y Command",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "interrupciones",
+      "para_que": "Qué necesita interrupt(), qué devuelve y cómo se retoma."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "valor",
+      "tipo": "opcion",
+      "enunciado": "En el nodo confirmar, ¿qué valor tiene respuesta al retomar con Command(resume=\"no\")?",
+      "opciones": [
+        "\"no\"",
+        "None",
+        "El estado completo"
+      ],
+      "correcta": 0,
+      "explicacion": "El valor de resume es lo que devuelve interrupt() cuando el nodo vuelve a correr."
+    }
+  ]
+}

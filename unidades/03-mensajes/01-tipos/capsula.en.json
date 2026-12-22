@@ -1,0 +1,16 @@
+{
+  "original": "8510d4d5e091",
+  "titulo": "Four message types",
+  "fuentes": {
+    "mensajes": {
+      "para_que": "The SystemMessage, HumanMessage, AIMessage and ToolMessage types, and the dictionary format."
+    }
+  },
+  "preguntas": {
+    "contar": {
+      "enunciado": "In the case 1 conversation, not counting the system message, how many messages of each type are there at the end?",
+      "explicacion": "Each tool request from the model is followed by that tool’s result.",
+      "respuesta_modelo": "One human, three from the model (two tool requests and the final reply) and two tool messages."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "modelo/05",
+  "titulo": "Respuestas con forma fija",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "salida-estructurada",
+      "para_que": "response_format en create_agent y los tipos de esquema admitidos."
+    },
+    {
+      "ref": "modelos",
+      "para_que": "with_structured_output en un modelo suelto."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "campos",
+      "tipo": "abierta",
+      "enunciado": "¿Para qué te sirve que el asistente devuelva accion y confirmado_por_cliente como campos?",
+      "respuesta_modelo": "Para que el código compare esos campos con el registro de la tienda y no muestre un mensaje que contradiga lo que pasó.",
+      "explicacion": "Un texto libre se lee; un dato con forma se puede comprobar automáticamente."
+    }
+  ]
+}

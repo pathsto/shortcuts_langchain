@@ -1,0 +1,22 @@
+{
+  "id": "langsmith/02",
+  "titulo": "Run, traza, hilo y trayectoria",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "ls-conceptos",
+      "para_que": "Las definiciones de run, traza, hilo y trayectoria."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "contar",
+      "tipo": "abierta",
+      "enunciado": "La conversación de Lucía tuvo una pausa. ¿Cuántas trazas y cuántos hilos esperás ver?",
+      "respuesta_modelo": "Dos trazas, una por invocación (antes y después del «sí»), dentro de un solo hilo.",
+      "explicacion": "Cada invocación del agente es una operación y produce una traza. El hilo las agrupa por conversación."
+    }
+  ]
+}

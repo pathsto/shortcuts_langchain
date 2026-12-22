@@ -1,0 +1,22 @@
+{
+  "id": "langgraph/05",
+  "titulo": "El nodo vuelve a empezar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "interrupciones",
+      "para_que": "Las reglas de las interrupciones y los efectos antes de interrupt()."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "antes",
+      "tipo": "abierta",
+      "enunciado": "Alguien mueve tienda.cancelar() antes de interrupt() en el nodo confirmar «para ganar tiempo». ¿Qué pasa?",
+      "respuesta_modelo": "Se cancela antes de preguntar y, al retomar, el nodo corre de nuevo y vuelve a llamar a cancelar, aunque la respuesta sea «no». La confirmación pierde sentido; solo la idempotencia de la tienda evita un daño doble.",
+      "explicacion": "Así lo muestra efecto_antes_de_interrupt.py: con respuesta «no», el pedido queda cancelado y hay dos intentos."
+    }
+  ]
+}

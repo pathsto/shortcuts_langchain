@@ -1,0 +1,19 @@
+{
+  "original": "d1cdf91e34ed",
+  "titulo": "Answers with a fixed shape",
+  "fuentes": {
+    "salida-estructurada": {
+      "para_que": "response_format in create_agent and the supported schema types."
+    },
+    "modelos": {
+      "para_que": "with_structured_output on a standalone model."
+    }
+  },
+  "preguntas": {
+    "campos": {
+      "enunciado": "Why is it useful for the assistant to return accion and confirmado_por_cliente as fields?",
+      "explicacion": "Free text can be read; shaped data can be checked automatically.",
+      "respuesta_modelo": "So the code can compare those fields with the shop’s records and avoid showing a message that contradicts what happened."
+    }
+  }
+}

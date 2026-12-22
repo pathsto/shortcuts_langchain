@@ -1,0 +1,27 @@
+{
+  "id": "herramientas/01",
+  "titulo": "De función a herramienta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "herramientas",
+      "para_que": "Cómo @tool usa el nombre, el docstring y las anotaciones de tipo."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "ve",
+      "tipo": "opcion",
+      "enunciado": "¿Qué parte de consultar_pedido lee el modelo para decidir si usarla?",
+      "opciones": [
+        "El cuerpo de la función",
+        "El nombre, la descripción y los tipos",
+        "El resultado de la última vez"
+      ],
+      "correcta": 1,
+      "explicacion": "El modelo recibe el esquema de la herramienta: nombre, descripción y argumentos con sus tipos. Tu código no viaja."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "original": "f70009534539",
+  "titulo": "Long memory and long history",
+  "fuentes": {
+    "memoria-larga": {
+      "para_que": "Memory across conversations with a store."
+    },
+    "middleware": {
+      "para_que": "SummarizationMiddleware for summarising history."
+    }
+  },
+  "preguntas": {
+    "guardar": {
+      "enunciado": "Would you store in the agent’s long-term memory that Lucía cancelled order A-1002? Why?",
+      "explicacion": "Copying business data into the agent’s memory creates two versions that can contradict each other.",
+      "respuesta_modelo": "There is no need: that fact is already in the shop’s records, which are the source of truth. The agent’s memory would hold, at most, a preference the shop doesn’t store."
+    }
+  }
+}

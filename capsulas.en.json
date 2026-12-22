@@ -1,0 +1,191 @@
+{
+  "original": "01d8986e4a75",
+  "titulo": "LangChain with a shop agent",
+  "descripcion": "What does LangChain save you when you build an agent that looks up an order and only cancels after confirmation, and what is still up to you?",
+  "unidades": {
+    "intro": {
+      "titulo": "Introduction: LangChain in 15 minutes",
+      "capsulas": {
+        "1": {
+          "titulo": "What LangChain is and when it helps"
+        },
+        "2": {
+          "titulo": "Model, tool and loop"
+        },
+        "3": {
+          "titulo": "Worked example: the case without a framework"
+        },
+        "4": {
+          "titulo": "The same case with LangChain"
+        },
+        "5": {
+          "titulo": "LangChain, LangGraph and LangSmith"
+        },
+        "6": {
+          "titulo": "Practice · Decide and read a trace"
+        }
+      }
+    },
+    "modelo": {
+      "titulo": "The model",
+      "capsulas": {
+        "1": {
+          "titulo": "One interface for many models"
+        },
+        "2": {
+          "titulo": "Temperature, caps and retries"
+        },
+        "3": {
+          "titulo": "The model proposes, it doesn’t run"
+        },
+        "4": {
+          "titulo": "A model double for free testing"
+        },
+        "5": {
+          "titulo": "Answers with a fixed shape"
+        },
+        "6": {
+          "titulo": "Project · Change the script"
+        }
+      }
+    },
+    "mensajes": {
+      "titulo": "Messages",
+      "capsulas": {
+        "1": {
+          "titulo": "Four message types"
+        },
+        "2": {
+          "titulo": "Every call gets an answer"
+        },
+        "3": {
+          "titulo": "content, text and content_blocks"
+        },
+        "4": {
+          "titulo": "The system message is not a barrier"
+        },
+        "5": {
+          "titulo": "History grows on every turn"
+        },
+        "6": {
+          "titulo": "Project · Read the messages"
+        }
+      }
+    },
+    "herramientas": {
+      "titulo": "Tools",
+      "capsulas": {
+        "1": {
+          "titulo": "From function to tool"
+        },
+        "2": {
+          "titulo": "Describing a tool well"
+        },
+        "3": {
+          "titulo": "When a tool fails"
+        },
+        "4": {
+          "titulo": "Reading is not the same as changing"
+        },
+        "5": {
+          "titulo": "Cancelling twice without breaking anything"
+        },
+        "6": {
+          "titulo": "Project · A new tool"
+        }
+      }
+    },
+    "memoria": {
+      "titulo": "State and memory",
+      "capsulas": {
+        "1": {
+          "titulo": "The agent’s state"
+        },
+        "2": {
+          "titulo": "Checkpointer and thread_id"
+        },
+        "3": {
+          "titulo": "Pausing and resuming"
+        },
+        "4": {
+          "titulo": "In memory or in a database"
+        },
+        "5": {
+          "titulo": "Long memory and long history"
+        },
+        "6": {
+          "titulo": "Project · Two customers at once"
+        }
+      }
+    },
+    "langgraph": {
+      "titulo": "LangGraph",
+      "capsulas": {
+        "1": {
+          "titulo": "What LangGraph adds"
+        },
+        "2": {
+          "titulo": "Agent or workflow"
+        },
+        "3": {
+          "titulo": "The cancellation graph"
+        },
+        "4": {
+          "titulo": "interrupt() and Command"
+        },
+        "5": {
+          "titulo": "The node starts over"
+        },
+        "6": {
+          "titulo": "Project · The order changes during the pause"
+        }
+      }
+    },
+    "langsmith": {
+      "titulo": "LangSmith",
+      "capsulas": {
+        "1": {
+          "titulo": "What LangSmith is"
+        },
+        "2": {
+          "titulo": "Run, trace, thread and trajectory"
+        },
+        "3": {
+          "titulo": "Turning it on without touching the code"
+        },
+        "4": {
+          "titulo": "A home-made trace, no account"
+        },
+        "5": {
+          "titulo": "What shouldn’t go into a trace"
+        },
+        "6": {
+          "titulo": "Project · Read your trace"
+        }
+      }
+    },
+    "limites": {
+      "titulo": "Limits and costs",
+      "capsulas": {
+        "1": {
+          "titulo": "Where the cost comes from"
+        },
+        "2": {
+          "titulo": "Measuring tokens"
+        },
+        "3": {
+          "titulo": "Caps so the loop ends"
+        },
+        "4": {
+          "titulo": "What LangChain doesn’t give you"
+        },
+        "5": {
+          "titulo": "Testing for free, and when to pay"
+        },
+        "6": {
+          "titulo": "Final project · With or without LangChain?"
+        }
+      }
+    }
+  }
+}

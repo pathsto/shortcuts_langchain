@@ -1,0 +1,19 @@
+{
+  "original": "031612902ed0",
+  "titulo": "Practice · Decide and read a trace",
+  "fuentes": {
+    "anthropic-agentes": {
+      "para_que": "When a framework adds a layer you don’t need."
+    },
+    "ls-conceptos": {
+      "para_que": "What a trace is and which steps it records."
+    }
+  },
+  "preguntas": {
+    "traza": {
+      "enunciado": "In the simulated trace, what went wrong and where would you fix it?",
+      "explicacion": "A trace separates the model’s decisions from real effects. Here the effect was right and the message was wrong. With a real model, you catch that by evaluating traces.",
+      "respuesta_modelo": "The gate and the shop worked: a shipped order was not cancelled. The final reply failed, because it contradicts the result of step 6. I would fix it with a test that compares the reply with the tool result, and by not offering to cancel a shipped order."
+    }
+  }
+}

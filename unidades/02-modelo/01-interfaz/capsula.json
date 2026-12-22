@@ -1,0 +1,22 @@
+{
+  "id": "modelo/01",
+  "titulo": "Una interfaz para muchos modelos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "modelos",
+      "para_que": "init_chat_model, el formato proveedor:modelo y los métodos comunes."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "cambiar",
+      "tipo": "abierta",
+      "enunciado": "Si cambiás el modelo de Anthropic por el de otro proveedor en create_agent, ¿qué sigue igual y qué tenés que volver a comprobar?",
+      "respuesta_modelo": "Sigue igual el código del agente: herramientas, bucle y confirmación. Hay que volver a comprobar qué decide el modelo nuevo, cuánto cuesta y cuánto tarda, con los mismos casos.",
+      "explicacion": "La interfaz común iguala la forma de llamar, no el comportamiento del modelo."
+    }
+  ]
+}

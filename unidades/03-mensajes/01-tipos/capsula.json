@@ -1,0 +1,22 @@
+{
+  "id": "mensajes/01",
+  "titulo": "Cuatro tipos de mensaje",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "mensajes",
+      "para_que": "Los tipos SystemMessage, HumanMessage, AIMessage y ToolMessage, y el formato de diccionario."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "contar",
+      "tipo": "abierta",
+      "enunciado": "En la conversación del caso 1, sin contar el mensaje de sistema, ¿cuántos mensajes de cada tipo hay al terminar?",
+      "respuesta_modelo": "Uno humano, tres del modelo (dos con pedidos de herramienta y la respuesta final) y dos de herramienta.",
+      "explicacion": "Cada pedido de herramienta del modelo queda seguido por el resultado de esa herramienta."
+    }
+  ]
+}

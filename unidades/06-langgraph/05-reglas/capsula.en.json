@@ -1,0 +1,16 @@
+{
+  "original": "1ed46c943f7b",
+  "titulo": "The node starts over",
+  "fuentes": {
+    "interrupciones": {
+      "para_que": "The rules of interrupts and side effects before interrupt()."
+    }
+  },
+  "preguntas": {
+    "antes": {
+      "enunciado": "Someone moves tienda.cancelar() before interrupt() in the confirmar node “to save time”. What happens?",
+      "explicacion": "efecto_antes_de_interrupt.py shows it: with a “no”, the order ends up cancelled and there are two attempts.",
+      "respuesta_modelo": "It cancels before asking and, on resume, the node runs again and calls cancelar a second time, even if the answer is “no”. The confirmation becomes meaningless; only the shop’s idempotency prevents double damage."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "langgraph/02",
+  "titulo": "Agente o flujo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "flujos",
+      "para_que": "La diferencia entre flujos con pasos fijos y agentes que deciden el orden."
+    },
+    {
+      "ref": "productos",
+      "para_que": "Cuándo usar LangGraph en vez de LangChain."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "repartir",
+      "tipo": "abierta",
+      "enunciado": "En la tienda, ¿qué parte dejarías que decida un modelo y qué parte escribirías como pasos fijos?",
+      "respuesta_modelo": "El modelo interpreta el mensaje de la persona: qué pedido es y qué quiere. Consultar, comprobar si sigue en preparación, pedir confirmación y cancelar van como pasos fijos.",
+      "explicacion": "El modelo aporta donde la entrada es ambigua. Donde el orden es conocido, un paso fijo es más predecible y más fácil de probar."
+    }
+  ]
+}

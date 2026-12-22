@@ -1,0 +1,26 @@
+{
+  "id": "limites/01",
+  "titulo": "De dónde sale el costo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "modelos",
+      "para_que": "Los tokens de entrada y de salida que informa cada respuesta."
+    },
+    {
+      "ref": "memoria",
+      "para_que": "Por qué el historial largo sube el costo."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "cuarta",
+      "tipo": "abierta",
+      "enunciado": "Con los mismos precios ficticios, ¿cuánto costaría una cuarta vuelta de 850 tokens de entrada y 30 de salida? ¿Cuánto daría el total?",
+      "respuesta_modelo": "850 × 3 / 1 000 000 = 0,00255 y 30 × 15 / 1 000 000 = 0,00045, o sea US$ 0,003. El total pasaría de US$ 0,0063 a US$ 0,0093.",
+      "explicacion": "La cuarta vuelta cuesta casi la mitad de las tres anteriores juntas, porque arrastra todo el historial."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "original": "405fd28e0ad6",
+  "titulo": "LangChain, LangGraph and LangSmith",
+  "fuentes": {
+    "productos": {
+      "para_que": "The difference between a framework, a runtime and a harness."
+    },
+    "lg-overview": {
+      "para_que": "What LangGraph adds and when to use it directly."
+    },
+    "precios": {
+      "para_que": "LangSmith’s free plan and its trace allowance."
+    }
+  },
+  "preguntas": {
+    "elegir": {
+      "enunciado": "Which product would you pick for each need? (a) Seeing why an agent cancelled an order yesterday. (b) A refund with fixed steps and an approval.",
+      "explicacion": "LangSmith doesn’t build agents; it observes them. LangGraph gives explicit control over order and pauses.",
+      "respuesta_modelo": "(a) LangSmith, to read the trace of that conversation. (b) LangGraph, to write the steps and the pause as a graph."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "intro/05",
+  "titulo": "LangChain, LangGraph y LangSmith",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "productos",
+      "para_que": "La diferencia entre framework, runtime y arnés."
+    },
+    {
+      "ref": "lg-overview",
+      "para_que": "Qué agrega LangGraph y cuándo usarlo directamente."
+    },
+    {
+      "ref": "precios",
+      "para_que": "El plan gratuito de LangSmith y su límite de trazas."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "elegir",
+      "tipo": "abierta",
+      "enunciado": "¿Qué producto elegirías para cada necesidad? (a) Ver por qué un agente canceló un pedido ayer. (b) Un reembolso con pasos fijos y una aprobación.",
+      "respuesta_modelo": "(a) LangSmith, para leer la traza de esa conversación. (b) LangGraph, para escribir los pasos y la pausa como un grafo.",
+      "explicacion": "LangSmith no arma agentes: los observa. LangGraph da control explícito del orden y de las pausas."
+    }
+  ]
+}

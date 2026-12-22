@@ -1,0 +1,13 @@
+# Fecha: 2026-12-22T13:07:29-03:00 · Python 3.12.15 · venv con requirements.txt
+A-1002 respuesta=True cambio_en_pausa=None
+   preguntó: ['¿Confirmás cancelar el pedido A-1002?']
+   resultado: {'pedido_id': 'A-1002', 'ok': True, 'motivo': 'cancelado ahora'} | intentos de cancelar: ['A-1002']
+A-1002 respuesta=False cambio_en_pausa=None
+   preguntó: ['¿Confirmás cancelar el pedido A-1002?']
+   resultado: {'ok': False, 'motivo': 'no confirmado'} | intentos de cancelar: []
+A-1001 respuesta=True cambio_en_pausa=None
+   preguntó: nada
+   resultado: None | intentos de cancelar: []
+A-1002 respuesta=True cambio_en_pausa=enviado
+   preguntó: ['¿Confirmás cancelar el pedido A-1002?']
+   resultado: {'pedido_id': 'A-1002', 'ok': False, 'motivo': 'ya está enviado'} | intentos de cancelar: ['A-1002']

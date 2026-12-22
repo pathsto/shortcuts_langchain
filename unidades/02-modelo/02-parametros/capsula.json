@@ -1,0 +1,27 @@
+{
+  "id": "modelo/02",
+  "titulo": "Temperatura, tope y reintentos",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "modelos",
+      "para_que": "Los parámetros estándar y el valor por defecto de max_retries."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "reintentos",
+      "tipo": "opcion",
+      "enunciado": "¿Qué hace max_retries=6 en un modelo de LangChain?",
+      "opciones": [
+        "Reintenta la llamada al modelo si falla la red",
+        "Repite cancelar_pedido hasta que funcione",
+        "Pide seis respuestas y elige la mejor"
+      ],
+      "correcta": 0,
+      "explicacion": "Los reintentos repiten la llamada al proveedor ante cortes de red o límites de uso. No tocan tus herramientas."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "original": "68a1670eeb9b",
+  "recursos": {
+    "lc-overview": {
+      "titulo": "LangChain overview",
+      "por_que": "What create_agent is and the idea of model plus harness."
+    },
+    "productos": {
+      "titulo": "Runtimes, frameworks, and harnesses",
+      "por_que": "When to use LangChain, LangGraph or a harness such as Deep Agents."
+    },
+    "agentes": {
+      "titulo": "Agents",
+      "por_que": "How the create_agent loop works and which parameters it takes."
+    },
+    "modelos": {
+      "titulo": "Models",
+      "por_que": "How to initialise and invoke a chat model, its parameters and token usage."
+    },
+    "mensajes": {
+      "titulo": "Messages",
+      "por_que": "Message types, tool calls and standard content blocks."
+    },
+    "herramientas": {
+      "titulo": "Tools",
+      "por_que": "How to define a tool with @tool and handle its errors."
+    },
+    "memoria": {
+      "titulo": "Short-term memory",
+      "por_que": "Thread memory with a checkpointer and thread_id, and how to trim history."
+    },
+    "memoria-larga": {
+      "titulo": "Long-term memory",
+      "por_que": "How to keep data across conversations with a store."
+    },
+    "hitl": {
+      "titulo": "Human-in-the-loop",
+      "por_que": "The middleware that pauses a tool until it receives a human decision."
+    },
+    "middleware": {
+      "titulo": "Built-in middleware",
+      "por_que": "Caps on model and tool calls, history summarisation and personal data detection."
+    },
+    "pruebas": {
+      "titulo": "Unit testing",
+      "por_que": "How to test an agent with fake models and in-memory persistence."
+    },
+    "lg-overview": {
+      "titulo": "LangGraph overview",
+      "por_que": "What LangGraph is and how it relates to LangChain and LangSmith."
+    },
+    "interrupciones": {
+      "titulo": "Interrupts",
+      "por_que": "How to pause a graph with interrupt() and resume it, and why the node runs again."
+    },
+    "persistencia": {
+      "titulo": "Persistence",
+      "por_que": "Checkpointers, threads and why persistence makes pause and resume possible."
+    },
+    "observabilidad": {
+      "titulo": "LangSmith Observability",
+      "por_que": "How to turn on trace export from a LangChain agent to LangSmith."
+    },
+    "ls-conceptos": {
+      "titulo": "Observability concepts",
+      "por_que": "What runs, traces, threads and trajectories are in LangSmith."
+    },
+    "precios": {
+      "titulo": "LangSmith pricing",
+      "por_que": "LangSmith plans and limits, checked on 22 December 2026."
+    },
+    "v1": {
+      "titulo": "What’s new in LangChain v1",
+      "por_que": "Why create_agent replaces create_react_agent and what moved to langchain-classic."
+    },
+    "versiones": {
+      "titulo": "Release policy",
+      "por_que": "Semantic versioning, support for the 1.x series and Python versions."
+    },
+    "cambios": {
+      "titulo": "Changelog",
+      "por_que": "What changed in each release, with dates."
+    },
+    "pypi": {
+      "titulo": "langchain 1.7.1 on PyPI",
+      "por_que": "The version pinned in this course, its date and the Python version it requires."
+    },
+    "anthropic-agentes": {
+      "titulo": "Building effective agents (2024)",
+      "por_que": "When a framework helps and why to start with the API directly."
+    },
+    "salida-estructurada": {
+      "titulo": "Structured output",
+      "por_que": "How to ask an agent for a schema-shaped answer with response_format."
+    },
+    "flujos": {
+      "titulo": "Workflows and agents",
+      "por_que": "The difference between a fixed-step workflow and an agent that decides the order."
+    },
+    "ls-mascara": {
+      "titulo": "Mask inputs and outputs",
+      "por_que": "How to hide or mask inputs and outputs before sending a trace."
+    },
+    "pruebas-integracion": {
+      "titulo": "Integration testing",
+      "por_que": "How to test an agent against a real provider and what it costs."
+    }
+  }
+}

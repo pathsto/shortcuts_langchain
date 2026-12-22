@@ -1,0 +1,26 @@
+{
+  "id": "mensajes/03",
+  "titulo": "content, text y content_blocks",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "mensajes",
+      "para_que": "Los bloques de contenido estándar y la propiedad text."
+    },
+    {
+      "ref": "v1",
+      "para_que": "Por qué LangChain 1.0 agregó content_blocks."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "leer",
+      "tipo": "abierta",
+      "enunciado": "¿Por qué tu código debería leer text o content_blocks en vez de content directamente?",
+      "respuesta_modelo": "Porque content puede ser un texto o una lista con el formato de cada proveedor. text y content_blocks dan la misma forma con cualquier proveedor.",
+      "explicacion": "Si leés content a mano, un cambio de proveedor puede romper tu código aunque el agente siga funcionando."
+    }
+  ]
+}

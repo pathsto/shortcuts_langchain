@@ -1,0 +1,26 @@
+{
+  "id": "mensajes/06",
+  "titulo": "Proyecto · Leé los mensajes",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "hitl",
+      "para_que": "El texto del ToolMessage que genera un rechazo."
+    },
+    {
+      "ref": "pypi",
+      "para_que": "La versión de LangChain que se instala en el proyecto."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "quien-escribe",
+      "tipo": "abierta",
+      "enunciado": "En el caso 2 de con_langchain.py, ¿qué dice el ToolMessage de cancelar_pedido y quién lo escribió?",
+      "respuesta_modelo": "«User rejected the tool call for `cancelar_pedido` with reason: La persona no confirmó la cancelación.» Lo escribió HumanInTheLoopMiddleware, porque la herramienta no se ejecutó.",
+      "explicacion": "El rechazo se convierte en un mensaje para el modelo. La tienda recibió la consulta, pero nunca recibe la cancelación."
+    }
+  ]
+}

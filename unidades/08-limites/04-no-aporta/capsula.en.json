@@ -1,0 +1,22 @@
+{
+  "original": "acda127bd976",
+  "titulo": "What LangChain doesn’t give you",
+  "fuentes": {
+    "cambios": {
+      "para_que": "The release dates of 1.5, 1.6 and 1.7 and what was deprecated."
+    },
+    "versiones": {
+      "para_que": "Semantic versioning and support for the 1.x series."
+    },
+    "anthropic-agentes": {
+      "para_que": "The cost of abstraction layers when debugging."
+    }
+  },
+  "preguntas": {
+    "actualizar": {
+      "enunciado": "What would you do so that a LangChain update can’t break the shop agent without you noticing?",
+      "explicacion": "That is how this project’s tests were run: with -W error::DeprecationWarning, so nothing deprecated slips through.",
+      "respuesta_modelo": "I would pin exact versions in requirements.txt, run the tests with doubles before updating, read the changelog and treat deprecation warnings as errors in the tests."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "langsmith/05",
+  "titulo": "Lo que no debería ir en una traza",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "ls-mascara",
+      "para_que": "Cómo ocultar o enmascarar entradas y salidas antes de enviarlas."
+    },
+    {
+      "ref": "middleware",
+      "para_que": "PIIMiddleware para detectar y enmascarar datos personales."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "privacidad",
+      "tipo": "abierta",
+      "enunciado": "La traza de Lucía incluye su nombre y el producto que compró. ¿Qué harías antes de activar LangSmith en la tienda?",
+      "respuesta_modelo": "Revisaría qué datos personales pasan por el agente, los ocultaría o enmascararía antes de enviarlos y confirmaría que la política de privacidad permite mandarlos a un tercero.",
+      "explicacion": "Una traza es una copia de la conversación guardada en otro lugar. Decidí qué se copia antes de prenderla."
+    }
+  ]
+}

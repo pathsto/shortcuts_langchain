@@ -1,0 +1,22 @@
+{
+  "id": "langgraph/06",
+  "titulo": "Proyecto · El pedido cambia en la pausa",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "interrupciones",
+      "para_que": "Volver a leer el estado externo antes del efecto."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "prediccion",
+      "tipo": "abierta",
+      "enunciado": "Antes de correr efecto_antes_de_interrupt.py, ¿cuántos intentos de cancelar predijiste con respuesta «no»? ¿Cuántos hubo?",
+      "respuesta_modelo": "Hubo dos: uno al pausar y otro al retomar, porque el nodo corre de nuevo desde el principio. El pedido quedó cancelado aunque la respuesta fue «no».",
+      "explicacion": "Predecir antes de correr muestra si entendiste la regla. Si predijiste uno, revisá la cápsula anterior."
+    }
+  ]
+}

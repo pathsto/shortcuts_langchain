@@ -1,0 +1,30 @@
+{
+  "original": "957323a03b17",
+  "titulo": "Model, tool and loop",
+  "fuentes": {
+    "agentes": {
+      "para_que": "The create_agent loop: model, tools and stopping condition."
+    },
+    "hitl": {
+      "para_que": "Why an action with side effects pauses before it runs."
+    }
+  },
+  "preguntas": {
+    "quien": {
+      "enunciado": "In the shop agent, who runs cancelar_pedido?",
+      "explicacion": "The model only requests the call. The loop runs it and, in this case, only after a “yes”.",
+      "opciones": [
+        "The model, when it decides to cancel",
+        "The loop, after the confirmation",
+        "The customer, from the shop’s page"
+      ]
+    }
+  },
+  "repaso": {
+    "instruccion": {
+      "enunciado": "Someone suggests writing “never cancel without confirmation” in the instructions and removing the gate from the loop. What do you reply?",
+      "explicacion": "Instructions guide the model. Controls that must not fail belong in the code that runs tools.",
+      "respuesta_modelo": "That the instruction helps but guarantees nothing: the model may still ask to cancel. The gate in the code is what prevents running without the “yes”."
+    }
+  }
+}

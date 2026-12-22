@@ -1,0 +1,31 @@
+{
+  "id": "memoria/04",
+  "titulo": "En memoria o en una base",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "hitl",
+      "para_que": "La recomendación de un checkpointer persistente en producción."
+    },
+    {
+      "ref": "pruebas",
+      "para_que": "InMemorySaver para pruebas."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "reinicio",
+      "tipo": "opcion",
+      "enunciado": "El servidor se reinicia mientras Lucía decide. Con InMemorySaver, ¿qué pasa con su pausa?",
+      "opciones": [
+        "Se retoma sola al volver",
+        "Se pierde con el resto del estado",
+        "Queda guardada en LangSmith"
+      ],
+      "correcta": 1,
+      "explicacion": "InMemorySaver vive en la memoria del proceso. Si el proceso termina, el estado de todos los hilos desaparece."
+    }
+  ]
+}

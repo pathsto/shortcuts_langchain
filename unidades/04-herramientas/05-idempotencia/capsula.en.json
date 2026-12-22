@@ -1,0 +1,23 @@
+{
+  "original": "6982a75519ad",
+  "titulo": "Cancelling twice without breaking anything",
+  "fuentes": {
+    "hitl": {
+      "para_que": "The warning about tools that may run twice."
+    },
+    "interrupciones": {
+      "para_que": "Why side effects before interrupt() must be idempotent."
+    }
+  },
+  "preguntas": {
+    "repetir": {
+      "enunciado": "The documentation warns that if one of several answers sent together is invalid, answering again may run tools twice. What protects you best?",
+      "explicacion": "The repeat isn’t the model’s choice but a result of how you resume. Only an idempotent tool avoids the double effect.",
+      "opciones": [
+        "Making the tool idempotent",
+        "Asking the model not to repeat",
+        "Lowering the model’s temperature"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "original": "c9761441f74d",
+  "titulo": "Project · The order changes during the pause",
+  "fuentes": {
+    "interrupciones": {
+      "para_que": "Rereading external state before the side effect."
+    }
+  },
+  "preguntas": {
+    "prediccion": {
+      "enunciado": "Before running efecto_antes_de_interrupt.py, how many cancellation attempts did you predict with a “no”? How many were there?",
+      "explicacion": "Predicting before running shows whether you understood the rule. If you predicted one, go back to the previous capsule.",
+      "respuesta_modelo": "There were two: one when pausing and one when resuming, because the node runs again from the start. The order ended up cancelled even though the answer was “no”."
+    }
+  }
+}

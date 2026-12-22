@@ -1,0 +1,27 @@
+{
+  "id": "modelo/04",
+  "titulo": "Un doble del modelo para probar gratis",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "pruebas",
+      "para_que": "GenericFakeChatModel y la subclase con bind_tools para create_agent."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "doble",
+      "tipo": "opcion",
+      "enunciado": "¿Qué NO puede comprobar una prueba con GenericFakeChatModel?",
+      "opciones": [
+        "Que un «no» deja el pedido sin cancelar",
+        "Que el tope de llamadas corta el bucle",
+        "Que un modelo real consulta antes de cancelar"
+      ],
+      "correcta": 2,
+      "explicacion": "El doble decide lo que dice el guion. Sirve para probar tu código, no el criterio de un modelo real."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "memoria/03",
+  "titulo": "Pausar y retomar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "hitl",
+      "para_que": "El modo per_call, el campo interrupts y la respuesta por id."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "retomar",
+      "tipo": "abierta",
+      "enunciado": "¿Qué tres cosas necesitás para retomar la conversación de Lucía después del «sí»?",
+      "respuesta_modelo": "El mismo agente con su checkpointer, el mismo thread_id y un Command(resume=...) con la decisión asociada al id de la interrupción.",
+      "explicacion": "Retomar es una invocación nueva sobre el mismo hilo. El checkpointer aporta el estado y el id dice qué pausa se contesta."
+    }
+  ]
+}

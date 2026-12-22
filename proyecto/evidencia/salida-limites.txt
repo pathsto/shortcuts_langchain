@@ -1,0 +1,7 @@
+# Fecha: 2026-12-22T13:07:31-03:00 · Python 3.12.15 · venv con requirements.txt
+Tope de 3 llamadas al modelo: 3 pedidos de herramienta, 3 consultas llegaron a la tienda
+   último mensaje: 'Model call limits exceeded: run limit (3/3)'
+Tope de 2 consultas y 5 llamadas al modelo: 5 pedidos de herramienta, 2 llegaron a la tienda
+   último mensaje: 'Model call limits exceeded: run limit (5/5)'
+Tokens (inventados) de 3 vueltas: {'input_tokens': 1650, 'output_tokens': 90, 'total_tokens': 1740}
+   costo con precio ficticio: US$ 0.00630

@@ -1,0 +1,31 @@
+{
+  "id": "herramientas/05",
+  "titulo": "Cancelar dos veces sin romper nada",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "hitl",
+      "para_que": "La advertencia sobre herramientas que pueden ejecutarse dos veces."
+    },
+    {
+      "ref": "interrupciones",
+      "para_que": "Por qué los efectos antes de interrupt() deben ser idempotentes."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "repetir",
+      "tipo": "opcion",
+      "enunciado": "La documentación avisa que, si una de varias respuestas enviadas juntas es inválida, contestar otra vez puede ejecutar herramientas dos veces. ¿Qué te protege mejor?",
+      "opciones": [
+        "Que la herramienta sea idempotente",
+        "Pedirle al modelo que no repita",
+        "Bajar la temperatura del modelo"
+      ],
+      "correcta": 0,
+      "explicacion": "La repetición no la decide el modelo sino la forma de retomar. Solo una herramienta idempotente evita el efecto doble."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+# python3 del sistema, sin LangChain
+test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_hilos_separados (test_langchain.LangChainTest.test_hilos_separados) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_id_repetido_en_un_turno_no_ejecuta_nada (test_langchain.LangChainTest.test_id_repetido_en_un_turno_no_ejecuta_nada) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_langgraph_exige_booleano (test_langchain.LangChainTest.test_langgraph_exige_booleano) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_langgraph_relee_el_estado (test_langchain.LangChainTest.test_langgraph_relee_el_estado) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_limites (test_langchain.LangChainTest.test_limites) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_pausa_sin_ejecutar_y_luego_aprueba (test_langchain.LangChainTest.test_pausa_sin_ejecutar_y_luego_aprueba) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_rechazo_no_cancela (test_langchain.LangChainTest.test_rechazo_no_cancela) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_respuesta_sale_de_los_hechos (test_langchain.LangChainTest.test_respuesta_sale_de_los_hechos) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_texto_no_cancela_nunca (test_langchain.LangChainTest.test_texto_no_cancela_nunca) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_una_decision_por_pausa (test_langchain.LangChainTest.test_una_decision_por_pausa) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_versiones_fijadas (test_langchain.LangChainTest.test_versiones_fijadas) ... skipped 'LangChain no está instalado: pip install -r requirements.txt'
+test_confirma_y_cancela (test_sin_framework.BucleTest.test_confirma_y_cancela) ... ok
+test_modelo_apurado_tambien_se_frena (test_sin_framework.BucleTest.test_modelo_apurado_tambien_se_frena) ... ok
+test_no_confirma_y_no_cancela (test_sin_framework.BucleTest.test_no_confirma_y_no_cancela) ... ok
+test_pausa_antes_de_cancelar (test_sin_framework.BucleTest.test_pausa_antes_de_cancelar) ... ok
+test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) ... ok
+test_sin_decision_sigue_en_pausa (test_sin_framework.BucleTest.test_sin_decision_sigue_en_pausa) ... ok
+test_sobran_decisiones (test_sin_framework.BucleTest.test_sobran_decisiones) ... ok
+test_texto_o_valor_invalido_no_decide (test_sin_framework.BucleTest.test_texto_o_valor_invalido_no_decide) ... ok
+test_texto_suelto_en_correr_no_decide (test_sin_framework.BucleTest.test_texto_suelto_en_correr_no_decide) ... ok
+test_tope_de_llamadas (test_sin_framework.BucleTest.test_tope_de_llamadas) ... ok
+test_una_decision_por_pausa (test_sin_framework.BucleTest.test_una_decision_por_pausa) ... ok
+test_exigir_langchain_no_saltea_si_falta (test_sin_framework.CITest.test_exigir_langchain_no_saltea_si_falta) ... ok
+test_id_repetido_en_un_turno_no_ejecuta_nada (test_sin_framework.EmparejarTest.test_id_repetido_en_un_turno_no_ejecuta_nada) ... ok
+test_reglas (test_sin_framework.EmparejarTest.test_reglas) ... ok
+test_cancela_solo_en_preparacion (test_sin_framework.TiendaTest.test_cancela_solo_en_preparacion) ... ok
+test_cancelar_dos_veces_no_duplica (test_sin_framework.TiendaTest.test_cancelar_dos_veces_no_duplica) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.241s
+
+OK (skipped=13)
+OK: 29 pruebas, 13 salteadas, como se esperaba
+
+# venv fijado, EXIGIR_LANGCHAIN=1, DeprecationWarning como error
+test_decision_tiene_que_ser_booleana (test_langchain.LangChainTest.test_decision_tiene_que_ser_booleana) ... ok
+test_hilos_separados (test_langchain.LangChainTest.test_hilos_separados) ... ok
+test_id_repetido_en_un_turno_no_ejecuta_nada (test_langchain.LangChainTest.test_id_repetido_en_un_turno_no_ejecuta_nada) ... ok
+test_langgraph_exige_booleano (test_langchain.LangChainTest.test_langgraph_exige_booleano) ... ok
+test_langgraph_relee_el_estado (test_langchain.LangChainTest.test_langgraph_relee_el_estado) ... ok
+test_limites (test_langchain.LangChainTest.test_limites) ... ok
+test_pausa_sin_ejecutar_y_luego_aprueba (test_langchain.LangChainTest.test_pausa_sin_ejecutar_y_luego_aprueba) ... ok
+test_rechazo_no_cancela (test_langchain.LangChainTest.test_rechazo_no_cancela) ... ok
+test_respuesta_sale_de_los_hechos (test_langchain.LangChainTest.test_respuesta_sale_de_los_hechos) ... ok
+test_texto_no_cancela_nunca (test_langchain.LangChainTest.test_texto_no_cancela_nunca) ... ok
+test_trazado_apagado_con_cualquier_variable (test_langchain.LangChainTest.test_trazado_apagado_con_cualquier_variable) ... ok
+test_una_decision_por_pausa (test_langchain.LangChainTest.test_una_decision_por_pausa) ... ok
+test_versiones_fijadas (test_langchain.LangChainTest.test_versiones_fijadas) ... ok
+test_confirma_y_cancela (test_sin_framework.BucleTest.test_confirma_y_cancela) ... ok
+test_modelo_apurado_tambien_se_frena (test_sin_framework.BucleTest.test_modelo_apurado_tambien_se_frena) ... ok
+test_no_confirma_y_no_cancela (test_sin_framework.BucleTest.test_no_confirma_y_no_cancela) ... ok
+test_pausa_antes_de_cancelar (test_sin_framework.BucleTest.test_pausa_antes_de_cancelar) ... ok
+test_respuesta_sale_de_los_hechos (test_sin_framework.BucleTest.test_respuesta_sale_de_los_hechos) ... ok
+test_sin_decision_sigue_en_pausa (test_sin_framework.BucleTest.test_sin_decision_sigue_en_pausa) ... ok
+test_sobran_decisiones (test_sin_framework.BucleTest.test_sobran_decisiones) ... ok
+test_texto_o_valor_invalido_no_decide (test_sin_framework.BucleTest.test_texto_o_valor_invalido_no_decide) ... ok
+test_texto_suelto_en_correr_no_decide (test_sin_framework.BucleTest.test_texto_suelto_en_correr_no_decide) ... ok
+test_tope_de_llamadas (test_sin_framework.BucleTest.test_tope_de_llamadas) ... ok
+test_una_decision_por_pausa (test_sin_framework.BucleTest.test_una_decision_por_pausa) ... ok
+test_exigir_langchain_no_saltea_si_falta (test_sin_framework.CITest.test_exigir_langchain_no_saltea_si_falta) ... ok
+test_id_repetido_en_un_turno_no_ejecuta_nada (test_sin_framework.EmparejarTest.test_id_repetido_en_un_turno_no_ejecuta_nada) ... ok
+test_reglas (test_sin_framework.EmparejarTest.test_reglas) ... ok
+test_cancela_solo_en_preparacion (test_sin_framework.TiendaTest.test_cancela_solo_en_preparacion) ... ok
+test_cancelar_dos_veces_no_duplica (test_sin_framework.TiendaTest.test_cancelar_dos_veces_no_duplica) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 9.564s
+
+OK
+OK: 29 pruebas, 0 salteadas, como se esperaba

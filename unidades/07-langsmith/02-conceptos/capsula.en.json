@@ -1,0 +1,16 @@
+{
+  "original": "887e1a4e7916",
+  "titulo": "Run, trace, thread and trajectory",
+  "fuentes": {
+    "ls-conceptos": {
+      "para_que": "The definitions of run, trace, thread and trajectory."
+    }
+  },
+  "preguntas": {
+    "contar": {
+      "enunciado": "Lucía’s conversation had a pause. How many traces and how many threads do you expect to see?",
+      "explicacion": "Each agent call is one operation and produces one trace. The thread groups them by conversation.",
+      "respuesta_modelo": "Two traces, one per call (before and after the “yes”), within a single thread."
+    }
+  }
+}

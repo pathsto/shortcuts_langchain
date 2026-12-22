@@ -1,0 +1,19 @@
+{
+  "original": "b44a8599f5e1",
+  "titulo": "The model proposes, it doesn’t run",
+  "fuentes": {
+    "mensajes": {
+      "para_que": "The shape of tool_calls inside an AIMessage."
+    },
+    "modelos": {
+      "para_que": "How a model with tools returns calls instead of running them."
+    }
+  },
+  "preguntas": {
+    "pedido": {
+      "enunciado": "The model returned tool_calls with cancelar_pedido for A-1003, another customer’s order. What changed in the shop up to that point?",
+      "explicacion": "A requested call is data. It only becomes an effect when your code decides to run it.",
+      "respuesta_modelo": "Nothing: the model only wrote a request. If the code checks that the order belongs to the person asking before running it, the shop doesn’t change."
+    }
+  }
+}

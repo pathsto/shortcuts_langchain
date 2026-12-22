@@ -1,0 +1,19 @@
+{
+  "original": "600d8c14c9bb",
+  "titulo": "content, text and content_blocks",
+  "fuentes": {
+    "mensajes": {
+      "para_que": "Standard content blocks and the text property."
+    },
+    "v1": {
+      "para_que": "Why LangChain 1.0 added content_blocks."
+    }
+  },
+  "preguntas": {
+    "leer": {
+      "enunciado": "Why should your code read text or content_blocks instead of content directly?",
+      "explicacion": "If you read content by hand, switching provider can break your code even though the agent still works.",
+      "respuesta_modelo": "Because content may be a string or a list in each provider’s format. text and content_blocks give the same shape with any provider."
+    }
+  }
+}

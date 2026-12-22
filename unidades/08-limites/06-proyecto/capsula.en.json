@@ -1,0 +1,19 @@
+{
+  "original": "a827506cf82c",
+  "titulo": "Final project · With or without LangChain?",
+  "fuentes": {
+    "productos": {
+      "para_que": "The criteria for choosing a framework, a runtime or neither."
+    },
+    "anthropic-agentes": {
+      "para_que": "Starting simple and adding complexity only when needed."
+    }
+  },
+  "preguntas": {
+    "decision": {
+      "enunciado": "Write your decision for the shop in three lines: with or without LangChain, which caps and what is missing for production.",
+      "explicacion": "A good decision names what you gain, what you control and what hasn’t been tested yet. The opposite choice is also valid if it is justified.",
+      "respuesta_modelo": "With LangChain: it saves me the pause, persistence and switching providers, and the tests gave the same result as without a framework. Caps: 6 model calls and 3 lookups per invocation. Missing: a persistent checkpointer, a real model with evaluations and deciding what data goes into traces."
+    }
+  }
+}

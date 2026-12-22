@@ -1,0 +1,22 @@
+{
+  "id": "langsmith/03",
+  "titulo": "Activarlo sin tocar el código",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "observabilidad",
+      "para_que": "Las variables de entorno, tracing_context, etiquetas y metadatos."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "selectivo",
+      "tipo": "abierta",
+      "enunciado": "¿Cómo trazarías solo las conversaciones de prueba y no las demás?",
+      "respuesta_modelo": "Sin activar LANGSMITH_TRACING para todo, envolvería esas invocaciones con ls.tracing_context(enabled=True) y les sumaría etiquetas o metadatos para filtrarlas.",
+      "explicacion": "La documentación muestra tracing_context para trazar partes elegidas y config con tags y metadata para clasificarlas."
+    }
+  ]
+}

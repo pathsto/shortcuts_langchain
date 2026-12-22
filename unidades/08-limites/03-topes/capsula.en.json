@@ -1,0 +1,16 @@
+{
+  "original": "6f19ea5e56d1",
+  "titulo": "Caps so the loop ends",
+  "fuentes": {
+    "middleware": {
+      "para_que": "ModelCallLimitMiddleware, ToolCallLimitMiddleware and their exit behaviours."
+    }
+  },
+  "preguntas": {
+    "continuar": {
+      "enunciado": "In limites.py, with a cap of 2 lookups and 5 model calls, why did the model request 5 lookups if only 2 reached the shop?",
+      "explicacion": "A tool cap protects the tool. For the loop to end, you also need a cap on model calls.",
+      "respuesta_modelo": "Because exit_behavior=\"continue\" blocks the call and tells the model with an error, but the scripted model kept asking. The cap of 5 model calls is what stopped it."
+    }
+  }
+}

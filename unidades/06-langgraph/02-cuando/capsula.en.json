@@ -1,0 +1,19 @@
+{
+  "original": "b78b0d713250",
+  "titulo": "Agent or workflow",
+  "fuentes": {
+    "flujos": {
+      "para_que": "The difference between fixed-step workflows and agents that decide the order."
+    },
+    "productos": {
+      "para_que": "When to use LangGraph instead of LangChain."
+    }
+  },
+  "preguntas": {
+    "repartir": {
+      "enunciado": "In the shop, which part would you let a model decide and which part would you write as fixed steps?",
+      "explicacion": "The model helps where the input is ambiguous. Where the order is known, a fixed step is more predictable and easier to test.",
+      "respuesta_modelo": "The model interprets the customer’s message: which order it is and what they want. Looking up, checking it is still being prepared, asking for confirmation and cancelling are fixed steps."
+    }
+  }
+}
