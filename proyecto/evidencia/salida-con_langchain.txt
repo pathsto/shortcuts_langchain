@@ -1,0 +1,21 @@
+# Fecha: 2026-12-22T13:07:28-03:00 · Python 3.12.15 · venv con requirements.txt
+Caso 1 · la persona confirma
+   pausa: {'name': 'cancelar_pedido', 'args': {'pedido_id': 'A-1002'}}
+    human: 'Hola, ¿dónde está mi pedido A-1002? Si todavía no salió, cancelalo.'
+       ai: '' pide [('consultar_pedido', {'pedido_id': 'A-1002'})]
+     tool: '{"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "producto": "Termo 1 L"}'
+       ai: '' pide [('cancelar_pedido', {'pedido_id': 'A-1002'})]
+     tool: '{"pedido_id": "A-1002", "ok": true, "motivo": "cancelado ahora"}'
+       ai: 'Tu pedido A-1002 (Termo 1 L) seguía en preparación y quedó cancelado.'
+   respuesta a la persona: 'Cancelé el pedido A-1002.'
+   intentos de cancelar: ['A-1002']
+Caso 2 · la persona no confirma
+   pausa: {'name': 'cancelar_pedido', 'args': {'pedido_id': 'A-1002'}}
+    human: 'Hola, ¿dónde está mi pedido A-1002? Si todavía no salió, cancelalo.'
+       ai: '' pide [('consultar_pedido', {'pedido_id': 'A-1002'})]
+     tool: '{"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "producto": "Termo 1 L"}'
+       ai: '' pide [('cancelar_pedido', {'pedido_id': 'A-1002'})]
+     tool: 'User rejected the tool call for `cancelar_pedido` with reason: La persona no confirmó la cancelación.'
+       ai: 'Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.'
+   respuesta a la persona: 'No cancelé el pedido A-1002 porque no lo confirmaste: está en preparación.'
+   intentos de cancelar: []

@@ -1,0 +1,26 @@
+{
+  "id": "langsmith/06",
+  "titulo": "Proyecto · Leé tu traza",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "ls-conceptos",
+      "para_que": "Qué runs forman una traza y cómo se anidan."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "Por qué un rechazo no ejecuta la herramienta."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "rechazo",
+      "tipo": "abierta",
+      "enunciado": "Corré la traza con un rechazo. ¿Aparece un run de cancelar_pedido? ¿Por qué?",
+      "respuesta_modelo": "No. La herramienta no se ejecutó: el middleware escribió el ToolMessage de rechazo sin llamarla. En la traza solo se ven las tres llamadas al modelo y la consulta.",
+      "explicacion": "Así lo muestra traza_rechazo.py. Una traza registra lo que se ejecutó; el rechazo queda como mensaje, no como paso de herramienta."
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "id": "langchain",
+  "titulo": "LangChain con un agente de tienda",
+  "version": "0.1.0",
+  "descripcion": "¿Qué te ahorra LangChain al armar un agente que consulta un pedido y solo cancela con confirmación, y qué sigue siendo tuyo?",
+  "repo": "pathsto/shortcuts_langchain",
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "licencia": "CC-BY-SA-4.0",
+  "repaso": [
+    1,
+    3,
+    7,
+    21
+  ],
+  "unidades": [
+    {
+      "id": "intro",
+      "numero": 1,
+      "titulo": "Introducción: LangChain en 15 minutos",
+      "icono": "brujula",
+      "color": "azul",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "¿Qué es LangChain y cuándo conviene?",
+          "carpeta": "01-que-es"
+        },
+        {
+          "numero": 2,
+          "titulo": "Modelo, herramienta y bucle",
+          "carpeta": "02-piezas"
+        },
+        {
+          "numero": 3,
+          "titulo": "Ejemplo trabajado: el caso sin framework",
+          "carpeta": "03-sin-framework"
+        },
+        {
+          "numero": 4,
+          "titulo": "El mismo caso con LangChain",
+          "carpeta": "04-con-langchain"
+        },
+        {
+          "numero": 5,
+          "titulo": "LangChain, LangGraph y LangSmith",
+          "carpeta": "05-familia"
+        },
+        {
+          "numero": 6,
+          "titulo": "Práctica · Decidir y leer una traza",
+          "carpeta": "06-practica",
+          "tipo": "integracion"
+        }
+      ]
+    },
+    {
+      "id": "modelo",
+      "numero": 2,
+      "titulo": "El modelo",
+      "icono": "bombilla",
+      "color": "verde",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "Una interfaz para muchos modelos",
+          "carpeta": "01-interfaz"
+        },
+        {
+          "numero": 2,
+          "titulo": "Temperatura, tope y reintentos",
+          "carpeta": "02-parametros"
+        },
+        {
+          "numero": 3,
+          "titulo": "El modelo propone, no ejecuta",
+          "carpeta": "03-propone"
+        },
+        {
+          "numero": 4,
+          "titulo": "Un doble del modelo para probar gratis",
+          "carpeta": "04-doble"
+        },
+        {
+          "numero": 5,
+          "titulo": "Respuestas con forma fija",
+          "carpeta": "05-estructura"
+        },
+        {
+          "numero": 6,
+          "titulo": "Proyecto · Cambiá el guion",
+          "carpeta": "06-proyecto",
+          "tipo": "integracion"
+        }
+      ]
+    },
+    {
+      "id": "mensajes",
+      "numero": 3,
+      "titulo": "Mensajes",
+      "icono": "flechas",
+      "color": "violeta",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "Cuatro tipos de mensaje",
+          "carpeta": "01-tipos"
+        },
+        {
+          "numero": 2,
+          "titulo": "Cada llamada tiene su respuesta",
+          "carpeta": "02-pares"
+        },
+        {
+          "numero": 3,
+          "titulo": "content, text y content_blocks",
+          "carpeta": "03-bloques"
+        },
+        {
+          "numero": 4,
+          "titulo": "El mensaje de sistema no es una barrera",
+          "carpeta": "04-sistema"
+        },
+        {
+          "numero": 5,
+          "titulo": "El historial crece en cada vuelta",
+          "carpeta": "05-historial"
+        },
+        {
+          "numero": 6,
+          "titulo": "Proyecto · Leé los mensajes",
+          "carpeta": "06-proyecto",
+          "tipo": "integracion"
+        }
+      ]
+    },
+    {
+      "id": "herramientas",
+      "numero": 4,
+      "titulo": "Herramientas",
+      "icono": "balanza",
+      "color": "ambar",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "De función a herramienta",
+          "carpeta": "01-tool"
+        },
+        {
+          "numero": 2,
+          "titulo": "Describir bien una herramienta",
+          "carpeta": "02-descripcion"
+        },
+        {
+          "numero": 3,
+          "titulo": "Cuando una herramienta falla",
+          "carpeta": "03-errores"
+        },
+        {
+          "numero": 4,
+          "titulo": "Leer no es lo mismo que cambiar",
+          "carpeta": "04-efectos"
+        },
+        {
+          "numero": 5,
+          "titulo": "Cancelar dos veces sin romper nada",
+          "carpeta": "05-idempotencia"
+        },
+        {
+          "numero": 6,
+          "titulo": "Proyecto · Una herramienta nueva",
+          "carpeta": "06-proyecto",
+          "tipo": "integracion"
+        }
+      ]
+    },
+    {
+      "id": "memoria",
+      "numero": 5,
+      "titulo": "Estado y memoria",
+      "icono": "lupa",
+      "color": "azul",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "El estado del agente",
+          "carpeta": "01-estado"
+        },
+        {
+          "numero": 2,
+          "titulo": "Checkpointer y thread_id",
+          "carpeta": "02-hilos"
+        },
+        {
+          "numero": 3,
+          "titulo": "Pausar y retomar",
+          "carpeta": "03-pausa"
+        },
+        {
+          "numero": 4,
+          "titulo": "En memoria o en una base",
+          "carpeta": "04-durable"
+        },
+        {
+          "numero": 5,
+          "titulo": "Memoria larga y historial largo",
+          "carpeta": "05-largo"
+        },
+        {
+          "numero": 6,
+          "titulo": "Proyecto · Dos clientes a la vez",
+          "carpeta": "06-proyecto",
+          "tipo": "integracion"
+        }
+      ]
+    },
+    {
+      "id": "langgraph",
+      "numero": 6,
+      "titulo": "LangGraph",
+      "icono": "flechas",
+      "color": "coral",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "Qué agrega LangGraph",
+          "carpeta": "01-que-es"
+        },
+        {
+          "numero": 2,
+          "titulo": "Agente o flujo",
+          "carpeta": "02-cuando"
+        },
+        {
+          "numero": 3,
+          "titulo": "El grafo de la cancelación",
+          "carpeta": "03-grafo"
+        },
+        {
+          "numero": 4,
+          "titulo": "interrupt() y Command",
+          "carpeta": "04-interrupt"
+        },
+        {
+          "numero": 5,
+          "titulo": "El nodo vuelve a empezar",
+          "carpeta": "05-reglas"
+        },
+        {
+          "numero": 6,
+          "titulo": "Proyecto · El pedido cambia en la pausa",
+          "carpeta": "06-proyecto",
+          "tipo": "integracion"
+        }
+      ]
+    },
+    {
+      "id": "langsmith",
+      "numero": 7,
+      "titulo": "LangSmith",
+      "icono": "lupa",
+      "color": "violeta",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "Qué es LangSmith",
+          "carpeta": "01-que-es"
+        },
+        {
+          "numero": 2,
+          "titulo": "Run, traza, hilo y trayectoria",
+          "carpeta": "02-conceptos"
+        },
+        {
+          "numero": 3,
+          "titulo": "Activarlo sin tocar el código",
+          "carpeta": "03-activar"
+        },
+        {
+          "numero": 4,
+          "titulo": "Una traza casera, sin cuenta",
+          "carpeta": "04-local"
+        },
+        {
+          "numero": 5,
+          "titulo": "Lo que no debería ir en una traza",
+          "carpeta": "05-datos"
+        },
+        {
+          "numero": 6,
+          "titulo": "Proyecto · Leé tu traza",
+          "carpeta": "06-proyecto",
+          "tipo": "integracion"
+        }
+      ]
+    },
+    {
+      "id": "limites",
+      "numero": 8,
+      "titulo": "Límites y costos",
+      "icono": "alerta",
+      "color": "ambar",
+      "capsulas": [
+        {
+          "numero": 1,
+          "titulo": "De dónde sale el costo",
+          "carpeta": "01-costo"
+        },
+        {
+          "numero": 2,
+          "titulo": "Medir tokens",
+          "carpeta": "02-medir"
+        },
+        {
+          "numero": 3,
+          "titulo": "Topes para que el bucle termine",
+          "carpeta": "03-topes"
+        },
+        {
+          "numero": 4,
+          "titulo": "Lo que LangChain no te da",
+          "carpeta": "04-no-aporta"
+        },
+        {
+          "numero": 5,
+          "titulo": "Probar sin gastar, y cuándo gastar",
+          "carpeta": "05-probar"
+        },
+        {
+          "numero": 6,
+          "titulo": "Proyecto final · ¿Con o sin LangChain?",
+          "carpeta": "06-proyecto",
+          "tipo": "integracion"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "original": "87af7a2ad6ef",
+  "titulo": "Checkpointer and thread_id",
+  "fuentes": {
+    "memoria": {
+      "para_que": "How a checkpointer and thread_id give a conversation memory."
+    },
+    "persistencia": {
+      "para_que": "What a checkpointer saves at each step."
+    }
+  },
+  "preguntas": {
+    "aislados": {
+      "enunciado": "You invoke the same agent twice with different thread_id values. What does the second call see of the first?",
+      "explicacion": "The checkpointer stores one state per thread. The test test_hilos_separados checks it: thread b stays empty.",
+      "opciones": [
+        "The whole earlier conversation",
+        "Nothing: each thread has its state",
+        "Only the model’s last message"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "herramientas/04",
+  "titulo": "Leer no es lo mismo que cambiar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "interrupciones",
+      "para_que": "Volver a leer el estado externo después de una pausa larga."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "Qué herramientas conviene pausar y cuáles pueden correr solas."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "salio",
+      "tipo": "abierta",
+      "enunciado": "Lucía confirma cinco minutos después y el pedido ya salió. ¿Qué debería pasar y qué parte del código lo asegura?",
+      "respuesta_modelo": "No debería cancelarse. Lo asegura Tienda.cancelar, que vuelve a leer el estado al ejecutar y devuelve ok: false con el motivo «ya está enviado».",
+      "explicacion": "La confirmación autoriza a intentar. La herramienta decide con el estado de ese momento."
+    }
+  ]
+}

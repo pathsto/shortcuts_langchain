@@ -1,0 +1,19 @@
+{
+  "original": "f4738bcd6873",
+  "titulo": "The agent’s state",
+  "fuentes": {
+    "memoria": {
+      "para_que": "Agent state as short-term memory, and when it is read and updated."
+    },
+    "agentes": {
+      "para_que": "state_schema for adding your own fields to the state."
+    }
+  },
+  "preguntas": {
+    "campos": {
+      "enunciado": "In sin_framework.py, which fields does the state have besides the messages, and what is each one for?",
+      "explicacion": "The state is everything the loop needs to carry on where it left off, not just the conversation.",
+      "respuesta_modelo": "pendiente holds the call waiting for confirmation; llamadas_modelo counts towards the cap; fin says why it ended; and traza keeps the steps for reading later."
+    }
+  }
+}

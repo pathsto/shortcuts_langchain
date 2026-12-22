@@ -1,0 +1,30 @@
+{
+  "id": "limites/04",
+  "titulo": "Lo que LangChain no te da",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "cambios",
+      "para_que": "Las fechas de las versiones 1.5, 1.6 y 1.7 y lo que se declaró obsoleto."
+    },
+    {
+      "ref": "versiones",
+      "para_que": "Versionado semántico y soporte de la serie 1.x."
+    },
+    {
+      "ref": "anthropic-agentes",
+      "para_que": "El costo de las capas de abstracción al depurar."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "actualizar",
+      "tipo": "abierta",
+      "enunciado": "¿Qué harías para que una actualización de LangChain no rompa el agente de la tienda sin que te enteres?",
+      "respuesta_modelo": "Fijaría versiones exactas en requirements.txt, correría las pruebas con dobles antes de actualizar, leería el changelog y trataría las advertencias de obsolescencia como errores en las pruebas.",
+      "explicacion": "Así corrimos las pruebas de este proyecto: con -W error::DeprecationWarning, para que nada obsoleto pase inadvertido."
+    }
+  ]
+}

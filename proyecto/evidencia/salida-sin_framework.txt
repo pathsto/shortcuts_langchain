@@ -1,0 +1,40 @@
+# Fecha: 2026-12-22T13:07:28-03:00
+# python3 del sistema: Python 3.14.4
+Caso 1 · la persona confirma
+   traza:
+     ["modelo", null, ["consultar_pedido"]]
+     ["herramienta", "consultar_pedido", {"pedido_id": "A-1002"}, {"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "producto": "Termo 1 L"}]
+     ["modelo", null, ["cancelar_pedido"]]
+     ["pausa", "cancelar_pedido", {"pedido_id": "A-1002"}]
+     ["decision", true]
+     ["herramienta", "cancelar_pedido", {"pedido_id": "A-1002"}, {"pedido_id": "A-1002", "ok": true, "motivo": "cancelado ahora"}]
+     ["modelo", "Tu pedido A-1002 (Termo 1 L) seguía en preparación y quedó cancelado.", []]
+     ["respuesta", "Cancelé el pedido A-1002."]
+   mensajes:
+          user: 'Hola, ¿dónde está mi pedido A-1002? Si todavía no salió, cancelalo.'
+     assistant: '' pide [('consultar_pedido', {'pedido_id': 'A-1002'})]
+          tool: '{"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "producto": "Termo 1 L"}'
+     assistant: '' pide [('cancelar_pedido', {'pedido_id': 'A-1002'})]
+          tool: '{"pedido_id": "A-1002", "ok": true, "motivo": "cancelado ahora"}'
+     assistant: 'Tu pedido A-1002 (Termo 1 L) seguía en preparación y quedó cancelado.'
+   respuesta a la persona: 'Cancelé el pedido A-1002.'
+   llamadas al modelo: 3 | intentos de cancelar: ['A-1002']
+Caso 2 · la persona no confirma
+   traza:
+     ["modelo", null, ["consultar_pedido"]]
+     ["herramienta", "consultar_pedido", {"pedido_id": "A-1002"}, {"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "producto": "Termo 1 L"}]
+     ["modelo", null, ["cancelar_pedido"]]
+     ["pausa", "cancelar_pedido", {"pedido_id": "A-1002"}]
+     ["decision", false]
+     ["herramienta", "cancelar_pedido", {"pedido_id": "A-1002"}, {"rechazado": true, "motivo": "La persona no confirmó la cancelación."}]
+     ["modelo", "Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.", []]
+     ["respuesta", "No cancelé el pedido A-1002 porque no lo confirmaste: está en preparación."]
+   mensajes:
+          user: 'Hola, ¿dónde está mi pedido A-1002? Si todavía no salió, cancelalo.'
+     assistant: '' pide [('consultar_pedido', {'pedido_id': 'A-1002'})]
+          tool: '{"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "producto": "Termo 1 L"}'
+     assistant: '' pide [('cancelar_pedido', {'pedido_id': 'A-1002'})]
+          tool: '{"rechazado": true, "motivo": "La persona no confirmó la cancelación."}'
+     assistant: 'Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.'
+   respuesta a la persona: 'No cancelé el pedido A-1002 porque no lo confirmaste: está en preparación.'
+   llamadas al modelo: 3 | intentos de cancelar: []

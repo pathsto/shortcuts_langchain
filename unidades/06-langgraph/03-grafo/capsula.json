@@ -1,0 +1,26 @@
+{
+  "id": "langgraph/03",
+  "titulo": "El grafo de la cancelación",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "lg-overview",
+      "para_que": "StateGraph, nodos, aristas y compile."
+    },
+    {
+      "ref": "interrupciones",
+      "para_que": "El patrón de aprobar o rechazar con Command(goto=...)."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "sin-pregunta",
+      "tipo": "abierta",
+      "enunciado": "En con_langgraph.py, ¿por qué con el pedido A-1001 no se pregunta nada?",
+      "respuesta_modelo": "Porque la arista condicional que sale de consultar va a END cuando el estado no es «preparando». El nodo confirmar ni siquiera se ejecuta.",
+      "explicacion": "En un flujo, una condición escrita en el grafo evita pasos que no corresponden, sin depender de lo que decida un modelo."
+    }
+  ]
+}

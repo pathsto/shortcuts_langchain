@@ -1,0 +1,22 @@
+{
+  "id": "limites/03",
+  "titulo": "Topes para que el bucle termine",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "middleware",
+      "para_que": "ModelCallLimitMiddleware, ToolCallLimitMiddleware y sus formas de terminar."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "continuar",
+      "tipo": "abierta",
+      "enunciado": "En limites.py, con tope de 2 consultas y 5 llamadas al modelo, ¿por qué el modelo pidió 5 consultas si solo 2 llegaron a la tienda?",
+      "respuesta_modelo": "Porque exit_behavior=\"continue\" bloquea la llamada y le avisa al modelo con un error, pero el modelo guionado siguió pidiendo. Lo frenó el tope de 5 llamadas al modelo.",
+      "explicacion": "Un tope de herramienta protege la herramienta. Para que el bucle termine hace falta también un tope de llamadas al modelo."
+    }
+  ]
+}

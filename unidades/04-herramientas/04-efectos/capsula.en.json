@@ -1,0 +1,19 @@
+{
+  "original": "30dbd2bf8d52",
+  "titulo": "Reading is not the same as changing",
+  "fuentes": {
+    "interrupciones": {
+      "para_que": "Rereading external state after a long pause."
+    },
+    "hitl": {
+      "para_que": "Which tools should pause and which can run on their own."
+    }
+  },
+  "preguntas": {
+    "salio": {
+      "enunciado": "Lucía confirms five minutes later and the order has already shipped. What should happen, and which part of the code ensures it?",
+      "explicacion": "The confirmation authorises an attempt. The tool decides based on the state at that moment.",
+      "respuesta_modelo": "It shouldn’t be cancelled. Tienda.cancelar ensures it: it rereads the status when it runs and returns ok: false with the reason “ya está enviado” (already shipped)."
+    }
+  }
+}

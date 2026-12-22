@@ -1,0 +1,26 @@
+{
+  "id": "modelo/03",
+  "titulo": "El modelo propone, no ejecuta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "mensajes",
+      "para_que": "La forma de tool_calls dentro de un AIMessage."
+    },
+    {
+      "ref": "modelos",
+      "para_que": "Cómo un modelo con herramientas devuelve llamadas en vez de ejecutarlas."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "pedido",
+      "tipo": "abierta",
+      "enunciado": "El modelo devolvió tool_calls con cancelar_pedido para A-1003, un pedido de otro cliente. ¿Qué cambió en la tienda hasta ese momento?",
+      "respuesta_modelo": "Nada: el modelo solo escribió un pedido. Si el código comprueba que el pedido sea de quien pregunta antes de ejecutarlo, la tienda no cambia.",
+      "explicacion": "Una llamada pedida es un dato. Recién se convierte en un efecto cuando tu código decide ejecutarla."
+    }
+  ]
+}

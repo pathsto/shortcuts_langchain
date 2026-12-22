@@ -1,0 +1,19 @@
+{
+  "original": "2543fa926c4b",
+  "titulo": "Project · Read your trace",
+  "fuentes": {
+    "ls-conceptos": {
+      "para_que": "Which runs make up a trace and how they nest."
+    },
+    "hitl": {
+      "para_que": "Why a rejection doesn’t run the tool."
+    }
+  },
+  "preguntas": {
+    "rechazo": {
+      "enunciado": "Run the trace with a rejection. Is there a cancelar_pedido run? Why?",
+      "explicacion": "traza_rechazo.py shows it. A trace records what ran; the rejection stays as a message, not as a tool step.",
+      "respuesta_modelo": "No. The tool never ran: the middleware wrote the rejection ToolMessage without calling it. The trace only shows the three model calls and the lookup."
+    }
+  }
+}

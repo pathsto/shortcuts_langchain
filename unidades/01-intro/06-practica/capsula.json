@@ -1,0 +1,26 @@
+{
+  "id": "intro/06",
+  "titulo": "Práctica · Decidir y leer una traza",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "anthropic-agentes",
+      "para_que": "Cuándo un framework agrega una capa que no hace falta."
+    },
+    {
+      "ref": "ls-conceptos",
+      "para_que": "Qué es una traza y qué pasos registra."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "traza",
+      "tipo": "abierta",
+      "enunciado": "En la traza simulada, ¿qué salió mal y dónde lo arreglarías?",
+      "respuesta_modelo": "La puerta y la tienda funcionaron: no se canceló un pedido enviado. Falló la respuesta final, que contradice el resultado del paso 6. Lo arreglaría con una prueba que compare la respuesta con el resultado de la herramienta y no ofreciendo cancelar un pedido enviado.",
+      "explicacion": "Una traza separa las decisiones del modelo de los efectos reales. Acá el efecto fue correcto y el mensaje no. Con un modelo real, eso se detecta evaluando trazas."
+    }
+  ]
+}

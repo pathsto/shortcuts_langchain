@@ -1,0 +1,31 @@
+{
+  "id": "mensajes/02",
+  "titulo": "Cada llamada tiene su respuesta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "mensajes",
+      "para_que": "Cómo ToolMessage se vincula con la llamada mediante tool_call_id."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "El ToolMessage que escribe el middleware cuando se rechaza una llamada."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "rechazo",
+      "tipo": "opcion",
+      "enunciado": "Lucía dice «no». ¿Qué recibe el modelo en lugar del resultado de cancelar_pedido?",
+      "opciones": [
+        "Nada: la llamada se borra del historial",
+        "Un ToolMessage de error con el motivo",
+        "Un mensaje humano que dice «no»"
+      ],
+      "correcta": 1,
+      "explicacion": "El middleware escribe un ToolMessage con el mismo tool_call_id, status de error y el motivo. Así la llamada no queda sin respuesta."
+    }
+  ]
+}

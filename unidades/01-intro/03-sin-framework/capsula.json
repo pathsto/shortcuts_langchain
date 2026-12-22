@@ -1,0 +1,26 @@
+{
+  "id": "intro/03",
+  "titulo": "Ejemplo trabajado: el caso sin framework",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "agentes",
+      "para_que": "Qué hace el bucle de un agente en cada vuelta."
+    },
+    {
+      "ref": "pruebas",
+      "para_que": "Por qué un modelo de mentira hace las pruebas gratis y repetibles."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "guardar",
+      "tipo": "abierta",
+      "enunciado": "En el paso 3, ¿por qué el bucle guarda el estado en vez de esperar la respuesta con input()?",
+      "respuesta_modelo": "Porque la respuesta puede llegar mucho después, en otra petición. Con el estado guardado, el programa puede terminar y retomar el mismo hilo cuando llegue el «sí».",
+      "explicacion": "En una web, cada respuesta es una petición nueva. Esperar bloqueado no escala y se pierde si el proceso se reinicia."
+    }
+  ]
+}

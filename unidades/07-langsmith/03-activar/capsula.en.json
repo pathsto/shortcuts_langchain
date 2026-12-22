@@ -1,0 +1,16 @@
+{
+  "original": "740fce73ed1f",
+  "titulo": "Turning it on without touching the code",
+  "fuentes": {
+    "observabilidad": {
+      "para_que": "Environment variables, tracing_context, tags and metadata."
+    }
+  },
+  "preguntas": {
+    "selectivo": {
+      "enunciado": "How would you trace only the test conversations and not the rest?",
+      "explicacion": "The documentation shows tracing_context for tracing selected parts, and config with tags and metadata for labelling them.",
+      "respuesta_modelo": "Without turning on LANGSMITH_TRACING for everything, I would wrap those calls in ls.tracing_context(enabled=True) and add tags or metadata to filter them."
+    }
+  }
+}

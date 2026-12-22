@@ -1,0 +1,6 @@
+# Fecha: 2026-12-22T13:07:44-03:00 · Python 3.12.15 · venv con requirements.txt
+pausas: [{'pedido_id': 'A-1002'}] [{'pedido_id': 'A-1004'}]
+Tomás: Entendido, Tomás: no cancelé el pedido A-1004.
+Lucía: Lucía, tu pedido A-1002 quedó cancelado.
+estados: {'A-1002': 'cancelado', 'A-1004': 'preparando'}
+mensajes por hilo: 6 6

@@ -1,0 +1,29 @@
+{
+  "original": "1a3ad2c8ea61",
+  "titulo": "What LangChain is and when it helps",
+  "fuentes": {
+    "lc-overview": {
+      "para_que": "What create_agent is and the idea of model plus harness."
+    },
+    "productos": {
+      "para_que": "When an agent framework such as LangChain is the right fit."
+    },
+    "anthropic-agentes": {
+      "para_que": "Why to start by calling the API directly."
+    }
+  },
+  "preguntas": {
+    "cuando": {
+      "enunciado": "Name one situation where LangChain saves you work and one where calling the model directly is enough.",
+      "explicacion": "LangChain adds value when there is a loop, tools and state. For a single call, the extra layer does not pay off.",
+      "respuesta_modelo": "It saves work in an agent with several tools, pauses or a change of provider. The provider SDK is enough for a single call without tools, such as summarising a text."
+    }
+  },
+  "repaso": {
+    "resenas": {
+      "enunciado": "A team wants to classify 200 reviews by sentiment, with one model call per review. Should it use LangChain?",
+      "explicacion": "The test is whether there is a loop, tools or state to manage. Here there is none of the three.",
+      "respuesta_modelo": "There is no need: there are no tools and no loop. The provider SDK is enough, and LangChain would be one more layer."
+    }
+  }
+}

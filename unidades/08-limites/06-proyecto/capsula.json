@@ -1,0 +1,26 @@
+{
+  "id": "limites/06",
+  "titulo": "Proyecto final · ¿Con o sin LangChain?",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "productos",
+      "para_que": "Los criterios para elegir framework, runtime o nada."
+    },
+    {
+      "ref": "anthropic-agentes",
+      "para_que": "Empezar simple y sumar complejidad solo cuando hace falta."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "decision",
+      "tipo": "abierta",
+      "enunciado": "Escribí en tres líneas tu decisión para la tienda: con o sin LangChain, qué topes y qué falta para producción.",
+      "respuesta_modelo": "Con LangChain: me ahorra la pausa, la persistencia y el cambio de proveedor, y las pruebas dieron lo mismo que sin framework. Topes: 6 llamadas al modelo y 3 consultas por invocación. Falta un checkpointer persistente, un modelo real con evaluaciones y decidir qué datos van a las trazas.",
+      "explicacion": "Una buena decisión nombra lo que se gana, lo que se controla y lo que todavía no se probó. La contraria también es válida si está justificada."
+    }
+  ]
+}

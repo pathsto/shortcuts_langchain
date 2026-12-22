@@ -1,0 +1,16 @@
+{
+  "original": "cff9b158545c",
+  "titulo": "One interface for many models",
+  "fuentes": {
+    "modelos": {
+      "para_que": "init_chat_model, the provider:model format and the shared methods."
+    }
+  },
+  "preguntas": {
+    "cambiar": {
+      "enunciado": "If you swap the Anthropic model for another provider’s in create_agent, what stays the same and what do you need to check again?",
+      "explicacion": "The shared interface makes calls look the same, not models behave the same.",
+      "respuesta_modelo": "The agent code stays the same: tools, loop and confirmation. You need to recheck what the new model decides, what it costs and how long it takes, using the same cases."
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Fecha: 2026-12-22T13:07:45-03:00 · Python 3.12.15 · venv con requirements.txt
+antes de contestar, estado del pedido: cancelado
+respuesta: False (no) | intentos de cancelar: ['A-1002', 'A-1002']
+resultado: {'pedido_id': 'A-1002', 'ok': True, 'motivo': 'ya estaba cancelado', 'respuesta': False}

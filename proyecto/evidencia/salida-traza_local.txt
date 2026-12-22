@@ -1,0 +1,9 @@
+# Fecha: 2026-12-22T13:07:32-03:00 · Python 3.12.15 · venv con requirements.txt
+Primera invocación (termina en la pausa):
+   modelo      modelo             entrada=2 mensajes                   salida=['consultar_pedido']
+   herramienta consultar_pedido   entrada={'pedido_id': 'A-1002'}      salida={"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "p
+   modelo      modelo             entrada=4 mensajes                   salida=['cancelar_pedido']
+Segunda invocación (después de confirmar):
+   herramienta cancelar_pedido    entrada={'pedido_id': 'A-1002'}      salida={"pedido_id": "A-1002", "ok": true, "motivo": "cancelado ahora"}
+   modelo      modelo             entrada=6 mensajes                   salida=Tu pedido A-1002 (Termo 1 L) seguía en preparación y quedó cancelado.
+   trazas raíz registradas: 2 | pasos en total: 19

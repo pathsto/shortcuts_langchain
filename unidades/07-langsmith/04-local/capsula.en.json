@@ -1,0 +1,19 @@
+{
+  "original": "f9b998e27482",
+  "titulo": "A home-made trace, no account",
+  "fuentes": {
+    "ls-conceptos": {
+      "para_que": "The parent-child run structure the home-made trace mirrors."
+    },
+    "modelos": {
+      "para_que": "Callbacks as a way to observe each call."
+    }
+  },
+  "preguntas": {
+    "costo": {
+      "enunciado": "In the output of traza_local.py, the model received 2, 4 and 6 messages. What does that tell you about cost?",
+      "explicacion": "A trace shows not only what happened but also how much was sent at each step.",
+      "respuesta_modelo": "That each turn resends the whole history: the input grows with every call, even if the reply is short, and the cost grows with it."
+    }
+  }
+}

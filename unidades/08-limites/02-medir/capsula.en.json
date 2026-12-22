@@ -1,0 +1,20 @@
+{
+  "original": "2f1f0768f41c",
+  "titulo": "Measuring tokens",
+  "fuentes": {
+    "modelos": {
+      "para_que": "usage_metadata and UsageMetadataCallbackHandler."
+    }
+  },
+  "preguntas": {
+    "origen": {
+      "enunciado": "In limites.py, where do the tokens summed by UsageMetadataCallbackHandler come from?",
+      "explicacion": "The double has no provider: the script supplies the tokens. With a real model, the provider would report them in each reply.",
+      "opciones": [
+        "From the model provider, in real time",
+        "From the script: they are made up",
+        "From an estimate LangChain makes"
+      ]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "original": "ee045ecfcede",
+  "titulo": "What LangSmith is",
+  "fuentes": {
+    "lg-overview": {
+      "para_que": "LangSmith as a platform for tracing, evaluation and deployment with any framework."
+    },
+    "observabilidad": {
+      "para_que": "The requirements: an account and an API key."
+    },
+    "precios": {
+      "para_que": "The Developer plan and its trace allowance as of 22 December 2026."
+    }
+  },
+  "preguntas": {
+    "requisitos": {
+      "enunciado": "What do you need to send your agent’s traces to LangSmith?",
+      "explicacion": "LangSmith is a service with an account. It works with agents built with LangChain, LangGraph or other frameworks.",
+      "opciones": [
+        "An account and an API key",
+        "Rewriting the agent with LangGraph",
+        "Using a LangChain model"
+      ]
+    }
+  }
+}

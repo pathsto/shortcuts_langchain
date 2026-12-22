@@ -1,0 +1,26 @@
+{
+  "id": "memoria/05",
+  "titulo": "Memoria larga y historial largo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "memoria-larga",
+      "para_que": "La memoria entre conversaciones con un store."
+    },
+    {
+      "ref": "middleware",
+      "para_que": "SummarizationMiddleware para resumir el historial."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "guardar",
+      "tipo": "abierta",
+      "enunciado": "¿Guardarías en la memoria de largo plazo del agente que Lucía canceló el pedido A-1002? ¿Por qué?",
+      "respuesta_modelo": "No hace falta: ese dato ya está en el registro de la tienda, que es la fuente de verdad. En la memoria del agente iría, como mucho, una preferencia que la tienda no guarde.",
+      "explicacion": "Duplicar datos del negocio en la memoria del agente crea dos versiones que pueden contradecirse."
+    }
+  ]
+}

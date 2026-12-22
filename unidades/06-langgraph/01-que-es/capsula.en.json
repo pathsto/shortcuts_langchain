@@ -1,0 +1,23 @@
+{
+  "original": "66e95cd8c9d0",
+  "titulo": "What LangGraph adds",
+  "fuentes": {
+    "lg-overview": {
+      "para_que": "LangGraph as a runtime for stateful graphs, and how it relates to LangChain."
+    },
+    "productos": {
+      "para_que": "What a runtime offers: durable execution, streaming, pauses and persistence."
+    }
+  },
+  "preguntas": {
+    "devuelve": {
+      "enunciado": "What does create_agent return in LangChain 1.7.1?",
+      "explicacion": "create_agent’s signature says it returns a CompiledStateGraph. That is why it has invoke, get_state and a checkpointer.",
+      "opciones": [
+        "A compiled LangGraph graph",
+        "A function that calls the model",
+        "A LangSmith client"
+      ]
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "herramientas/03",
+  "titulo": "Cuando una herramienta falla",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "herramientas",
+      "para_que": "El manejo de errores con middleware y wrap_tool_call."
+    },
+    {
+      "ref": "middleware",
+      "para_que": "ToolRetryMiddleware y ToolErrorMiddleware."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "excepcion",
+      "tipo": "opcion",
+      "enunciado": "En LangChain 1.7.1, sin middleware de errores, consultar_pedido lanza ConnectionError. ¿Qué pasa?",
+      "opciones": [
+        "El modelo recibe un error y sigue",
+        "La ejecución se corta con la excepción",
+        "LangChain reintenta seis veces"
+      ],
+      "correcta": 1,
+      "explicacion": "Así se comportó en la prueba del 22 de diciembre de 2026. Los argumentos inválidos vuelven al modelo como error; una excepción adentro de la herramienta corta la ejecución."
+    }
+  ]
+}

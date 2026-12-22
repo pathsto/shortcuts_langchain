@@ -1,0 +1,290 @@
+{
+  "recursos": [
+    {
+      "id": "lc-overview",
+      "titulo": "LangChain overview",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/overview",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué es create_agent y la idea de modelo más arnés."
+    },
+    {
+      "id": "productos",
+      "titulo": "Runtimes, frameworks, and harnesses",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/concepts/products",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cuándo usar LangChain, LangGraph o un arnés como Deep Agents."
+    },
+    {
+      "id": "agentes",
+      "titulo": "Agents",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/agents",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo funciona el bucle de create_agent y qué parámetros recibe."
+    },
+    {
+      "id": "modelos",
+      "titulo": "Models",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/models",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo se inicializa e invoca un modelo de chat, sus parámetros y el uso de tokens."
+    },
+    {
+      "id": "mensajes",
+      "titulo": "Messages",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/messages",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Los tipos de mensaje, las llamadas a herramientas y los bloques de contenido estándar."
+    },
+    {
+      "id": "herramientas",
+      "titulo": "Tools",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/tools",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo se define una herramienta con @tool y cómo se manejan sus errores."
+    },
+    {
+      "id": "memoria",
+      "titulo": "Short-term memory",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/short-term-memory",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "La memoria de un hilo con checkpointer y thread_id, y cómo recortar el historial."
+    },
+    {
+      "id": "memoria-larga",
+      "titulo": "Long-term memory",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/long-term-memory",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo guardar datos que sobreviven entre conversaciones con un store."
+    },
+    {
+      "id": "hitl",
+      "titulo": "Human-in-the-loop",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/human-in-the-loop",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "El middleware que pausa una herramienta hasta recibir una decisión humana."
+    },
+    {
+      "id": "middleware",
+      "titulo": "Built-in middleware",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/middleware/built-in",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Los topes de llamadas al modelo y a herramientas, el resumen del historial y la detección de datos personales."
+    },
+    {
+      "id": "pruebas",
+      "titulo": "Unit testing",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/test/unit-testing",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo probar un agente con modelos de mentira y persistencia en memoria."
+    },
+    {
+      "id": "lg-overview",
+      "titulo": "LangGraph overview",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué es LangGraph y cómo se relaciona con LangChain y LangSmith."
+    },
+    {
+      "id": "interrupciones",
+      "titulo": "Interrupts",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo pausar un grafo con interrupt() y retomarlo, y por qué el nodo se vuelve a ejecutar."
+    },
+    {
+      "id": "persistencia",
+      "titulo": "Persistence",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Checkpointers, hilos y por qué la persistencia permite pausar y retomar."
+    },
+    {
+      "id": "observabilidad",
+      "titulo": "LangSmith Observability",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/observability",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo se activa el envío de trazas de un agente de LangChain a LangSmith."
+    },
+    {
+      "id": "ls-conceptos",
+      "titulo": "Observability concepts",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/langsmith/observability-concepts",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Qué son un run, una traza, un hilo y una trayectoria en LangSmith."
+    },
+    {
+      "id": "precios",
+      "titulo": "LangSmith pricing",
+      "autor": "LangChain",
+      "url": "https://www.langchain.com/pricing",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Planes y límites de LangSmith, consultados el 22 de diciembre de 2026."
+    },
+    {
+      "id": "v1",
+      "titulo": "What’s new in LangChain v1",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/releases/langchain-v1",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Por qué create_agent reemplaza a create_react_agent y qué pasó a langchain-classic."
+    },
+    {
+      "id": "versiones",
+      "titulo": "Release policy",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/release-policy",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Versionado semántico, soporte de la serie 1.x y versiones de Python."
+    },
+    {
+      "id": "cambios",
+      "titulo": "Changelog",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/releases/changelog",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Las novedades de cada versión, con fecha."
+    },
+    {
+      "id": "pypi",
+      "titulo": "langchain 1.7.1 en PyPI",
+      "autor": "LangChain",
+      "url": "https://pypi.org/project/langchain/1.7.1/",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "La versión fijada en este curso, su fecha y la versión de Python que pide."
+    },
+    {
+      "id": "anthropic-agentes",
+      "titulo": "Building effective agents (2024)",
+      "autor": "Anthropic",
+      "url": "https://www.anthropic.com/engineering/building-effective-agents",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Cuándo conviene un framework y por qué empezar con la API directa."
+    },
+    {
+      "id": "salida-estructurada",
+      "titulo": "Structured output",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/structured-output",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo pedirle a un agente una respuesta con esquema mediante response_format."
+    },
+    {
+      "id": "flujos",
+      "titulo": "Workflows and agents",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langgraph/workflows-agents",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "La diferencia entre un flujo con pasos fijos y un agente que decide el orden."
+    },
+    {
+      "id": "ls-mascara",
+      "titulo": "Mask inputs and outputs",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/langsmith/mask-inputs-outputs",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo ocultar o enmascarar entradas y salidas antes de mandar una traza."
+    },
+    {
+      "id": "pruebas-integracion",
+      "titulo": "Integration testing",
+      "autor": "LangChain",
+      "url": "https://docs.langchain.com/oss/python/langchain/test/integration-testing",
+      "licencia": "MIT",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Cómo probar un agente contra un proveedor real y qué cuesta hacerlo."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Fecha: 2026-12-22T13:07:43-03:00 · Python 3.14.4 del sistema
+   traza:
+     ["modelo", null, ["consultar_pedido"]]
+     ["herramienta", "consultar_pedido", {"pedido_id": "A-1001"}, {"pedido_id": "A-1001", "cliente": "Lucía", "estado": "enviado", "producto": "Mate de calabaza"}]
+     ["modelo", "Tu pedido A-1001 ya salió, así que no se puede cancelar.", []]
+     ["respuesta", "El pedido A-1001 está enviado."]
+   mensajes:
+          user: '¿Dónde está mi pedido A-1001?'
+     assistant: '' pide [('consultar_pedido', {'pedido_id': 'A-1001'})]
+          tool: '{"pedido_id": "A-1001", "cliente": "Lucía", "estado": "enviado", "producto": "Mate de calabaza"}'
+     assistant: 'Tu pedido A-1001 ya salió, así que no se puede cancelar.'
+   respuesta a la persona: 'El pedido A-1001 está enviado.'
+   llamadas al modelo: 2 | intentos de cancelar: []
+   hubo pausa: False

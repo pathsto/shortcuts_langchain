@@ -1,0 +1,31 @@
+{
+  "id": "memoria/02",
+  "titulo": "Checkpointer y thread_id",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "memoria",
+      "para_que": "Cómo checkpointer y thread_id dan memoria a una conversación."
+    },
+    {
+      "ref": "persistencia",
+      "para_que": "Qué guarda un checkpointer en cada paso."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "aislados",
+      "tipo": "opcion",
+      "enunciado": "Invocás dos veces el mismo agente con thread_id distintos. ¿Qué ve la segunda invocación de la primera?",
+      "opciones": [
+        "Toda la conversación anterior",
+        "Nada: cada hilo tiene su estado",
+        "Solo el último mensaje del modelo"
+      ],
+      "correcta": 1,
+      "explicacion": "El checkpointer guarda un estado por hilo. La prueba test_hilos_separados lo comprueba: el hilo b queda vacío."
+    }
+  ]
+}

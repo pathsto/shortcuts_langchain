@@ -1,0 +1,16 @@
+{
+  "original": "0f8d4a37c1cc",
+  "titulo": "Pausing and resuming",
+  "fuentes": {
+    "hitl": {
+      "para_que": "Per-call mode, the interrupts field and answering by id."
+    }
+  },
+  "preguntas": {
+    "retomar": {
+      "enunciado": "Which three things do you need to resume Lucía’s conversation after the “yes”?",
+      "explicacion": "Resuming is a new call on the same thread. The checkpointer supplies the state and the id says which pause is being answered.",
+      "respuesta_modelo": "The same agent with its checkpointer, the same thread_id and a Command(resume=...) with the decision keyed by the interrupt’s id."
+    }
+  }
+}

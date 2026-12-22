@@ -1,0 +1,20 @@
+{
+  "original": "dce10143a006",
+  "titulo": "History grows on every turn",
+  "fuentes": {
+    "memoria": {
+      "para_que": "Why a long history worsens answers and raises cost."
+    }
+  },
+  "preguntas": {
+    "crece": {
+      "enunciado": "In the local trace of the case, the model received 2, 4 and 6 messages over its three calls. Why does it grow?",
+      "explicacion": "The system message and Lucía’s request are there from the start. Each turn adds two messages: the model’s request and the result.",
+      "opciones": [
+        "Each turn adds a request and its result",
+        "LangChain duplicates messages by mistake",
+        "The model asks for more context each time"
+      ]
+    }
+  }
+}

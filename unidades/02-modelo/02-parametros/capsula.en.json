@@ -1,0 +1,20 @@
+{
+  "original": "123be6581abe",
+  "titulo": "Temperature, caps and retries",
+  "fuentes": {
+    "modelos": {
+      "para_que": "The standard parameters and the default value of max_retries."
+    }
+  },
+  "preguntas": {
+    "reintentos": {
+      "enunciado": "What does max_retries=6 do on a LangChain model?",
+      "explicacion": "Retries repeat the call to the provider after network failures or rate limits. They don’t touch your tools.",
+      "opciones": [
+        "Retries the model call if the network fails",
+        "Repeats cancelar_pedido until it works",
+        "Asks for six answers and picks the best"
+      ]
+    }
+  }
+}

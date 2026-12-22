@@ -1,0 +1,20 @@
+{
+  "original": "398db4e4caee",
+  "titulo": "From function to tool",
+  "fuentes": {
+    "herramientas": {
+      "para_que": "How @tool uses the name, the docstring and the type hints."
+    }
+  },
+  "preguntas": {
+    "ve": {
+      "enunciado": "Which part of consultar_pedido does the model read to decide whether to use it?",
+      "explicacion": "The model receives the tool’s schema: name, description and typed arguments. Your code doesn’t travel.",
+      "opciones": [
+        "The body of the function",
+        "The name, description and types",
+        "The result from last time"
+      ]
+    }
+  }
+}

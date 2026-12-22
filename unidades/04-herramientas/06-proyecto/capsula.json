@@ -1,0 +1,26 @@
+{
+  "id": "herramientas/06",
+  "titulo": "Proyecto · Una herramienta nueva",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "herramientas",
+      "para_que": "Cómo definir la herramienta nueva con @tool."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "Cómo elegir las decisiones permitidas para la herramienta nueva."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "direccion",
+      "tipo": "abierta",
+      "enunciado": "¿Pusiste cambiar_direccion en interrupt_on? ¿Con qué decisiones y por qué?",
+      "respuesta_modelo": "Sí, con approve, edit y reject: cambia el pedido, y una dirección equivocada manda el paquete a otro lado. edit deja que la persona corrija la dirección antes de aplicarla. consultar_pedido sigue sin pausa porque solo lee.",
+      "explicacion": "Lo que decide la pausa es el efecto de la herramienta, no si es nueva o vieja."
+    }
+  ]
+}

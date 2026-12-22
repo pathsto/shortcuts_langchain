@@ -1,0 +1,19 @@
+{
+  "original": "beea7efb8dd3",
+  "titulo": "The cancellation graph",
+  "fuentes": {
+    "lg-overview": {
+      "para_que": "StateGraph, nodes, edges and compile."
+    },
+    "interrupciones": {
+      "para_que": "The approve-or-reject pattern with Command(goto=...)."
+    }
+  },
+  "preguntas": {
+    "sin-pregunta": {
+      "enunciado": "In con_langgraph.py, why is nothing asked for order A-1001?",
+      "explicacion": "In a workflow, a condition written into the graph skips steps that don’t apply, without depending on a model’s decision.",
+      "respuesta_modelo": "Because the conditional edge leaving consultar goes to END when the status isn’t “preparando”. The confirmar node doesn’t even run."
+    }
+  }
+}

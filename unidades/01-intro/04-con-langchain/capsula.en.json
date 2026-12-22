@@ -1,0 +1,26 @@
+{
+  "original": "ad5340a5ee2d",
+  "titulo": "The same case with LangChain",
+  "fuentes": {
+    "hitl": {
+      "para_que": "How HumanInTheLoopMiddleware pauses and resumes a call."
+    },
+    "herramientas": {
+      "para_que": "How @tool builds the name, description and arguments."
+    },
+    "modelos": {
+      "para_que": "The provider:model format for switching providers."
+    }
+  },
+  "preguntas": {
+    "aporta": {
+      "enunciado": "Which part of the shop agent does LangChain NOT handle for you?",
+      "explicacion": "Pausing and saving come built in. You decide which tools are risky in interrupt_on.",
+      "opciones": [
+        "Pausing before a tool runs",
+        "Saving the state of each thread",
+        "Choosing which tools need confirmation"
+      ]
+    }
+  }
+}

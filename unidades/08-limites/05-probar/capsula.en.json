@@ -1,0 +1,23 @@
+{
+  "original": "0278cdee8bf7",
+  "titulo": "Testing for free, and when to pay",
+  "fuentes": {
+    "pruebas": {
+      "para_que": "Unit tests with fake models."
+    },
+    "pruebas-integracion": {
+      "para_que": "Tests against a real provider and their cost."
+    }
+  },
+  "preguntas": {
+    "real": {
+      "enunciado": "Which of these tests needs a real model?",
+      "explicacion": "The other two depend only on your code and can be tested with a double. What the model decides can only be seen with the model.",
+      "opciones": [
+        "That a “no” leaves the order untouched",
+        "That the model looks up before cancelling",
+        "That the cap stops the loop"
+      ]
+    }
+  }
+}

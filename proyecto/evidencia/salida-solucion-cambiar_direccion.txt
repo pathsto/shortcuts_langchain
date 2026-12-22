@@ -1,0 +1,5 @@
+# Fecha: 2026-12-22T13:07:43-03:00 · Python 3.12.15 · venv con requirements.txt
+pausa: [{'pedido_id': 'A-1002', 'direccion': 'Av. Siempreviva 742'}]
+dirección guardada: Av. Siempreviva 744
+lo que recibió el modelo: Note: a human reviewer replaced this tool call before it ran. The call recorded in your me
+pedido enviado: {'pedido_id': 'A-1001', 'ok': False, 'motivo': 'ya está enviado'}

@@ -1,0 +1,19 @@
+{
+  "original": "01c2ad998882",
+  "titulo": "Worked example: the case without a framework",
+  "fuentes": {
+    "agentes": {
+      "para_que": "What an agent loop does on each turn."
+    },
+    "pruebas": {
+      "para_que": "Why a fake model makes tests free and repeatable."
+    }
+  },
+  "preguntas": {
+    "guardar": {
+      "enunciado": "In step 3, why does the loop save its state instead of waiting for the answer with input()?",
+      "explicacion": "On the web, each answer is a new request. Blocking while you wait doesn’t scale and is lost if the process restarts.",
+      "respuesta_modelo": "Because the answer may arrive much later, in another request. With the state saved, the program can finish and resume the same thread when the “yes” arrives."
+    }
+  }
+}

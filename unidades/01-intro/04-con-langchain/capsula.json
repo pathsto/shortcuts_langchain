@@ -1,0 +1,35 @@
+{
+  "id": "intro/04",
+  "titulo": "El mismo caso con LangChain",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "hitl",
+      "para_que": "Cómo HumanInTheLoopMiddleware pausa y retoma una llamada."
+    },
+    {
+      "ref": "herramientas",
+      "para_que": "Cómo @tool arma el nombre, la descripción y los argumentos."
+    },
+    {
+      "ref": "modelos",
+      "para_que": "El formato proveedor:modelo para cambiar de proveedor."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "aporta",
+      "tipo": "opcion",
+      "enunciado": "¿Qué parte del agente de la tienda NO te resuelve LangChain?",
+      "opciones": [
+        "Pausar antes de una herramienta",
+        "Guardar el estado de cada hilo",
+        "Elegir qué herramientas piden confirmación"
+      ],
+      "correcta": 2,
+      "explicacion": "La pausa y el guardado vienen hechos. Qué herramientas son riesgosas lo decidís vos en interrupt_on."
+    }
+  ]
+}

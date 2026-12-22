@@ -1,0 +1,19 @@
+{
+  "original": "966c20cc4998",
+  "titulo": "Where the cost comes from",
+  "fuentes": {
+    "modelos": {
+      "para_que": "The input and output tokens each reply reports."
+    },
+    "memoria": {
+      "para_que": "Why a long history raises the cost."
+    }
+  },
+  "preguntas": {
+    "cuarta": {
+      "enunciado": "With the same fictional prices, how much would a fourth turn with 850 input tokens and 30 output tokens cost? What would the total be?",
+      "explicacion": "The fourth turn costs almost half of the previous three combined, because it carries the whole history.",
+      "respuesta_modelo": "850 × 3 / 1,000,000 = 0.00255 and 30 × 15 / 1,000,000 = 0.00045, so US$0.003. The total would go from US$0.0063 to US$0.0093."
+    }
+  }
+}

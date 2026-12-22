@@ -1,0 +1,27 @@
+{
+  "id": "mensajes/05",
+  "titulo": "El historial crece en cada vuelta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "memoria",
+      "para_que": "Por qué un historial largo empeora las respuestas y sube el costo."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "crece",
+      "tipo": "opcion",
+      "enunciado": "En la traza local del caso, el modelo recibió 2, 4 y 6 mensajes en sus tres llamadas. ¿Por qué crece?",
+      "opciones": [
+        "Cada vuelta suma un pedido y su resultado",
+        "LangChain duplica los mensajes por error",
+        "El modelo pide más contexto cada vez"
+      ],
+      "correcta": 0,
+      "explicacion": "El sistema y el pedido de Lucía están desde el principio. Cada vuelta agrega dos mensajes: el pedido del modelo y el resultado."
+    }
+  ]
+}

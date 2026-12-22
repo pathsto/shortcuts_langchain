@@ -1,0 +1,19 @@
+{
+  "original": "75cc2119f672",
+  "titulo": "Project · Two customers at once",
+  "fuentes": {
+    "memoria": {
+      "para_que": "How thread_id separates conversations in the same agent."
+    },
+    "pruebas": {
+      "para_que": "Why an exhausted iterator can’t be reused."
+    }
+  },
+  "preguntas": {
+    "orden": {
+      "enunciado": "In which order must you write the script’s answers for two threads that pause and then resume in reverse?",
+      "explicacion": "The checkpointer keeps threads apart, but the scripted double doesn’t: it hands the next answer to whoever asks.",
+      "respuesta_modelo": "In the order the agent will ask the double for answers: Lucía 1 and 2, Tomás 1 and 2, then Tomás 3 and Lucía 3, because Tomás resumes first."
+    }
+  }
+}

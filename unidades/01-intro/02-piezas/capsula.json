@@ -1,0 +1,40 @@
+{
+  "id": "intro/02",
+  "titulo": "Modelo, herramienta y bucle",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "agentes",
+      "para_que": "El bucle de create_agent: modelo, herramientas y condición de fin."
+    },
+    {
+      "ref": "hitl",
+      "para_que": "Por qué una acción con efectos se pausa antes de ejecutarse."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "quien",
+      "tipo": "opcion",
+      "enunciado": "En el agente de la tienda, ¿quién ejecuta cancelar_pedido?",
+      "opciones": [
+        "El modelo, cuando decide cancelar",
+        "El bucle, después de la confirmación",
+        "La persona, desde la página de la tienda"
+      ],
+      "correcta": 1,
+      "explicacion": "El modelo solo pide la llamada. El bucle la ejecuta y, en este caso, recién después de un «sí»."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "instruccion",
+      "tipo": "abierta",
+      "enunciado": "Alguien propone escribir en las instrucciones «nunca canceles sin confirmación» y sacar la puerta del bucle. ¿Qué le contestás?",
+      "respuesta_modelo": "Que la instrucción ayuda pero no garantiza nada: el modelo puede pedir cancelar igual. La puerta en el código es la que impide ejecutar sin el «sí».",
+      "explicacion": "Las instrucciones orientan al modelo. Los controles que no pueden fallar van en el código que ejecuta."
+    }
+  ]
+}

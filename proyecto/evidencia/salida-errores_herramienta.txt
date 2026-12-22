@@ -1,0 +1,3 @@
+# Fecha: 2026-12-22T13:07:30-03:00 · Python 3.12.15 · venv con requirements.txt
+1. Argumentos inválidos -> ToolMessage status=error: Error invoking tool 'consultar_pedido' with kwargs {'id': 'A-1002'} with error: ...
+2. Falla adentro       -> excepción ConnectionError: la tienda no responde

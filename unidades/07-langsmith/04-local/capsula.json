@@ -1,0 +1,26 @@
+{
+  "id": "langsmith/04",
+  "titulo": "Una traza casera, sin cuenta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "ls-conceptos",
+      "para_que": "La estructura de runs con padre e hijos que replica la traza casera."
+    },
+    {
+      "ref": "modelos",
+      "para_que": "Los callbacks como forma de observar cada llamada."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "costo",
+      "tipo": "abierta",
+      "enunciado": "En la salida de traza_local.py, el modelo recibió 2, 4 y 6 mensajes. ¿Qué te dice eso sobre el costo?",
+      "respuesta_modelo": "Que cada vuelta reenvía todo el historial: la entrada crece en cada llamada, aunque la respuesta sea corta, y con ella el costo.",
+      "explicacion": "Una traza no solo muestra qué pasó, también cuánto se mandó en cada paso."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "original": "e7374bdbd7a8",
+  "titulo": "Project · A new tool",
+  "fuentes": {
+    "herramientas": {
+      "para_que": "How to define the new tool with @tool."
+    },
+    "hitl": {
+      "para_que": "How to choose the allowed decisions for the new tool."
+    }
+  },
+  "preguntas": {
+    "direccion": {
+      "enunciado": "Did you put cambiar_direccion in interrupt_on? With which decisions, and why?",
+      "explicacion": "What decides the pause is the tool’s effect, not whether it is new or old.",
+      "respuesta_modelo": "Yes, with approve, edit and reject: it changes the order, and a wrong address sends the parcel elsewhere. edit lets the customer correct the address before it is applied. consultar_pedido still has no pause because it only reads."
+    }
+  }
+}

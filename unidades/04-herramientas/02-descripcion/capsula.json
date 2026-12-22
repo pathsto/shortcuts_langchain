@@ -1,0 +1,26 @@
+{
+  "id": "herramientas/02",
+  "titulo": "Describir bien una herramienta",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "herramientas",
+      "para_que": "Por qué el docstring tiene que ser informativo y conciso."
+    },
+    {
+      "ref": "anthropic-agentes",
+      "para_que": "El apéndice sobre cómo escribir las definiciones de herramientas."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "reescribir",
+      "tipo": "abierta",
+      "enunciado": "Reescribí la descripción «Busca pedidos.» para que el modelo sepa cuándo usar la herramienta y qué argumento pasarle.",
+      "respuesta_modelo": "«Devuelve el estado y el producto de un pedido. Usala cuando la persona pregunte por un pedido. pedido_id: el código del pedido, por ejemplo A-1002.»",
+      "explicacion": "Una buena descripción dice qué devuelve, cuándo usarla y qué forma tiene cada argumento."
+    }
+  ]
+}

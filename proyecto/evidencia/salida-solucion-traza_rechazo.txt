@@ -1,0 +1,6 @@
+# Fecha: 2026-12-22T13:07:46-03:00 · Python 3.12.15 · venv con requirements.txt
+   modelo      modelo             entrada=2 mensajes                   salida=['consultar_pedido']
+   herramienta consultar_pedido   entrada={'pedido_id': 'A-1002'}      salida={"pedido_id": "A-1002", "cliente": "Lucía", "estado": "preparando", "p
+   modelo      modelo             entrada=4 mensajes                   salida=['cancelar_pedido']
+   modelo      modelo             entrada=6 mensajes                   salida=Entendido, no cancelé nada. Tu pedido A-1002 sigue en preparación.
+runs de herramienta: ['consultar_pedido']

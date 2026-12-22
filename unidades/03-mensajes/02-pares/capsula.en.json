@@ -1,0 +1,23 @@
+{
+  "original": "19bb0e845d31",
+  "titulo": "Every call gets an answer",
+  "fuentes": {
+    "mensajes": {
+      "para_que": "How ToolMessage links to the call through tool_call_id."
+    },
+    "hitl": {
+      "para_que": "The ToolMessage the middleware writes when a call is rejected."
+    }
+  },
+  "preguntas": {
+    "rechazo": {
+      "enunciado": "Lucía says “no”. What does the model receive instead of the cancelar_pedido result?",
+      "explicacion": "The middleware writes a ToolMessage with the same tool_call_id, an error status and the reason. That way the call doesn’t go unanswered.",
+      "opciones": [
+        "Nothing: the call is removed from history",
+        "An error ToolMessage with the reason",
+        "A human message saying “no”"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "langsmith/01",
+  "titulo": "Qué es LangSmith",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 2,
+  "fuentes": [
+    {
+      "ref": "lg-overview",
+      "para_que": "LangSmith como plataforma de trazas, evaluación y despliegue para cualquier framework."
+    },
+    {
+      "ref": "observabilidad",
+      "para_que": "Los requisitos: una cuenta y una clave de API."
+    },
+    {
+      "ref": "precios",
+      "para_que": "El plan Developer y su límite de trazas al 22 de diciembre de 2026."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "requisitos",
+      "tipo": "opcion",
+      "enunciado": "¿Qué necesitás para mandar trazas de tu agente a LangSmith?",
+      "opciones": [
+        "Una cuenta y una clave de API",
+        "Reescribir el agente con LangGraph",
+        "Usar un modelo de LangChain"
+      ],
+      "correcta": 0,
+      "explicacion": "LangSmith es un servicio con cuenta. Funciona con agentes hechos con LangChain, LangGraph u otros frameworks."
+    }
+  ]
+}
