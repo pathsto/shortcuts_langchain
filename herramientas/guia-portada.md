@@ -2,7 +2,7 @@
 
 Guía de lectura · Versión 0.1.0 · 22 de diciembre de 2026 · Atajo `langchain`, destino `pathsto/shortcuts_langchain`
 
-Publicado. Ninguna persona lo revisó completo todavía; si encontrás un error, avisanos.
+Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 **La pregunta.** ¿Qué te ahorra LangChain al armar un agente que consulta un pedido y solo cancela con confirmación, y qué sigue siendo tuyo?
 

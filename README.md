@@ -2,7 +2,7 @@
 
 [English](README.en.md) · Atajo de [Paths To](https://pathsto.org) · Versión 0.1.0
 
-Publicado. Ninguna persona lo revisó completo todavía; si encontrás un error, avisanos.
+Publicado. Ninguna persona lo revisó todavía; si encontrás un error, avisanos.
 
 ¿Qué resuelve LangChain cuando un agente consulta un pedido y necesita confirmación para cancelarlo? Explorá ocho unidades con un proyecto local gratuito. Empezá por [la introducción](INICIO.md). La unidad 1 se muestra en tarjetas. Para las unidades 2 a 8 el sitio usa `lecciones.json` y muestra las lecturas de corrido, con sus prácticas y soluciones. Las de la unidad 2 están en `modelo/` y las de las unidades 3 a 8, en `lecciones/`.
 

@@ -2,7 +2,7 @@
 
 Reading guide · Version 0.1.0 · 22 December 2026 · Shortcut `langchain`, target repo `pathsto/shortcuts_langchain`
 
-Published. No one has reviewed it in full yet; if you find a mistake, let us know.
+Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 **The question.** What does LangChain save you when you build an agent that looks up an order and only cancels after confirmation, and what is still up to you?
 

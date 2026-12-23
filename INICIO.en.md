@@ -1,11 +1,11 @@
 ---
-original: a5016eb4a542
+original: 0bcc9f7dd454
 ---
 # LangChain with a shop agent
 
 What does LangChain save you when you build an agent that looks up an order and only cancels after confirmation, and what is still up to you?
 
-Eight units with a free local project. Published. No one has reviewed it in full yet; if you find a mistake, let us know.
+Eight units with a free local project. Published. No one has reviewed it yet; if you find a mistake, let us know.
 
 Follow Lucía as she tries to cancel an order in a fictional online shop. Unit 1 is a self-contained introduction in cards, about 15 minutes long.
 
