@@ -1,6 +1,6 @@
 # Un contador real con datos inventados
 
-`tokens_simulados` no deduce tokens contando palabras. El doble entrega
+`tokens_simulados` no deduce tokens contando palabras. El fake model entrega
 tres mensajes con cifras escritas a mano y un callback las acumula.
 
 Ejecutá el ejemplo en `proyecto/codigo` con las dependencias de
@@ -24,6 +24,6 @@ Cada `AIMessage` trae `usage_metadata`. El guion fija `model_name` en
 `response_metadata` para que `UsageMetadataCallbackHandler` agrupe por
 `modelo-guionado`.
 
-En el ejemplo se invoca al doble con el mismo saludo cada vez. La subida
+En el ejemplo se invoca al fake model con el mismo saludo cada vez. La subida
 de 400 a 700 es simulada. Con un proveedor habría que verificar qué uso
 informa.

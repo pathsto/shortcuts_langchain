@@ -1,7 +1,7 @@
 # Compará tu predicción
 
-La bombilla pertenece a Tomás. El filtro no devuelve candidatos. La
-cadena vacía devuelve ambos pedidos de Lucía. Ningún caso identifica un
+La bombilla pertenece a Tomás. El filtro no devuelve candidatos. El
+string vacío devuelve ambos pedidos de Lucía. Ningún caso identifica un
 pedido único.
 
 Pedí un identificador válido sin revelar datos ajenos. Con `"mate"` sí se

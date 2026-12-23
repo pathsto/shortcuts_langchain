@@ -1,5 +1,5 @@
 ---
-original: 5db7f1d3e8e5
+original: 53fafa751c45
 ---
 A tool’s description is part of the model’s instructions. Write it for someone who doesn’t know your shop.
 
@@ -23,7 +23,7 @@ Compare them with four questions:
 | What format does each argument have? | No | Yes, with an example |
 | What does it return? | No | Yes: `ok` and the reason |
 
-The first is enough for this course because the model is a scripted double. With a real model, the second makes it more likely to use the tool at the right moment and with the argument written correctly. In “Building effective agents”, Anthropic suggests giving those definitions as much care as the rest of the instructions.
+The first is enough for this course because the model is a fake model. With a real model, the second makes it more likely to use the tool at the right moment and with the argument written correctly. In “Building effective agents”, Anthropic suggests giving those definitions as much care as the rest of the instructions.
 
 ## What the description doesn’t do
 

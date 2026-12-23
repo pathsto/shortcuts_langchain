@@ -9,8 +9,8 @@ Vas a atender a dos clientes ficticios con el mismo agente: Lucía quiere cancel
 
 ## La trampa
 
-El doble guionado tiene una sola lista de respuestas y no sabe de hilos. Antes de correr, escribí en qué orden se van a pedir las respuestas. Si el orden está mal, el modelo de mentira le va a contestar a Lucía lo que era para Tomás.
+El fake model tiene una sola lista de respuestas y no sabe de hilos. Antes de correr, escribí en qué orden se van a pedir las respuestas. Si el orden está mal, el fake model le va a contestar a Lucía lo que era para Tomás.
 
 ## Para llevarte {llevarte}
 
-El checkpointer separa conversaciones. Todo lo que comparten, como un doble o una variable global, puede mezclarlas.
+El checkpointer separa conversaciones. Todo lo que comparten, como un fake model o una variable global, puede mezclarlas.

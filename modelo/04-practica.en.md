@@ -1,5 +1,5 @@
 ---
-original: aea86e207d18
+original: 8f4d6f794a85
 ---
 # Guided practice
 
@@ -7,4 +7,4 @@ Replay the script in your head with approval. Identify the sentence that stays f
 
 # On your own
 
-An appointment assistant announces “Booked” even when the calendar reports “No openings.” Design a test with a double. Write down the replies you’d script, what you’d observe and which conclusion would be beyond the scope of the test.
+An appointment assistant announces “Booked” even when the calendar reports “No openings.” Design a test with a fake model. Write down the replies you’d script, what you’d observe and which conclusion would be beyond the scope of the test.

@@ -1,7 +1,7 @@
 {
   "id": "intro/03",
   "titulo": "Ejemplo trabajado: el caso sin framework",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 3,
   "fuentes": [
@@ -11,7 +11,7 @@
     },
     {
       "ref": "pruebas",
-      "para_que": "Por qué un modelo de mentira hace las pruebas gratis y repetibles."
+      "para_que": "Por qué un fake model hace las pruebas gratis y repetibles."
     }
   ],
   "preguntas": [

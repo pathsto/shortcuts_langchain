@@ -1,11 +1,11 @@
 ---
-original: 5bd8cd18e91b
+original: c4729b91c2d8
 ---
 When we say the model “uses” a tool, it is really writing a request. Look at the shape of that request.
 
 ## A call is data {ejemplo}
 
-This is what the scripted double returned on the second turn of the case:
+This is what the fake model returned on the second turn of the case:
 
 ```python
 AIMessage(content="", tool_calls=[{"name": "cancelar_pedido",

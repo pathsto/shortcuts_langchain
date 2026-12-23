@@ -12,4 +12,4 @@ Según la documentación de modelos, cuando el proveedor informa el uso, cada `A
 
 ## Para llevarte {llevarte}
 
-Dejá armada la medición desde el primer día, aunque todavía uses un doble.
+Dejá armada la medición desde el primer día, aunque todavía uses un fake model.

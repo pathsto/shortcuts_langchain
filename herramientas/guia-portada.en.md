@@ -13,7 +13,7 @@ This guide contains eight units of six short capsules. Unit 1 stands on its own 
 | Block | Topic | What you take away |
 |---|---|---|
 | 1 | Introduction | What LangChain is, when it helps, the case without a framework and with LangChain, and how it differs from LangGraph and LangSmith |
-| 2 | The model | The shared interface, parameters, the test double and schema-shaped answers |
+| 2 | The model | The shared interface, parameters, the fake model and schema-shaped answers |
 | 3 | Messages | The four types, the call-result pair and why history grows |
 | 4 | Tools | `@tool`, descriptions, errors, side effects and idempotency |
 | 5 | State and memory | Checkpointer, `thread_id`, pausing and resuming, and long-term memory |
@@ -27,7 +27,7 @@ The code keeps its Spanish names: `consultar_pedido` (look up order), `cancelar_
 
 ## What is simulated and what is real
 
-- **Simulated:** the model. It is a scripted double (`GenericFakeChatModel` in the LangChain versions, a small class of its own in the framework-free version) that returns answers written in advance. The tokens and price in unit 8 are made up. The trace in the unit 1 exercise is also hand-written.
+- **Simulated:** the model. It is a fake model (`GenericFakeChatModel` in the LangChain versions, a small class of its own in the framework-free version) that returns answers written in advance. The tokens and price in unit 8 are made up. The trace in the unit 1 exercise is also hand-written.
 - **Real, run on 22 December 2026:** the loop, the tools, the in-memory shop, `create_agent`, `HumanInTheLoopMiddleware`, `InMemorySaver`, the LangGraph graph, the caps and the callback trace. The outputs are in `{rel}/proyecto/evidencia/`.
 - **Described, not run:** connecting a real model (it needs a provider account and key) and sending traces to LangSmith (it needs an account). What is said about those comes from the official documentation, with links.
 

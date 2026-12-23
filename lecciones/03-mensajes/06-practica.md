@@ -8,9 +8,9 @@ Sin correr nada, armá la tabla lado a lado para el guion `CANCELA_DE_UNA` con `
 
 # Transferencia
 
-Otro sistema guarda sus conversaciones con estos papeles: `instrucciones`, `cliente`, `bot` y `resultado`. Este es un registro:
+Otro sistema guarda sus conversaciones con estos roles: `instrucciones`, `cliente`, `bot` y `resultado`. Este es un registro:
 
-| Nº | Papel | Contenido |
+| Nº | Rol | Contenido |
 |---|---|---|
 | 1 | `instrucciones` | «Sos el asistente de un gimnasio.» |
 | 2 | `cliente` | «Quiero pasar mi clase de las 18 a las 19.» |
@@ -19,6 +19,6 @@ Otro sistema guarda sus conversaciones con estos papeles: `instrucciones`, `clie
 | 5 | `resultado` | id `m2`: «movida» |
 | 6 | `bot` | «Listo, te pasé a las 19.» |
 
-1. Traducí cada papel a una clase de LangChain.
+1. Traducí cada rol a una clase de LangChain.
 2. ¿Qué fila rompe las reglas de pares?
 3. ¿Qué dice la fila 6 que no se puede creer?

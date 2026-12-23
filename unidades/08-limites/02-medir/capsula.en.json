@@ -1,5 +1,5 @@
 {
-  "original": "2f1f0768f41c",
+  "original": "f8fa19306e8e",
   "titulo": "Measuring tokens",
   "fuentes": {
     "modelos": {
@@ -9,7 +9,7 @@
   "preguntas": {
     "origen": {
       "enunciado": "In limites.py, where do the tokens summed by UsageMetadataCallbackHandler come from?",
-      "explicacion": "The double has no provider: the script supplies the tokens. With a real model, the provider would report them in each reply.",
+      "explicacion": "The fake model has no provider: the script supplies the tokens. With a real model, the provider would report them in each reply.",
       "opciones": [
         "From the model provider, in real time",
         "From the script: they are made up",

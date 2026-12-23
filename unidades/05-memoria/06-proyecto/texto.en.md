@@ -1,5 +1,5 @@
 ---
-original: 335744c1a5f6
+original: 51bc79d285c0
 ---
 You will serve two fictional customers with the same agent: Lucía wants to cancel A-1002 and Tomás wants to cancel A-1004. The full instructions are in `proyecto/practicas.en.md`, unit 5.
 
@@ -12,8 +12,8 @@ You will serve two fictional customers with the same agent: Lucía wants to canc
 
 ## The trap
 
-The scripted double has a single list of answers and knows nothing about threads. Before running, write down the order in which answers will be requested. If the order is wrong, the fake model will give Lucía the answer meant for Tomás.
+The fake model has a single list of answers and knows nothing about threads. Before running, write down the order in which answers will be requested. If the order is wrong, the fake model will give Lucía the answer meant for Tomás.
 
 ## Takeaway {llevarte}
 
-The checkpointer keeps conversations apart. Anything they share, like a double or a global variable, can mix them up.
+The checkpointer keeps conversations apart. Anything they share, like a fake model or a global variable, can mix them up.

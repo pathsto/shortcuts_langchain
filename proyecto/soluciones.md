@@ -70,7 +70,7 @@ Lo que muestra la corrida: antes de la decisión la dirección no cambió; con `
 
 **Orden del guion:** Lucía 1 (consultar A-1002), Lucía 2 (cancelar A-1002), Tomás 1 (consultar A-1004), Tomás 2 (cancelar A-1004), Tomás 3 (respuesta sin cancelar), Lucía 3 (respuesta con cancelación).
 
-El checkpointer separa los hilos, pero el doble guionado es un solo iterador: entrega la próxima respuesta a quien le pregunte. Con un modelo real no pasaría, porque cada llamada decide a partir de los mensajes de su hilo.
+El checkpointer separa los hilos, pero el fake model es un solo iterador: entrega la próxima respuesta a quien le pregunte. Con un modelo real no pasaría, porque cada llamada decide a partir de los mensajes de su hilo.
 
 Solución en `soluciones/codigo/dos_hilos.py`. Resultado: A-1002 cancelado, A-1004 en preparación y seis mensajes en cada hilo.
 

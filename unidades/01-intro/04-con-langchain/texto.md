@@ -1,4 +1,4 @@
-Ahora, el mismo agente con LangChain 1.7.1 en `con_langchain.py`. Usa las mismas herramientas, el mismo doble guionado y la misma confirmación.
+Ahora, el mismo agente con LangChain 1.7.1 en `con_langchain.py`. Usa las mismas herramientas, el mismo fake model y la misma confirmación.
 
 ## Lo que resuelve LangChain
 

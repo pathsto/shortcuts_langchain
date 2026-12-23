@@ -1,4 +1,4 @@
-Primer paso del proyecto. Vas a correr el agente sin framework y a cambiarle el guion al doble. Necesitás Python 3.11 o más nuevo, sin instalar nada más. Las consignas completas están en `proyecto/practicas.md`, unidad 2.
+Primer paso del proyecto. Vas a correr el agente sin framework y a cambiarle el guion al fake model. Necesitás Python 3.11 o más nuevo, sin instalar nada más. Las consignas completas están en `proyecto/practicas.md`, unidad 2.
 
 ## Corré el caso {ejemplo}
 
@@ -17,4 +17,4 @@ En `guiones.py`, armá un guion nuevo en el que el modelo pide `consultar_pedido
 
 ## Para llevarte {llevarte}
 
-Con un doble decidís qué responde el modelo. Así probás que tu bucle reacciona bien a cada respuesta.
+Con un fake model decidís qué responde el modelo. Así probás que tu bucle reacciona bien a cada respuesta.

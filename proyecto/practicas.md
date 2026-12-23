@@ -4,7 +4,7 @@ Cada unidad tiene una práctica **mínima** y una **ampliación** optativa. Escr
 
 Todo es ficticio: la tienda, Lucía, Tomás y los pedidos. Nada usa red, cuentas, bases de datos ni APIs pagas.
 
-**Qué es simulado y qué es real.** El modelo siempre es un doble guionado: sus respuestas están escritas de antemano en `codigo/guiones.py`. Todo lo demás se ejecuta de verdad: el bucle, las herramientas, la tienda en memoria, el middleware de LangChain, el grafo de LangGraph y los callbacks. Los tokens de `limites.py` son inventados y el precio es ficticio.
+**Qué es simulado y qué es real.** El modelo siempre es un fake model: sus respuestas están escritas de antemano en `codigo/guiones.py`. Todo lo demás se ejecuta de verdad: el bucle, las herramientas, la tienda en memoria, el middleware de LangChain, el grafo de LangGraph y los callbacks. Los tokens de `limites.py` son inventados y el precio es ficticio.
 
 **Antes de empezar: nada sale de tu máquina.** Si alguna vez configuraste LangSmith, tu entorno puede tener el trazado prendido. Apagalo en la terminal donde vas a trabajar: `unset LANGSMITH_TRACING_V2 LANGSMITH_TRACING LANGCHAIN_TRACING_V2 LANGCHAIN_TRACING LANGSMITH_API_KEY LANGCHAIN_API_KEY`. Igual, cada programa del proyecto importa primero `sin_trazas.py`, que pone esas cuatro variables de trazado en `false` y apaga LangSmith con `langsmith.configure(enabled=False)`, así que tampoco envía trazas si te olvidás.
 
@@ -66,7 +66,7 @@ Todo es ficticio: la tienda, Lucía, Tomás y los pedidos. Nada usa red, cuentas
 
 ## Unidad 5 · Dos clientes a la vez
 
-**Mínima (5 min).** Escribí en qué orden se van a pedir las respuestas al doble guionado si: Lucía pide cancelar A-1002, Tomás pide cancelar A-1004, los dos quedan en pausa y se retoma primero Tomás (que dice «no») y después Lucía (que dice «sí»).
+**Mínima (5 min).** Escribí en qué orden se van a pedir las respuestas al fake model si: Lucía pide cancelar A-1002, Tomás pide cancelar A-1004, los dos quedan en pausa y se retoma primero Tomás (que dice «no») y después Lucía (que dice «sí»).
 
 **Ampliación (15 min).** Programalo con un solo agente y dos `thread_id`. Agregá a la tienda el pedido A-1004 de Tomás, en preparación. Comprobá los estados finales y que cada hilo tenga sus propios mensajes.
 

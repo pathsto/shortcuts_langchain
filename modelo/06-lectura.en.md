@@ -1,5 +1,5 @@
 ---
-original: 96c90159ec1e
+original: c5af0c100210
 ---
 # Build a complete conversation in Python
 
@@ -30,4 +30,4 @@ There are two model turns and just one lookup. The trace goes through model, too
 
 In the last message, an empty `llamadas` list means the model is done. In `conversacion`, an empty second argument means you supplied no decisions. If a pause occurs, the function raises `FaltaConfirmacion` before running that cancellation. To explicitly reject a single proposal use `[False]`. That lets the conversation continue to a final reply.
 
-Keep the trace alongside the message so you can explain what happened. The double follows its script even if the customer’s text mentions a different order. That’s why the example uses the same variable in the message and the arguments.
+Keep the trace alongside the message so you can explain what happened. The fake model follows its script even if the customer’s text mentions a different order. That’s why the example uses the same variable in the message and the arguments.

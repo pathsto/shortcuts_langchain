@@ -1,5 +1,5 @@
 ---
-original: 5641957f7b41
+original: 2c3406efe0c5
 ---
 The model doesn’t receive a loose piece of text but a conversation: a list of messages, each with its role.
 

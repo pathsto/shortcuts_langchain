@@ -6,7 +6,7 @@ En un modelo compatible podés pedir una salida estructurada con `with_structure
 
 # Probá el límite del esquema
 
-Este ensayo local usa Pydantic, instalado con los paquetes del proyecto. Validamos una respuesta inventada sin pedirle al doble que genere datos. En el ejemplo, «cancelado» significa que esta operación produjo el cambio.
+Este ensayo local usa Pydantic, instalado con los paquetes del proyecto. Validamos una respuesta inventada sin pedirle al fake model que genere datos. En el ejemplo, «cancelado» significa que esta operación produjo el cambio.
 
 ```python
 from typing import Literal

@@ -1,6 +1,6 @@
 # Con guía
 
-Sustituí el booleano del informe por la cadena `"True"`. Predecí si llegás al primer `print`. Después probá con el booleano `False` sin tocar la acción. ¿Qué contradicción queda?
+Sustituí el booleano del informe por el string `"True"`. Predecí si llegás al primer `print`. Después probá con el booleano `False` sin tocar la acción. ¿Qué contradicción queda?
 
 Restaurá el informe original. Cambiá solo su identificador primero por `A-1001` (existe) y después por `A-9999` (no existe). ¿Qué se imprime en cada caso? ¿Llega el programa a consultar la tienda?
 

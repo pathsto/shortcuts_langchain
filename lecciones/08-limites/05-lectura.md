@@ -27,6 +27,6 @@ intentos está vacía.
 identificador. `respuesta_segun_hechos` consulta también el estado
 actual. No busca palabras clave en la frase.
 
-El doble prueba cómo maneja tu código una mala decisión. Para medir con
+El fake model prueba cómo maneja tu código una mala decisión. Para medir con
 qué frecuencia un modelo entiende «el del termo» harían falta
 evaluaciones con ese modelo.

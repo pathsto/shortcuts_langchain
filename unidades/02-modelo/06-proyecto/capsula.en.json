@@ -1,5 +1,5 @@
 {
-  "original": "c439c15cd8a5",
+  "original": "824db2579388",
   "titulo": "Project · Change the script",
   "fuentes": {
     "pruebas": {
@@ -15,7 +15,7 @@
   "preguntas": {
     "guion": {
       "enunciado": "With your script for A-1001, was there a pause? How many times was the model called?",
-      "explicacion": "With a double you control what the model decides, which lets you check what your loop does with each decision.",
+      "explicacion": "With a fake model you control what the model decides, which lets you check what your loop does with each decision.",
       "respuesta_modelo": "There was no pause, because the model didn’t request cancelar_pedido and the loop only stops for that tool. The model was called twice and the shop got one lookup."
     }
   }

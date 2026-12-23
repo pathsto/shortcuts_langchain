@@ -1,5 +1,5 @@
 ---
-original: c997d1808926
+original: adcf369e5ca3
 ---
 # A convincing sentence can be false
 
@@ -30,6 +30,6 @@ empty.
 `respuesta_segun_hechos` also checks current status. It does not scan the
 sentence for keywords.
 
-The double tests how your code handles a bad decision. Measuring how
+The fake model tests how your code handles a bad decision. Measuring how
 often a model understands “the thermos one” would require evaluations
 with that model.

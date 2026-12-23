@@ -1,7 +1,7 @@
 # Probá una variante
 
-Probá mentalmente el filtro con `"bombilla"` y con la cadena vacía.
-Recordá que toda cadena contiene `""`.
+Probá mentalmente el filtro con `"bombilla"` y con el string vacío.
+Recordá que todo string contiene `""`.
 
 Indicá cuándo pedirías precisión y si llamarías al grafo. Contrastá con
 una coincidencia única para `"mate"`.

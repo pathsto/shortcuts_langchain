@@ -1,5 +1,5 @@
 ---
-original: 6980146b1743
+original: 95a608bb56c1
 ---
 A model can get stuck requesting the same thing over and over. `limites.py` simulates that with the `BUCLE` script, which looks up A-1002 endlessly.
 
@@ -16,7 +16,7 @@ Tope de 3 llamadas al modelo: 3 pedidos de herramienta, 3 consultas llegaron a l
 Tope de 2 consultas y 5 llamadas al modelo: 5 pedidos de herramienta, 2 llegaron a la tienda
 ```
 
-In the second case, the scripted model ignored the errors and kept asking. The model cap stopped it. ==A tool cap protects the tool; a model-call cap protects your budget.==
+In the second case, the fake model ignored the errors and kept asking. The model cap stopped it. ==A tool cap protects the tool; a model-call cap protects your budget.==
 
 ## Takeaway {llevarte}
 

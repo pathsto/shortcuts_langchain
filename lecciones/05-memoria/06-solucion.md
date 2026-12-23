@@ -9,7 +9,7 @@ El caso 3 muestra por qué el proyecto arma la respuesta a la persona con los he
 # Transferencia
 
 1. El de la mesa 3: el cocinero entrega el siguiente plato de su lista, sin mirar a quién.
-2. La mesa en cada plato, o una lista por mesa. Es lo mismo que darle al doble un guion por hilo.
-3. El doble guionado es el cocinero con una sola lista. Los hilos del checkpointer son las mesas: cada una tiene su cuenta, pero eso no ordena la cocina.
+2. La mesa en cada plato, o una lista por mesa. Es lo mismo que darle al fake model un guion por hilo.
+3. El fake model es el cocinero con una sola lista. Los hilos del checkpointer son las mesas: cada una tiene su cuenta, pero eso no ordena la cocina.
 
 La regla de la unidad vale para cualquier sistema: separar conversaciones no alcanza si comparten una pieza que no sabe a cuál está atendiendo.

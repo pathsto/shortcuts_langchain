@@ -1,5 +1,5 @@
 ---
-original: dc05e3cb60db
+original: 6e7faeb2fee5
 ---
 # Two replies to the same request
 
@@ -17,7 +17,7 @@ python3 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Installation downloads packages. After that, a local test double plays back scripted replies without keys or paid services. We use LangChain 1.7.1, langchain-core 1.9.6 and LangGraph 1.3.5. If you can’t install packages, the final project runs on plain Python.
+Installation downloads packages. After that, a local fake model (the `ModeloGuionado` class) plays back scripted replies without keys or paid services. We use LangChain 1.7.1, langchain-core 1.9.6 and LangGraph 1.3.5. If you can’t install packages, the final project runs on plain Python.
 
 ```python
 from con_langchain import ModeloGuionado, AIMessage, HumanMessage

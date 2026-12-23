@@ -1,7 +1,7 @@
 ---
-original: 7a7326a49051
+original: 864913f8aa92
 ---
-First project step. You will run the agent without a framework and change the double’s script. You need Python 3.11 or newer and nothing else installed. The full instructions are in `proyecto/practicas.en.md`, unit 2.
+First project step. You will run the agent without a framework and change the fake model’s script. You need Python 3.11 or newer and nothing else installed. The full instructions are in `proyecto/practicas.en.md`, unit 2.
 
 ## Run the case {ejemplo}
 
@@ -20,4 +20,4 @@ In `guiones.py`, write a new script where the model requests `consultar_pedido` 
 
 ## Takeaway {llevarte}
 
-With a double, you decide what the model answers. That is how you test that your loop reacts well to each answer.
+With a fake model, you decide what the model answers. That is how you test that your loop reacts well to each answer.

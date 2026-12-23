@@ -20,7 +20,7 @@ Comparalas con cuatro preguntas:
 | ¿Qué formato tiene cada argumento? | No | Sí, con ejemplo |
 | ¿Qué devuelve? | No | Sí: `ok` y el motivo |
 
-La primera alcanza para este curso porque el modelo es un doble guionado. Con un modelo real, la segunda hace más probable que la use en el momento justo y con el argumento bien escrito. En «Building effective agents», Anthropic sugiere dedicarle a esas definiciones tanto cuidado como al resto de las instrucciones.
+La primera alcanza para este curso porque el modelo es un fake model. Con un modelo real, la segunda hace más probable que la use en el momento justo y con el argumento bien escrito. En «Building effective agents», Anthropic sugiere dedicarle a esas definiciones tanto cuidado como al resto de las instrucciones.
 
 ## Lo que la descripción no hace
 

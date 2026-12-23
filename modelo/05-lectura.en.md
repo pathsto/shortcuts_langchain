@@ -1,5 +1,5 @@
 ---
-original: 308ac3480f2c
+original: c24aea9b8286
 ---
 # A report that passes validation and still lies
 
@@ -9,7 +9,7 @@ On a compatible model you can request structured output with `with_structured_ou
 
 # Test the limits of the schema
 
-This local experiment uses Pydantic, installed with the project dependencies. We validate a made-up reply without asking the double to generate data. Here “canceled” means this operation caused the change.
+This local experiment uses Pydantic, installed with the project dependencies. We validate a made-up reply without asking the fake model to generate data. Here “canceled” means this operation caused the change.
 
 ```python
 from typing import Literal

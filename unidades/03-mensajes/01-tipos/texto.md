@@ -1,4 +1,4 @@
-El modelo no recibe un texto suelto sino una conversación: una lista de mensajes, cada uno con su papel.
+El modelo no recibe un texto suelto sino una conversación: una lista de mensajes, cada uno con su rol.
 
 ## Quién dice qué
 

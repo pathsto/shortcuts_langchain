@@ -2,7 +2,7 @@ Una herramienta puede fallar de dos maneras muy distintas, y LangChain no las tr
 
 # Caso: dos fallas, dos resultados
 
-El archivo define un `consultar_pedido` que siempre lanza `ConnectionError("la tienda no responde")` y lo hace pedir por un doble del modelo. Con LangChain instalado se corre con `python errores_herramienta.py`. La salida está en `proyecto/evidencia/salida-errores_herramienta.txt`:
+El archivo define un `consultar_pedido` que siempre lanza `ConnectionError("la tienda no responde")` y lo hace pedir por un fake model. Con LangChain instalado se corre con `python errores_herramienta.py`. La salida está en `proyecto/evidencia/salida-errores_herramienta.txt`:
 
 ```text
 1. Argumentos inválidos -> ToolMessage status=error: Error invoking tool 'consultar_pedido' with kwargs {'id': 'A-1002'} with error: ...

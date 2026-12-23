@@ -1,5 +1,5 @@
 {
-  "original": "0278cdee8bf7",
+  "original": "c2ce471108d1",
   "titulo": "Testing for free, and when to pay",
   "fuentes": {
     "pruebas": {
@@ -12,7 +12,7 @@
   "preguntas": {
     "real": {
       "enunciado": "Which of these tests needs a real model?",
-      "explicacion": "The other two depend only on your code and can be tested with a double. What the model decides can only be seen with the model.",
+      "explicacion": "The other two depend only on your code and can be tested with a fake model. What the model decides can only be seen with the model.",
       "opciones": [
         "That a “no” leaves the order untouched",
         "That the model looks up before cancelling",

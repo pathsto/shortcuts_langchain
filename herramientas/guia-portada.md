@@ -13,7 +13,7 @@ Esta guía reúne ocho unidades de seis cápsulas breves. La unidad 1 se sostien
 | Bloque | Tema | Qué te llevás |
 |---|---|---|
 | 1 | Introducción | Qué es LangChain, cuándo conviene, el caso sin framework y con LangChain, y la diferencia con LangGraph y LangSmith |
-| 2 | El modelo | La interfaz común, los parámetros, el doble de prueba y las respuestas con esquema |
+| 2 | El modelo | La interfaz común, los parámetros, el fake model y las respuestas con esquema |
 | 3 | Mensajes | Los cuatro tipos, el par llamada-resultado y por qué crece el historial |
 | 4 | Herramientas | `@tool`, descripciones, errores, efectos e idempotencia |
 | 5 | Estado y memoria | Checkpointer, `thread_id`, pausar y retomar, y memoria larga |
@@ -25,7 +25,7 @@ En cada cápsula: leé, contestá la pregunta de memoria y recién después abr�
 
 ## Qué es simulado y qué es real
 
-- **Simulado:** el modelo. Es un doble guionado (`GenericFakeChatModel` en las versiones con LangChain, una clase propia en la versión sin framework) que devuelve respuestas escritas de antemano. Los tokens y el precio de la unidad 8 son inventados. La traza de la práctica de la unidad 1 también está escrita a mano.
+- **Simulado:** el modelo. Es un fake model (`GenericFakeChatModel` en las versiones con LangChain, una clase propia en la versión sin framework) que devuelve respuestas escritas de antemano. Los tokens y el precio de la unidad 8 son inventados. La traza de la práctica de la unidad 1 también está escrita a mano.
 - **Real, ejecutado el 22 de diciembre de 2026:** el bucle, las herramientas, la tienda en memoria, `create_agent`, `HumanInTheLoopMiddleware`, `InMemorySaver`, el grafo de LangGraph, los topes y la traza con callbacks. Las salidas están en `{rel}/proyecto/evidencia/`.
 - **Descripto, no ejecutado:** conectar un modelo real (pide cuenta y clave de un proveedor) y mandar trazas a LangSmith (pide cuenta). Lo que se dice de eso sale de la documentación oficial, con enlace.
 

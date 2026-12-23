@@ -17,4 +17,4 @@ Si la respuesta se corta a mitad de una frase, revisá el límite de salida (`ma
 
 Bajar `temperature`, cuando se admite, suele reducir la variación al elegir la continuación. No garantiza dos recorridos idénticos ni impone la regla de confirmación. Reintentar una decisión válida pero inconveniente también sería otra operación. El cliente ya recibió una respuesta válida.
 
-El doble local no usa la red. Su contador te sirve para observar turnos, pero no para medir la latencia ni la facturación de un proveedor.
+El fake model local no usa la red. Su contador te sirve para observar turnos, pero no para medir la latencia ni la facturación de un proveedor.
