@@ -13,7 +13,7 @@ Tope de 3 llamadas al modelo: 3 pedidos de herramienta, 3 consultas llegaron a l
 Tope de 2 consultas y 5 llamadas al modelo: 5 pedidos de herramienta, 2 llegaron a la tienda
 ```
 
-En el segundo caso, el modelo guionado ignoró los errores y siguió pidiendo. Lo frenó el tope del modelo. ==Un tope de herramienta protege la herramienta; el de llamadas al modelo protege tu presupuesto.==
+En el segundo caso, el fake model ignoró los errores y siguió pidiendo. Lo frenó el tope del modelo. ==Un tope de herramienta protege la herramienta; el de llamadas al modelo protege tu presupuesto.==
 
 ## Para llevarte {llevarte}
 

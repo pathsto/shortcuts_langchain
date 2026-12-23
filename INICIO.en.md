@@ -1,5 +1,5 @@
 ---
-original: 7426340356c5
+original: f6b025ac310c
 ---
 # LangChain with a shop agent
 

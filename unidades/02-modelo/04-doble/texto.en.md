@@ -1,5 +1,5 @@
 ---
-original: 2c5fb46162f1
+original: 6409c1ebd64c
 ---
 The whole project runs without an account or any spending because the model is fake. Look at what that tests and what it doesn’t.
 
@@ -12,6 +12,8 @@ class ModeloGuionado(GenericFakeChatModel):
     def bind_tools(self, tools, **kwargs):
         return self
 ```
+
+In this project, the fake model is the `ModeloGuionado` class.
 
 ==With a fake model, every test is fast, free and always gives the same result.==
 

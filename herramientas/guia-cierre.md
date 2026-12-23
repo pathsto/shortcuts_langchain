@@ -27,7 +27,7 @@ Para leer sin abrir la carpeta del proyecto. El código completo, con comentario
 
 ## Versiones y vigencia
 
-Comprobado el 22 de diciembre de 2026 en PyPI y en docs.langchain.com: langchain 1.7.1 (21 de diciembre de 2026), langchain-core 1.9.6, langgraph 1.3.5 y langsmith 0.18.2. Las pruebas corrieron con advertencias de obsolescencia tratadas como errores y no apareció ninguna. Se evitó lo que la documentación marca como reemplazado u obsoleto: `create_react_agent` (reemplazado por `create_agent` en 1.0), las cadenas de `langchain-classic` y el parámetro `transformers` de `create_agent` (obsoleto desde 1.7). Para las pausas se usa el modo `per_call`, que la documentación recomienda para agentes nuevos.
+Comprobado el 22 de diciembre de 2026 en PyPI y en docs.langchain.com: langchain 1.7.1 (21 de diciembre de 2026), langchain-core 1.9.6, langgraph 1.3.5 y langsmith 0.18.2. Las pruebas corrieron con advertencias de obsolescencia tratadas como errores y no apareció ninguna. Se evitó lo que la documentación marca como reemplazado u obsoleto: `create_react_agent` (reemplazado por `create_agent` en 1.0), las chains de `langchain-classic` y el parámetro `transformers` de `create_agent` (obsoleto desde 1.7). Para las pausas se usa el modo `per_call`, que la documentación recomienda para agentes nuevos.
 
 ## Licencia
 

@@ -10,6 +10,8 @@ class ModeloGuionado(GenericFakeChatModel):
         return self
 ```
 
+En este proyecto, el fake model es la clase `ModeloGuionado`.
+
 ==Con un fake model, cada prueba es rápida, gratis y da siempre el mismo resultado.==
 
 ## Qué prueba y qué no {ejemplo}

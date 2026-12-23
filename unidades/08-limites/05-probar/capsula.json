@@ -7,7 +7,7 @@
   "fuentes": [
     {
       "ref": "pruebas",
-      "para_que": "Pruebas unitarias con modelos de mentira."
+      "para_que": "Pruebas unitarias con fake models."
     },
     {
       "ref": "pruebas-integracion",

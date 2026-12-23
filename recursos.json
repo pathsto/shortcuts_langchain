@@ -119,7 +119,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Cómo probar un agente con modelos de mentira y persistencia en memoria."
+      "por_que": "Cómo probar un agente con fake models y persistencia en memoria."
     },
     {
       "id": "lg-overview",

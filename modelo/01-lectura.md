@@ -14,7 +14,7 @@ python3 -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-La instalación descarga paquetes. Después, el fake model local reproduce respuestas escritas de antemano sin claves ni servicios pagos. Usamos LangChain 1.7.1, langchain-core 1.9.6 y LangGraph 1.3.5. Si no podés instalar paquetes, el proyecto del final funciona con Python solo.
+La instalación descarga paquetes. Después, el fake model local (la clase `ModeloGuionado`) reproduce respuestas escritas de antemano sin claves ni servicios pagos. Usamos LangChain 1.7.1, langchain-core 1.9.6 y LangGraph 1.3.5. Si no podés instalar paquetes, el proyecto del final funciona con Python solo.
 
 ```python
 from con_langchain import ModeloGuionado, AIMessage, HumanMessage
