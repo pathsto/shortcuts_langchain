@@ -1,8 +1,8 @@
 # LangChain con un agente de tienda
 
-**Borrador** · Atajo · Ocho unidades con un proyecto local gratuito.
-
 ¿Qué te ahorra LangChain al armar un agente que consulta un pedido y solo cancela con confirmación, y qué sigue siendo tuyo?
+
+Ocho unidades con un proyecto local gratuito. Publicado. Ninguna persona lo revisó completo todavía; si encontrás un error, avisanos.
 
 Seguí a Lucía mientras intenta cancelar un pedido en una tienda ficticia. La unidad 1 es una introducción independiente en tarjetas, de unos 15 minutos.
 
