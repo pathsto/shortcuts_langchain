@@ -4,7 +4,7 @@ Each unit has a **core** exercise and an optional **extension**. Write your answ
 
 Everything is fictional: the shop, Lucía, Tomás and the orders. Nothing uses the network, accounts, databases or paid APIs. The code keeps its Spanish names (`consultar_pedido` = look up order, `cancelar_pedido` = cancel order, `preparando` = being prepared, `enviado` = shipped).
 
-**What is simulated and what is real.** The model is always a scripted double: its answers are written in advance in `codigo/guiones.py`. Everything else really runs: the loop, the tools, the in-memory shop, LangChain’s middleware, the LangGraph graph and the callbacks. The tokens in `limites.py` are made up and the price is fictional.
+**What is simulated and what is real.** The model is always a fake model: its answers are written in advance in `codigo/guiones.py`. Everything else really runs: the loop, the tools, the in-memory shop, LangChain’s middleware, the LangGraph graph and the callbacks. The tokens in `limites.py` are made up and the price is fictional.
 
 **Before you start: nothing leaves your machine.** If you ever set up LangSmith, your environment may have tracing turned on. Turn it off in the terminal you will work in: `unset LANGSMITH_TRACING_V2 LANGSMITH_TRACING LANGCHAIN_TRACING_V2 LANGCHAIN_TRACING LANGSMITH_API_KEY LANGCHAIN_API_KEY`. Even so, every program in the project first imports `sin_trazas.py`, which sets those four tracing variables to `false` and turns LangSmith off with `langsmith.configure(enabled=False)`, so it sends no traces if you forget.
 
@@ -66,7 +66,7 @@ Everything is fictional: the shop, Lucía, Tomás and the orders. Nothing uses t
 
 ## Unit 5 · Two customers at once
 
-**Core (5 min).** Write down the order in which answers will be requested from the scripted double if: Lucía asks to cancel A-1002, Tomás asks to cancel A-1004, both end up paused, and Tomás resumes first (saying “no”) and then Lucía (saying “yes”).
+**Core (5 min).** Write down the order in which answers will be requested from the fake model if: Lucía asks to cancel A-1002, Tomás asks to cancel A-1004, both end up paused, and Tomás resumes first (saying “no”) and then Lucía (saying “yes”).
 
 **Extension (15 min).** Program it with a single agent and two `thread_id` values. Add Tomás’s order A-1004 to the shop, being prepared. Check the final statuses and that each thread has its own messages.
 

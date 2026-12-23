@@ -1,11 +1,11 @@
 ---
-original: f0583a6efc97
+original: 227431b90d65
 ---
 A tool can fail in two very different ways, and LangChain doesn’t treat them the same. `errores_herramienta.py` tests both with LangChain 1.7.1 and no error middleware.
 
 # Case: two failures, two outcomes
 
-The file defines a `consultar_pedido` that always raises `ConnectionError("la tienda no responde")` (the shop isn’t responding) and has a model double request it. With LangChain installed, run it with `python errores_herramienta.py`. The output is in `proyecto/evidencia/salida-errores_herramienta.txt`:
+The file defines a `consultar_pedido` that always raises `ConnectionError("la tienda no responde")` (the shop isn’t responding) and has a fake model request it. With LangChain installed, run it with `python errores_herramienta.py`. The output is in `proyecto/evidencia/salida-errores_herramienta.txt`:
 
 ```text
 1. Argumentos inválidos -> ToolMessage status=error: Error invoking tool 'consultar_pedido' with kwargs {'id': 'A-1002'} with error: ...

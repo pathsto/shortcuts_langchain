@@ -12,7 +12,7 @@ Seguí el pedido de Lucía, una clienta ficticia, paso a paso. Así funciona `si
 
 En menos de 200 líneas escribiste la lista de mensajes, la traducción de cada pedido a una función, la pausa, el guardado del estado en JSON y un tope de llamadas al modelo.
 
-El modelo de este ejemplo es un ==doble guionado==: devuelve respuestas escritas de antemano. Así el ejemplo es gratis y repetible. No prueba si un modelo real elegiría bien. Prueba que tu bucle hace lo correcto con cada respuesta.
+El modelo de este ejemplo es un ==fake model==: devuelve respuestas escritas de antemano. Así el ejemplo es gratis y repetible. No prueba si un modelo real elegiría bien. Prueba que tu bucle hace lo correcto con cada respuesta.
 
 ## Para llevarte {llevarte}
 

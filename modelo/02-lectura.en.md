@@ -1,5 +1,5 @@
 ---
-original: 323c5299a7ca
+original: b0124dd5d3c0
 ---
 # How many times did you call the model?
 
@@ -20,4 +20,4 @@ If the answer cuts off mid-sentence, check the output limit (`max_tokens` where 
 
 Lowering `temperature`, where supported, tends to reduce variation in how the model continues. It can’t guarantee identical paths or enforce confirmation. Trying again after a valid but unhelpful choice would be a separate operation too. The client already received a valid response.
 
-The local double uses no network. Its counter lets you observe turns but can’t measure provider latency or billing.
+The local fake model uses no network. Its counter lets you observe turns but can’t measure provider latency or billing.

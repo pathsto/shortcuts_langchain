@@ -1,7 +1,7 @@
 {
   "id": "limites/05",
   "titulo": "Probar sin gastar, y cuándo gastar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 2,
   "fuentes": [
@@ -25,7 +25,7 @@
         "Que el tope corta el bucle"
       ],
       "correcta": 1,
-      "explicacion": "Las otras dos dependen solo de tu código y se prueban con un doble. Qué decide el modelo solo se ve con el modelo."
+      "explicacion": "Las otras dos dependen solo de tu código y se prueban con un fake model. Qué decide el modelo solo se ve con el modelo."
     }
   ]
 }

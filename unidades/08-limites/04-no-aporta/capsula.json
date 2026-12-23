@@ -1,7 +1,7 @@
 {
   "id": "limites/04",
   "titulo": "Lo que LangChain no te da",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 2,
   "fuentes": [
@@ -23,7 +23,7 @@
       "id": "actualizar",
       "tipo": "abierta",
       "enunciado": "¿Qué harías para que una actualización de LangChain no rompa el agente de la tienda sin que te enteres?",
-      "respuesta_modelo": "Fijaría versiones exactas en requirements.txt, correría las pruebas con dobles antes de actualizar, leería el changelog y trataría las advertencias de obsolescencia como errores en las pruebas.",
+      "respuesta_modelo": "Fijaría versiones exactas en requirements.txt, correría las pruebas con fake models antes de actualizar, leería el changelog y trataría las advertencias de obsolescencia como errores en las pruebas.",
       "explicacion": "Así corrimos las pruebas de este proyecto: con -W error::DeprecationWarning, para que nada obsoleto pase inadvertido."
     }
   ]

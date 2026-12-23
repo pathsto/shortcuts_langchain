@@ -3,7 +3,7 @@
 Answer from memory, then compare with each block’s idea.
 
 1. **Introduction.** LangChain gives you the loop, pauses and persistence; business rules are still yours. LangGraph orchestrates and LangSmith observes.
-2. **The model.** It proposes calls and runs nothing. Switching it is one line and a round of tests. A double tests your code, not its judgement.
+2. **The model.** It proposes calls and runs nothing. Switching it is one line and a round of tests. A fake model tests your code, not its judgement.
 3. **Messages.** The model rereads the whole list on every turn. Every requested call needs its ToolMessage, including rejected ones.
 4. **Tools.** The model only sees the name, description and schema. A tool that changes something checks when it acts and is idempotent.
 5. **State and memory.** Checkpointer plus `thread_id`. Resuming means invoking the same thread again with the decision.

@@ -9,7 +9,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Qué es create_agent y la idea de modelo más arnés."
+      "por_que": "Qué es create_agent y la idea de modelo más harness."
     },
     {
       "id": "productos",
@@ -20,7 +20,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Cuándo usar LangChain, LangGraph o un arnés como Deep Agents."
+      "por_que": "Cuándo usar LangChain, LangGraph o un harness como Deep Agents."
     },
     {
       "id": "agentes",

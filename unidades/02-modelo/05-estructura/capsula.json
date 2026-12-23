@@ -1,7 +1,7 @@
 {
   "id": "modelo/05",
   "titulo": "Respuestas con forma fija",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 2,
   "fuentes": [
@@ -15,7 +15,7 @@
     },
     {
       "ref": "pydantic-strictbool",
-      "para_que": "Por qué StrictBool rechaza la cadena «True»."
+      "para_que": "Por qué StrictBool rechaza el string «True»."
     }
   ],
   "preguntas": [

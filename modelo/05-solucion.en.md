@@ -1,5 +1,5 @@
 ---
-original: e72f085e6b92
+original: e0528eccc6c3
 ---
 `StrictBool` rejects the string during construction. With `False` the decision matches, but the action still claims a cancellation that never happened.
 

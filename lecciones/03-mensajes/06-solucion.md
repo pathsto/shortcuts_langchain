@@ -12,4 +12,4 @@ En las dos versiones, `intentos_de_cancelar()` devuelve `[]` y la respuesta a la
 2. La fila 5: responde a `m2`, que nadie pidió. `emparejar` cortaría con `LlamadasAmbiguas`.
 3. Que la clase se movió. El único resultado válido, el de `m1`, dice que no había lugar. Por eso la tienda arma la respuesta con los hechos y no con el texto del modelo.
 
-La traducción de papeles es mecánica; lo que exige atención es emparejar cada resultado con su pedido.
+La traducción de roles es mecánica; lo que exige atención es emparejar cada resultado con su pedido.

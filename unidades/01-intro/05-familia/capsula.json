@@ -1,13 +1,13 @@
 {
   "id": "intro/05",
   "titulo": "LangChain, LangGraph y LangSmith",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 2,
   "fuentes": [
     {
       "ref": "productos",
-      "para_que": "La diferencia entre framework, runtime y arnés."
+      "para_que": "La diferencia entre framework, runtime y harness."
     },
     {
       "ref": "lg-overview",

@@ -1,6 +1,6 @@
 # Compará tu predicción
 
-Cinco runs, dos trazas con raíces A y D, un hilo. Un run de cadena puede
+Cinco runs, dos trazas con raíces A y D, un hilo. Un run de tipo `chain` puede
 envolver otros pasos sin agregar mensajes.
 
 Si falta B, C conserva una referencia sin resolver. No es una nueva raíz:

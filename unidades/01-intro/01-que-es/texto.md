@@ -6,7 +6,7 @@ Antes de seguir, anotá tu respuesta: ¿qué partes tendrías que programar para
 
 LangChain es una biblioteca de código abierto, con licencia MIT, para armar agentes: programas en los que un modelo de lenguaje decide qué herramientas usar para cumplir un pedido. Al 22 de diciembre de 2026, la versión estable es la 1.7.1 y pide Python 3.11 o más nuevo.
 
-Su pieza central es `create_agent`. La documentación lo resume así: ==un agente es un modelo más un arnés==, es decir, todo lo que rodea al modelo: instrucciones, herramientas y middleware.
+Su pieza central es `create_agent`. La documentación lo resume así: ==un agente es un modelo más un harness==, es decir, todo lo que rodea al modelo: instrucciones, herramientas y middleware.
 
 ## Cuándo conviene {ejemplo}
 

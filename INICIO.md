@@ -8,7 +8,7 @@ Seguí a Lucía mientras intenta cancelar un pedido en una tienda ficticia. La u
 
 Las unidades 2 a 8 se leen de corrido en el sitio. Cada una tiene seis lecciones con lectura, práctica, solución y pregunta. Predecí cada resultado, intentá la práctica y abrí la solución para comparar tu razonamiento. Contestá la pregunta de memoria antes de mirar la respuesta modelo. Todavía no medimos cuánto llevan: los 15 minutos son solo de la introducción. Podés cortar entre una lección y otra.
 
-El proyecto corre en tu computadora y gratis: el modelo es un doble guionado, así que no hay cuentas ni APIs pagas. La versión sin framework solo pide Python 3.11 o más nuevo; las versiones con LangChain piden `pip install -r requirements.txt`. Versiones comprobadas el 22 de diciembre de 2026: langchain 1.7.1, langchain-core 1.9.6 y langgraph 1.3.5.
+El proyecto corre en tu computadora y gratis: el modelo es un fake model (un modelo de mentira, con respuestas ya escritas), así que no hay cuentas ni APIs pagas. La versión sin framework solo pide Python 3.11 o más nuevo; las versiones con LangChain piden `pip install -r requirements.txt`. Versiones comprobadas el 22 de diciembre de 2026: langchain 1.7.1, langchain-core 1.9.6 y langgraph 1.3.5.
 
 ## 1. Introducción: LangChain en 15 minutos
 
@@ -24,7 +24,7 @@ El proyecto corre en tu computadora y gratis: el modelo es un doble guionado, as
 1. [Una interfaz para muchos modelos](./unidades/02-modelo/01-interfaz/texto.md) · [Pregunta](./unidades/02-modelo/01-interfaz/capsula.json)
 2. [Temperatura, tope y reintentos](./unidades/02-modelo/02-parametros/texto.md) · [Pregunta](./unidades/02-modelo/02-parametros/capsula.json)
 3. [El modelo propone, no ejecuta](./unidades/02-modelo/03-propone/texto.md) · [Pregunta](./unidades/02-modelo/03-propone/capsula.json)
-4. [Un doble del modelo para probar gratis](./unidades/02-modelo/04-doble/texto.md) · [Pregunta](./unidades/02-modelo/04-doble/capsula.json)
+4. [Un fake model para probar gratis](./unidades/02-modelo/04-doble/texto.md) · [Pregunta](./unidades/02-modelo/04-doble/capsula.json)
 5. [Respuestas con forma fija](./unidades/02-modelo/05-estructura/texto.md) · [Pregunta](./unidades/02-modelo/05-estructura/capsula.json)
 6. [Proyecto · Cambiá el guion](./unidades/02-modelo/06-proyecto/texto.md) · [Pregunta](./unidades/02-modelo/06-proyecto/capsula.json)
 

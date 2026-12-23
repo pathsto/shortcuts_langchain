@@ -1,5 +1,5 @@
 ---
-original: 9fe5d460de6e
+original: 88c577597de5
 ---
 A fictional case. An online shop wants an assistant that answers “where is my order?” and can cancel one, but only if the customer confirms.
 

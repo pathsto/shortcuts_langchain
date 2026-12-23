@@ -2,7 +2,7 @@ Cuando decimos que el modelo «usa» una herramienta, en realidad escribe un ped
 
 ## Una llamada es un dato {ejemplo}
 
-Esto devolvió el doble guionado en la segunda vuelta del caso:
+Esto devolvió el fake model en la segunda vuelta del caso:
 
 ```python
 AIMessage(content="", tool_calls=[{"name": "cancelar_pedido",

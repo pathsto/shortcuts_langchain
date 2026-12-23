@@ -18,7 +18,7 @@ La herramienta nunca corrió, pero el pedido igual necesita su mensaje de herram
 | b | `HumanMessage` | Lo escribe Sofía |
 | c | `AIMessage` | Un solo mensaje del modelo puede traer texto y pedidos a la vez |
 | d | `ToolMessage` | Es el resultado de `buscar_prestamo` |
-| e | `ToolMessage` | El error no cambia el papel: igual responde a un pedido |
+| e | `ToolMessage` | El error no cambia el rol: igual responde a un pedido |
 | f | `AIMessage` | Es la respuesta final del modelo |
 
 La regla es la misma que en la tienda: el tipo dice quién habla, no si la operación salió bien. Por eso c es un mensaje y no dos, y e sigue siendo de herramienta.

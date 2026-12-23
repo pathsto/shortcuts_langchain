@@ -1,7 +1,7 @@
 ---
-original: ba2c70975d01
+original: 00c3094e281f
 ---
-Now the same agent with LangChain 1.7.1, in `con_langchain.py`. It uses the same tools, the same scripted double and the same confirmation.
+Now the same agent with LangChain 1.7.1, in `con_langchain.py`. It uses the same tools, the same fake model and the same confirmation.
 
 ## What LangChain handles
 

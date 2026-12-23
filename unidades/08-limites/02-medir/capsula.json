@@ -1,7 +1,7 @@
 {
   "id": "limites/02",
   "titulo": "Medir tokens",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 2,
   "fuentes": [
@@ -21,7 +21,7 @@
         "De una estimación que hace LangChain"
       ],
       "correcta": 1,
-      "explicacion": "El doble no tiene proveedor: los tokens los pone el guion. Con un modelo real, los informaría el proveedor en cada respuesta."
+      "explicacion": "El fake model no tiene proveedor: los tokens los pone el guion. Con un modelo real, los informaría el proveedor en cada respuesta."
     }
   ]
 }

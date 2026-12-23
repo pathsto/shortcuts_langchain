@@ -1,9 +1,9 @@
 ---
-original: 81a62b5e4708
+original: 7c8997f9d360
 ---
 # A real counter with invented data
 
-`tokens_simulados` does not infer tokens by counting words. The double
+`tokens_simulados` does not infer tokens by counting words. The fake model
 returns three messages with hand-written counts and a callback
 accumulates them.
 
@@ -28,5 +28,5 @@ Each `AIMessage` carries `usage_metadata`. The script sets `model_name`
 in `response_metadata` so `UsageMetadataCallbackHandler` groups by
 `modelo-guionado`.
 
-The double gets the same greeting each time. The rise from 400 to 700 is
+The fake model gets the same greeting each time. The rise from 400 to 700 is
 simulated. With a provider you would need to check what usage it reports.

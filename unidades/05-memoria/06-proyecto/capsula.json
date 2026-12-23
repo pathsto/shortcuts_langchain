@@ -1,7 +1,7 @@
 {
   "id": "memoria/06",
   "titulo": "Proyecto · Dos clientes a la vez",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 3,
   "fuentes": [
@@ -19,8 +19,8 @@
       "id": "orden",
       "tipo": "abierta",
       "enunciado": "¿En qué orden tenés que escribir las respuestas del guion para dos hilos que se pausan y se retoman al revés?",
-      "respuesta_modelo": "En el orden en que el agente le va a pedir respuestas al doble: Lucía 1 y 2, Tomás 1 y 2, y después Tomás 3 y Lucía 3, porque se retoma primero Tomás.",
-      "explicacion": "El checkpointer separa los hilos, pero el doble guionado no: entrega la próxima respuesta a quien le pregunte."
+      "respuesta_modelo": "En el orden en que el agente le va a pedir respuestas al fake model: Lucía 1 y 2, Tomás 1 y 2, y después Tomás 3 y Lucía 3, porque se retoma primero Tomás.",
+      "explicacion": "El checkpointer separa los hilos, pero el fake model no: entrega la próxima respuesta a quien le pregunte."
     }
   ]
 }

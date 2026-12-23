@@ -1,8 +1,8 @@
-El modelo no recibe un texto suelto: recibe una lista ordenada de mensajes, cada uno con su papel, y la relee entera en cada vuelta.
+El modelo no recibe un texto suelto: recibe una lista ordenada de mensajes, cada uno con su rol, y la relee entera en cada vuelta.
 
 # Caso: la conversación de Lucía, mensaje por mensaje
 
-LangChain tiene una clase por papel. También acepta diccionarios con `role` y `content`, que es lo que usa `sin_framework.py`.
+LangChain tiene una clase por rol. También acepta diccionarios con `role` y `content`, que es lo que usa `sin_framework.py`.
 
 | Clase | `role` | Quién lo escribe |
 |---|---|---|

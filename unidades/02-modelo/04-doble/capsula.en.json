@@ -1,6 +1,6 @@
 {
-  "original": "783d90a0ffb5",
-  "titulo": "A model double for free testing",
+  "original": "c05196452733",
+  "titulo": "A fake model for free testing",
   "fuentes": {
     "pruebas": {
       "para_que": "GenericFakeChatModel and the bind_tools subclass for create_agent."
@@ -12,7 +12,7 @@
   "preguntas": {
     "doble": {
       "enunciado": "What can a test with GenericFakeChatModel NOT check?",
-      "explicacion": "The double decides whatever the script says. It tests your code, not a real model’s judgement.",
+      "explicacion": "The fake model decides whatever the script says. It tests your code, not a real model’s judgement.",
       "opciones": [
         "That a “no” leaves the order uncancelled",
         "That the call cap stops the loop",

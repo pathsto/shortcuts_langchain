@@ -1,5 +1,5 @@
 ---
-original: 66573c048e4d
+original: 1f60c036a75a
 ---
 To know how much your agent spends, don’t estimate: measure what the provider reports.
 
@@ -15,4 +15,4 @@ According to the models documentation, when the provider reports usage, each `AI
 
 ## Takeaway {llevarte}
 
-Set up measurement from day one, even while you are still using a double.
+Set up measurement from day one, even while you are still using a fake model.

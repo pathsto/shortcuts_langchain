@@ -1,5 +1,5 @@
 ---
-original: e795b436c738
+original: 7426340356c5
 ---
 # LangChain with a shop agent
 
@@ -11,7 +11,7 @@ Follow Lucía as she tries to cancel an order in a fictional online shop. Unit 1
 
 Units 2 through 8 are continuous reading on the site. Each has six lessons with a reading, an exercise, a solution and a question. Predict each outcome, try the exercise and open the solution to check your reasoning. Answer the question from memory before reading the sample answer. We haven’t measured how long they take yet: the 15 minutes cover only the introduction. You can stop between one lesson and the next.
 
-The project runs on your machine for free: the model is a scripted double, so there are no accounts or paid APIs. The framework-free version needs only Python 3.11 or newer; the LangChain versions need `pip install -r requirements.txt`. Versions checked on 22 December 2026: langchain 1.7.1, langchain-core 1.9.6 and langgraph 1.3.5.
+The project runs on your machine for free: the model is a fake model (its answers are already written), so there are no accounts or paid APIs. The framework-free version needs only Python 3.11 or newer; the LangChain versions need `pip install -r requirements.txt`. Versions checked on 22 December 2026: langchain 1.7.1, langchain-core 1.9.6 and langgraph 1.3.5.
 
 ## 1. Introduction: LangChain in 15 minutes
 
@@ -27,7 +27,7 @@ The project runs on your machine for free: the model is a scripted double, so th
 1. [One interface for many models](./unidades/02-modelo/01-interfaz/texto.en.md) · [Question](./unidades/02-modelo/01-interfaz/capsula.en.json)
 2. [Temperature, caps and retries](./unidades/02-modelo/02-parametros/texto.en.md) · [Question](./unidades/02-modelo/02-parametros/capsula.en.json)
 3. [The model proposes, it doesn’t run](./unidades/02-modelo/03-propone/texto.en.md) · [Question](./unidades/02-modelo/03-propone/capsula.en.json)
-4. [A model double for free testing](./unidades/02-modelo/04-doble/texto.en.md) · [Question](./unidades/02-modelo/04-doble/capsula.en.json)
+4. [A fake model for free testing](./unidades/02-modelo/04-doble/texto.en.md) · [Question](./unidades/02-modelo/04-doble/capsula.en.json)
 5. [Answers with a fixed shape](./unidades/02-modelo/05-estructura/texto.en.md) · [Question](./unidades/02-modelo/05-estructura/capsula.en.json)
 6. [Project · Change the script](./unidades/02-modelo/06-proyecto/texto.en.md) · [Question](./unidades/02-modelo/06-proyecto/capsula.en.json)
 

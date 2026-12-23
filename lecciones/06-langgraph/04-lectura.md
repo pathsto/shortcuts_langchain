@@ -1,6 +1,6 @@
 # Una pregunta pendiente
 
-Para ver la pausa sin el envoltorio `correr`, invocá el mismo grafo dos
+Para ver la pausa sin el wrapper `correr` (la función que lo envuelve), invocá el mismo grafo dos
 veces. El primer retorno entrega la pregunta, no la respuesta.
 
 Ejecutá el ejemplo en `proyecto/codigo` con las dependencias de

@@ -1,5 +1,5 @@
 {
-  "original": "01d8986e4a75",
+  "original": "2c695f458d90",
   "titulo": "LangChain with a shop agent",
   "descripcion": "What does LangChain save you when you build an agent that looks up an order and only cancels after confirmation, and what is still up to you?",
   "unidades": {
@@ -39,7 +39,7 @@
           "titulo": "The model proposes, it doesn’t run"
         },
         "4": {
-          "titulo": "A model double for free testing"
+          "titulo": "A fake model for free testing"
         },
         "5": {
           "titulo": "Answers with a fixed shape"

@@ -27,4 +27,4 @@ Hay dos intervenciones del modelo y una sola consulta. La traza pasa por modelo,
 
 En el último mensaje, `llamadas` vacío significa que el modelo terminó. En `conversacion`, el segundo argumento vacío significa que no aportaste decisiones. Si aparece una pausa, la función lanza `FaltaConfirmacion` antes de ejecutar esa cancelación. Para rechazar explícitamente una sola propuesta usá `[False]`. Eso permite continuar y recibir la respuesta final.
 
-Conservá la traza junto al mensaje para explicar lo que pasó. El doble sigue su guion aunque el texto del cliente pida otro pedido. Por eso el ejemplo usa la misma variable en el mensaje y en los argumentos.
+Conservá la traza junto al mensaje para explicar lo que pasó. El fake model sigue su guion aunque el texto del cliente pida otro pedido. Por eso el ejemplo usa la misma variable en el mensaje y en los argumentos.

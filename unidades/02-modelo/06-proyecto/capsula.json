@@ -1,7 +1,7 @@
 {
   "id": "modelo/06",
   "titulo": "Proyecto · Cambiá el guion",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 3,
   "fuentes": [
@@ -24,7 +24,7 @@
       "tipo": "abierta",
       "enunciado": "Con tu guion para A-1001, ¿hubo pausa? ¿Cuántas veces se llamó al modelo?",
       "respuesta_modelo": "No hubo pausa, porque el modelo no pidió cancelar_pedido y el bucle solo se detiene ante esa herramienta. Se llamó dos veces al modelo y hubo una consulta a la tienda.",
-      "explicacion": "Con un doble controlás qué decide el modelo, y eso te deja comprobar qué hace tu bucle con cada decisión."
+      "explicacion": "Con un fake model controlás qué decide el modelo, y eso te deja comprobar qué hace tu bucle con cada decisión."
     }
   ]
 }

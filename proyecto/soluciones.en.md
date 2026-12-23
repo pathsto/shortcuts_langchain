@@ -70,7 +70,7 @@ What the run shows: before the decision the address hadn’t changed; with `edit
 
 **Script order:** Lucía 1 (look up A-1002), Lucía 2 (cancel A-1002), Tomás 1 (look up A-1004), Tomás 2 (cancel A-1004), Tomás 3 (reply without cancelling), Lucía 3 (reply with the cancellation).
 
-The checkpointer keeps threads apart, but the scripted double is a single iterator: it hands the next answer to whoever asks. That wouldn’t happen with a real model, because each call decides from its own thread’s messages.
+The checkpointer keeps threads apart, but the fake model is a single iterator: it hands the next answer to whoever asks. That wouldn’t happen with a real model, because each call decides from its own thread’s messages.
 
 Solution in `soluciones/codigo/dos_hilos.py`. Result: A-1002 cancelled, A-1004 still being prepared and six messages in each thread.
 

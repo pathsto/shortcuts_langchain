@@ -1,7 +1,7 @@
 {
   "id": "modelo/04",
-  "titulo": "Un doble del modelo para probar gratis",
-  "version": "0.1.0",
+  "titulo": "Un fake model para probar gratis",
+  "version": "0.1.1",
   "estado": "borrador",
   "minutos": 3,
   "fuentes": [
@@ -25,7 +25,7 @@
         "Que un modelo real consulta antes de cancelar"
       ],
       "correcta": 2,
-      "explicacion": "El doble decide lo que dice el guion. Sirve para probar tu código, no el criterio de un modelo real."
+      "explicacion": "El fake model decide lo que dice el guion. Sirve para probar tu código, no el criterio de un modelo real."
     }
   ]
 }

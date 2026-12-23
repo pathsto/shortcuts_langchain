@@ -1,5 +1,5 @@
 ---
-original: 1be2aebe90da
+original: 115909e9a380
 ---
 The model doesn’t receive loose text: it receives an ordered list of messages, each with its role, and rereads all of it on every turn.
 
